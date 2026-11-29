@@ -84,6 +84,17 @@ public static class Inventory
         return true;
     }
 
+    /// <summary>Belirli slottan miktar kadar dusurur.</summary>
+    public static void RemoveAt(int index, int amount = 1)
+    {
+        if (index < 0 || index >= SlotCount || amount <= 0 || slots[index].IsEmpty) return;
+        var s = slots[index];
+        s.count -= amount;
+        if (s.count <= 0) s = default;
+        slots[index] = s;
+        Changed?.Invoke(index);
+    }
+
     public static bool HasRoomFor(ItemDefinition item)
     {
         foreach (var s in slots)

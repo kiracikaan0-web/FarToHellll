@@ -153,7 +153,10 @@ public static class SkeletonPlacer
         if (!tm.HasTile(c)) return false;
         for (int i = 1; i <= clearCells; i++)
             if (AnySolid(maps, tm.GetCellCenterWorld(c + new Vector3Int(0, i, 0)))) return false;
-        return true;
+        // haritanin catisinin ustu (disarisi) sayilmasin: yukarida bir yerde tavan olmali
+        for (int y = c.y + clearCells + 1; y < tm.cellBounds.yMax; y++)
+            if (AnySolid(maps, tm.GetCellCenterWorld(new Vector3Int(c.x, y, 0)))) return true;
+        return false;
     }
 
     private static bool AnySolid(Tilemap[] maps, Vector3 world)

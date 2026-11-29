@@ -21,7 +21,7 @@ public class PauseMenu : MonoBehaviour
     /// Oyuncu scriptleri bu true iken input okumamali. Menu kapandigi karede de true kalir;
     /// boylece "Devam Et"e tiklayan fare tusu karakterin saldirmasina sebep olmaz.
     /// </summary>
-    public static bool BlocksGameplayInput => IsPaused || Time.frameCount <= resumeFrame;
+    public static bool BlocksGameplayInput => IsPaused || ModalUI.Blocks || Time.frameCount <= resumeFrame;
     private static int resumeFrame = -1;
 
     [SerializeField] private CanvasGroup root;
@@ -110,6 +110,7 @@ public class PauseMenu : MonoBehaviour
     private void Update()
     {
         if (leaving) return;
+        if (ModalUI.Blocks && !IsPaused) return;   // satici gibi bir pencere acik: ESC onu kapatir, duraklatma acilmaz
         if (pauseAction.WasPressedThisFrame())
         {
             // Ayarlar aciksa ESC once ayarlari kapatir (SettingsMenu kendisi yapar), oyuna donmez

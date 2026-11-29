@@ -110,6 +110,23 @@ public class Health : MonoBehaviour
         return true;
     }
 
+    /// <summary>Dokunulmazligi yok sayip aninda oldurur (haritadan dusme vb.).</summary>
+    public void Kill(Vector2 sourcePosition)
+    {
+        if (IsDead) return;
+        invulnerableUntil = 0f;
+        var info = new DamageInfo(Mathf.Max(1, Current), sourcePosition);
+        Current = 0;
+        Damaged?.Invoke(info);
+        AnyDamaged?.Invoke(this, info);
+        OnDamaged?.Invoke();
+        Changed?.Invoke(Current, maxHealth);
+        IsDead = true;
+        Died?.Invoke();
+        AnyDied?.Invoke(this);
+        OnDeath?.Invoke();
+    }
+
     public void Heal(int amount)
     {
         if (IsDead || amount <= 0) return;

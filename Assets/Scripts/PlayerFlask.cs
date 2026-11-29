@@ -29,7 +29,8 @@ public class PlayerFlask : MonoBehaviour
     [SerializeField] private Color drinkTint = new Color(1f, 0.85f, 0.55f, 1f);
 
     public int Charges { get; private set; }
-    public int MaxCharges => maxCharges;
+    /// <summary>Toplam hak: Inspector degeri + saticidan alinan Sise Parcalari.</summary>
+    public int MaxCharges => maxCharges + PlayerUpgrades.ExtraFlaskCharges;
     public bool IsDrinking { get; private set; }
     /// <summary>(kalan, maksimum) degisince.</summary>
     public event System.Action<int, int> Changed;
@@ -48,7 +49,7 @@ public class PlayerFlask : MonoBehaviour
         combat = GetComponent<PlayerCombat>();
         health = GetComponent<Health>();
         sr = GetComponent<SpriteRenderer>();
-        Charges = maxCharges;
+        Charges = MaxCharges;
 
         if (useAction == null) useAction = new InputAction("Flask", InputActionType.Button);
         if (useAction.bindings.Count == 0)
@@ -61,17 +62,19 @@ public class PlayerFlask : MonoBehaviour
     private void OnEnable()
     {
         useAction.Enable();
+        PlayerUpgrades.Changed += OnUpgrade;
         if (health != null) health.Damaged += OnDamaged;
     }
 
     private void OnDisable()
     {
         useAction.Disable();
+        PlayerUpgrades.Changed -= OnUpgrade;
         if (health != null) health.Damaged -= OnDamaged;
         if (IsDrinking) EndDrink();
     }
 
-    private void Start() => Changed?.Invoke(Charges, maxCharges);
+    private void Start() => Changed?.Invoke(Charges, MaxCharges);
 
     private void Update()
     {
@@ -108,7 +111,7 @@ public class PlayerFlask : MonoBehaviour
         }
 
         Charges--;
-        Changed?.Invoke(Charges, maxCharges);
+        Changed?.Invoke(Charges, MaxCharges);
         IsDrinking = true;
         healed = false;
         drinkStart = Time.time;
@@ -134,7 +137,14 @@ public class PlayerFlask : MonoBehaviour
     /// <summary>Tum haklari doldur (kontrol noktasi).</summary>
     public void Refill()
     {
-        Charges = maxCharges;
-        Changed?.Invoke(Charges, maxCharges);
+        Charges = MaxCharges;
+        Changed?.Invoke(Charges, MaxCharges);
+    }
+
+    // Sise Parcasi alininca: yeni hak hemen dolu gelsin
+    private void OnUpgrade()
+    {
+        Charges = Mathf.Min(Charges + 1, MaxCharges);
+        Changed?.Invoke(Charges, MaxCharges);
     }
 }

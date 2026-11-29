@@ -18,6 +18,8 @@ public class CameraFollow : MonoBehaviour
     [Header("Sinirlar (istege bagli)")]
     [SerializeField] private bool useMinY = false;
     [SerializeField] private float minY = 0f;
+    [Tooltip("Acik: kamera haritanin (tilemap) disini gostermez. Sinirlar LevelBounds'tan gelir.")]
+    [SerializeField] private bool clampToLevel = true;
 
     [Header("Sarsinti")]
     [Tooltip("Sarsinti titresim hizi")]
@@ -77,6 +79,7 @@ public class CameraFollow : MonoBehaviour
             target.position.y + offset.y,
             transform.position.z);
         if (useMinY) goal.y = Mathf.Max(goal.y, minY);
+        if (clampToLevel) goal = ClampToLevel(goal);
 
         if (!hasSmoothPos) { smoothPos = transform.position; hasSmoothPos = true; }
         smoothPos = Vector3.SmoothDamp(smoothPos, goal, ref velocity, smoothTime);
@@ -92,5 +95,20 @@ public class CameraFollow : MonoBehaviour
             shake = new Vector3((Mathf.PerlinNoise(t, 0.1f) - 0.5f) * 2f * s, (Mathf.PerlinNoise(0.7f, t) - 0.5f) * 2f * s, 0f);
         }
         transform.position = smoothPos + shake;
+    }
+
+    private Camera cam;
+
+    /// <summary>Kameranin gordugu alani harita sinirlari icinde tutar. Harita ekrandan darsa ortalar.</summary>
+    private Vector3 ClampToLevel(Vector3 goal)
+    {
+        if (!LevelBounds.TryGetCameraRect(out Rect r)) return goal;
+        if (cam == null) cam = GetComponent<Camera>();
+        if (cam == null || !cam.orthographic) return goal;
+        float halfH = cam.orthographicSize;
+        float halfW = halfH * cam.aspect;
+        goal.x = r.width <= halfW * 2f ? r.center.x : Mathf.Clamp(goal.x, r.xMin + halfW, r.xMax - halfW);
+        goal.y = r.height <= halfH * 2f ? r.center.y : Mathf.Clamp(goal.y, r.yMin + halfH, r.yMax - halfH);
+        return goal;
     }
 }

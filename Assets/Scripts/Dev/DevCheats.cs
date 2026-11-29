@@ -1,0 +1,44 @@
+using UnityEngine;
+using UnityEngine.InputSystem;
+
+/// <summary>
+/// Sadece test sahnesi icin kisayollar (Test Sahnesi Kur menusu koyar, oyun sahnelerinde yok):
+///  F1: +10 Altin    F2: can, stamina ve sise dolar    F3: yanina bir iskelet dogar    F4: cantayi bosalt
+/// </summary>
+public class DevCheats : MonoBehaviour
+{
+    [SerializeField] private GameObject skeletonPrefab;
+    [SerializeField, Min(1)] private int goldAmount = 10;
+
+    private void Update()
+    {
+        var kb = Keyboard.current;
+        if (kb == null || PauseMenu.BlocksGameplayInput) return;
+        var player = FindAnyObjectByType<PlayerMovement>();
+
+        if (kb.f1Key.wasPressedThisFrame) Inventory.Add(ItemDefinition.Gold, goldAmount);
+        if (kb.f2Key.wasPressedThisFrame && player != null)
+        {
+            var ctx = ItemUseContext.From(player);
+            if (ctx.health != null && !ctx.health.IsDead) ctx.health.Heal(ctx.health.Max);
+            if (ctx.stamina != null) ctx.stamina.Refill();
+            if (ctx.flask != null) ctx.flask.Refill();
+        }
+        if (kb.f3Key.wasPressedThisFrame && player != null && skeletonPrefab != null)
+        {
+            float dir = player.FacingDirection >= 0f ? 1f : -1f;
+            Vector3 pos = player.transform.position + new Vector3(dir * 14f, 1f, 0f);
+            var go = Instantiate(skeletonPrefab, pos, Quaternion.identity);
+            var s = skeletonPrefab.transform.localScale;
+            float k = Mathf.Abs(player.transform.lossyScale.y);
+            go.transform.localScale = new Vector3(Mathf.Abs(s.x) * k * dir, Mathf.Abs(s.y) * k, 1f);  // oyuncuya baksin
+        }
+        if (kb.f4Key.wasPressedThisFrame) Inventory.Clear();
+    }
+
+    private void OnGUI()
+    {
+        GUI.color = new Color(1f, 1f, 1f, 0.6f);
+        GUI.Label(new Rect(Screen.width - 330, 10, 320, 22), "TEST  F1 +Altın  F2 doldur  F3 iskelet  F4 çanta boşalt");
+    }
+}

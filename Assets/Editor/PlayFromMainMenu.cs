@@ -18,6 +18,21 @@ public static class PlayFromMainMenu
     {
         // Editor acildiginda ve scriptler derlendiginde ayari uygula
         EditorApplication.delayCall += Apply;
+        EditorApplication.playModeStateChanged -= OnPlayModeChanged;
+        EditorApplication.playModeStateChanged += OnPlayModeChanged;
+    }
+
+    /// <summary>Bu sahnelerde Play'e basinca ana menuye gitmeden dogrudan o sahne baslar (sistem testleri icin).</summary>
+    private static readonly string[] DirectPlayScenes = { "Assets/Scenes/TestSistemler.unity" };
+
+    private static void OnPlayModeChanged(PlayModeStateChange change)
+    {
+        if (change == PlayModeStateChange.ExitingEditMode)
+        {
+            string active = EditorSceneManager.GetActiveScene().path;
+            if (System.Array.IndexOf(DirectPlayScenes, active) >= 0) EditorSceneManager.playModeStartScene = null;
+        }
+        else if (change == PlayModeStateChange.EnteredEditMode) Apply();
     }
 
     private static bool Enabled

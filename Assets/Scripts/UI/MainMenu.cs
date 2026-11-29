@@ -60,6 +60,8 @@ public class MainMenu : MonoBehaviour
         busy = true;
         Checkpoint.ClearProgress(); // yeni oyun: kontrol noktalari sifirdan
         Inventory.Clear();          // yeni oyun: canta bos
+        PlayerUpgrades.Clear();     // yeni oyun: yukseltmeler sifir
+        Vendor.ClearProgress();     // yeni oyun: saticilarin stoklari dolu
         StartCoroutine(LoadGame());
     }
 

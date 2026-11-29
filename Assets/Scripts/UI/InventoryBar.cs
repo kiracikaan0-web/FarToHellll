@@ -1,10 +1,12 @@
 using UnityEngine;
+using UnityEngine.InputSystem;
 using UnityEngine.SceneManagement;
 using UnityEngine.UI;
 
 /// <summary>
 /// Sol alttaki 4 slotluk esya bari. Inventory'deki esyalari ikon ve adetle gosterir.
 /// Esya alininca slot zipla, ustunde "+1 Altın" yazisi belirir.
+/// 1-4 tuslari (gamepad: yon tuslari) o slottaki esyayi kullanir (iksir vb.; altin kullanilamaz).
 /// Prefab gerekmez: karakter olan her sahneye oyun basinda kendiliginden eklenir (kodla kurulur).
 /// Renkler ve font UI Theme'den gelir. Tasarimci slot cercevesi gonderirse slotFrame'e verilebilir.
 /// </summary>
@@ -30,6 +32,8 @@ public class InventoryBar : MonoBehaviour
     private Text popup;
     private float popupUntil;
     private UITheme theme;
+    private readonly InputAction[] useActions = new InputAction[Inventory.SlotCount];
+    private PlayerMovement player;
 
     // ---------------- Otomatik ekleme ----------------
     [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.SubsystemRegistration)]
@@ -57,12 +61,22 @@ public class InventoryBar : MonoBehaviour
     {
         theme = UITheme.Default;
         Build();
+        string[] pads = { "<Gamepad>/dpad/up", "<Gamepad>/dpad/right", "<Gamepad>/dpad/down", "<Gamepad>/dpad/left" };
+        for (int i = 0; i < useActions.Length; i++)
+        {
+            var a = new InputAction("UseSlot" + (i + 1), InputActionType.Button);
+            a.AddBinding("<Keyboard>/" + (i + 1));
+            a.AddBinding("<Keyboard>/numpad" + (i + 1));
+            if (i < pads.Length) a.AddBinding(pads[i]);
+            useActions[i] = a;
+        }
     }
 
     private void OnEnable()
     {
         Inventory.Changed += OnSlotChanged;
         Inventory.Added += OnAdded;
+        foreach (var a in useActions) a?.Enable();
         RefreshAll();
     }
 
@@ -70,6 +84,33 @@ public class InventoryBar : MonoBehaviour
     {
         Inventory.Changed -= OnSlotChanged;
         Inventory.Added -= OnAdded;
+        foreach (var a in useActions) a?.Disable();
+    }
+
+    private void OnDestroy()
+    {
+        foreach (var a in useActions) a?.Dispose();
+    }
+
+    private void TryUse(int slot)
+    {
+        var s = Inventory.Get(slot);
+        if (s.IsEmpty || !s.item.Usable) return;
+        if (player == null) player = FindAnyObjectByType<PlayerMovement>();
+        if (player == null || player.IsDead) return;
+        if (s.item.Use(ItemUseContext.From(player)))
+        {
+            Inventory.RemoveAt(slot, 1);
+            if (views != null) views[slot].punch = 1f;
+        }
+        else ShowMessage(s.item.displayName + " şu an işe yaramaz");
+    }
+
+    private void ShowMessage(string msg)
+    {
+        if (popup == null) return;
+        popup.text = msg;
+        popupUntil = Time.unscaledTime + 1.4f;
     }
 
     private Font UIFont => theme != null && theme.buttonFont != null ? theme.buttonFont : Resources.GetBuiltinResource<Font>("LegacyRuntime.ttf");
@@ -159,15 +200,15 @@ public class InventoryBar : MonoBehaviour
     private void OnAdded(ItemDefinition item, int amount, int slot)
     {
         if (views != null && slot >= 0 && slot < views.Length) views[slot].punch = 1f;
-        if (popup != null)
-        {
-            popup.text = "+" + amount + " " + item.displayName;
-            popupUntil = Time.unscaledTime + 1.4f;
-        }
+        ShowMessage("+" + amount + " " + item.displayName);
     }
 
     private void Update()
     {
+        if (!PauseMenu.BlocksGameplayInput)
+            for (int i = 0; i < useActions.Length; i++)
+                if (useActions[i] != null && useActions[i].WasPressedThisFrame()) TryUse(i);
+
         float dt = Time.unscaledDeltaTime;
         if (views != null)
             foreach (var v in views)
