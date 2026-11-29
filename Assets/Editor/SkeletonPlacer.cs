@@ -11,7 +11,7 @@ using UnityEngine.Tilemaps;
 /// Tools > FarToHell > Map1: Iskeletleri Yerlestir
 ///  - Tilemap'te uzerinde iskeletin sigacagi kadar bos alan olan, yeterince genis duz zeminleri bulur
 ///  - Karakterin baslangicina ve Seytan Kiz'a yakin yerleri atlar, iskeletleri haritaya yayar
-///  - Iskeletler karakterle ayni boyda olur (Map1'de karakter 1.5 olcekte)
+///  - Iskelet boyu = prefabin olcegi x karakterin olcegi (prefab 1.5, Map1'de karakter 1.5 -> 2.25)
 ///  - Hepsi "Iskeletler" objesinin altina konur; tekrar calistirirsan eskileri silip yeniden dagitir (Ctrl+Z ile geri alinir)
 /// Tek tek yerini degistirmek istersen Hierarchy'den secip surukleyebilirsin.
 /// </summary>
@@ -50,7 +50,7 @@ public static class SkeletonPlacer
         }
 
         var player = Object.FindAnyObjectByType<PlayerMovement>();
-        float k = player != null ? Mathf.Abs(player.transform.lossyScale.y) : 1f;
+        float k = (player != null ? Mathf.Abs(player.transform.lossyScale.y) : 1f) * Mathf.Abs(prefab.transform.localScale.y);
         var solid = Object.FindObjectsByType<Tilemap>(FindObjectsInactive.Exclude)
             .Where(t => t.GetComponent<TilemapCollider2D>() != null).ToArray();
         if (solid.Length == 0) { Fail("Map1'de collision'li tilemap yok."); return; }
@@ -101,14 +101,7 @@ public static class SkeletonPlacer
                 if (pd != null) pd.floatValue = Mathf.Clamp(p.Width * 0.5f - 1.5f * k, 1f, 6f * k);
                 so.ApplyModifiedPropertiesWithoutUndo();
             }
-            // can bari kafanin ustunde kalsin
-            foreach (var bar in go.GetComponentsInChildren<EnemyHealthBar>(true))
-            {
-                var bso = new SerializedObject(bar);
-                var off = bso.FindProperty("offset");
-                if (off != null) off.vector2Value = off.vector2Value * k;
-                bso.ApplyModifiedPropertiesWithoutUndo();
-            }
+            // can bari yuksekligi: EnemyHealthBar kendisi olcekle carpiyor, burada degistirilmez
         }
 
         Undo.CollapseUndoOperations(group);

@@ -23,9 +23,18 @@ public static class ScaleMobsOnce
             if (EditorPrefs.GetBool(Key, false)) return;
             if (EditorApplication.isPlayingOrWillChangePlaymode || EditorApplication.isCompiling || EditorApplication.isUpdating) return;
             EditorPrefs.SetBool(Key, true);   // ne olursa olsun iki kez buyutme
+            // EditorPrefs her bilgisayarda ayri tutulur: arkadas buyuttukten sonra pull yapan ikinci bilgisayarda
+            // tekrar calisip moblari bir kez daha buyutuyordu. Prefab zaten buyukse (1'den buyuk) hicbir sey yapma.
+            if (AlreadyScaled()) return;
             int n = Apply();
             Debug.Log("[Mob] " + n + " Skeleton2 1.5 kat buyutuldu (prefab dahil).");
         };
+    }
+
+    private static bool AlreadyScaled()
+    {
+        var prefab = AssetDatabase.LoadAssetAtPath<GameObject>(PrefabPath);
+        return prefab == null || Mathf.Abs(prefab.transform.localScale.y) > 1.01f;
     }
 
     private static int Apply()
