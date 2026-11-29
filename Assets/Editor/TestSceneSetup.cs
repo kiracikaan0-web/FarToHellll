@@ -6,11 +6,12 @@ using UnityEngine;
 
 /// <summary>
 /// Sistemleri denemek icin bos test sahnesi: Tools > FarToHell > Test Sahnesi (Sistemler) Kur
-///  - Assets/Scenes/TestSistemler.unity: duz zemin, iki platform, karakter, kontrol noktasi, satici, 2 iskelet
-///  - Gecici satici gorseli Assets/Sprites/NPC/Vendor_Placeholder.png olarak kaydedilir (tasarimci gorseli gelince degistir)
+///  - Assets/Scenes/TestSistemler.unity: duz zemin, iki platform, karakter, kontrol noktasi, satici, yetenek ustasi, 2 iskelet
+///  - Gecici NPC gorselleri Assets/Sprites/NPC/*_Placeholder.png olarak kaydedilir (tasarimci gorseli gelince degistir)
+///  - Altin 99 ile baslar (sadece bu sahnede, DevCheats > Start Gold)
 ///  - Build Settings'e eklenir (olunce sahne yeniden yuklenebilsin diye); ana menudeki BASLA yine Map1'i acar
 ///  - Bu sahne acikken Play'e basinca ana menuye gitmeden dogrudan bu sahne baslar
-///  - Kisayollar (sadece bu sahnede): F1 +10 Altin, F2 doldur, F3 iskelet, F4 canta bosalt
+///  - Kisayollar (sadece bu sahnede): F1 +10 Altin, F2 doldur, F3 iskelet, F4 canta bosalt, F5 yetenekleri sifirla
 /// Tekrar calistirirsan sahneyi bastan kurar.
 /// </summary>
 public static class TestSceneSetup
@@ -20,6 +21,7 @@ public static class TestSceneSetup
     private const string CheckpointPrefab = "Assets/Prefabs/Checkpoint.prefab";
     private const string SkeletonPrefab = "Assets/Prefabs/Enemies/Skeleton2.prefab";
     private const string VendorSpritePath = "Assets/Sprites/NPC/Vendor_Placeholder.png";
+    private const string SkillMasterSpritePath = "Assets/Sprites/NPC/SkillMaster_Placeholder.png";
     private const float K = 1.5f;              // Map1 ile ayni karakter boyu
     private const float VendorHeight = 4.2f;   // olcek 1 iken satici boyu
 
@@ -33,7 +35,8 @@ public static class TestSceneSetup
             return;
         if (!EditorSceneManager.SaveCurrentModifiedScenesIfUserWantsTo()) return;
 
-        var vendorSprite = EnsureVendorSprite();
+        var vendorSprite = EnsureNpcSprite(VendorSpritePath, PlaceholderIcons.Vendor(26f / VendorHeight), 26f / VendorHeight);
+        var masterSprite = EnsureNpcSprite(SkillMasterSpritePath, PlaceholderIcons.SkillMaster(26f / VendorHeight), 26f / VendorHeight);
         var scene = EditorSceneManager.NewScene(NewSceneSetup.EmptyScene, NewSceneMode.Single);
 
         // Kamera
@@ -83,18 +86,9 @@ public static class TestSceneSetup
             }
         }
 
-        // Satici
-        var vendorGo = new GameObject("Satici");
-        vendorGo.transform.position = new Vector3(14f, 0f, 0f);
-        vendorGo.transform.localScale = new Vector3(K, K, 1f);
-        var visual = new GameObject("Visual");
-        visual.transform.SetParent(vendorGo.transform, false);
-        var vsr = visual.AddComponent<SpriteRenderer>();
-        vsr.sprite = vendorSprite;
-        var vendor = vendorGo.AddComponent<Vendor>();
-        var vso = new SerializedObject(vendor);
-        vso.FindProperty("appearance").objectReferenceValue = vendorSprite;
-        vso.ApplyModifiedPropertiesWithoutUndo();
+        // Satici ve yetenek ustasi
+        var vendorGo = MakeNpc<Vendor>("Satici", 14f, vendorSprite, "Gezgin Satıcı", "Altının varsa malım var, ölümlü.", "E  ·  Alışveriş");
+        MakeNpc<SkillMaster>("YetenekUstasi", 30f, masterSprite, "Ağlayan Ruh", "Gözyaşlarım sana güç verir... altınının karşılığında.", "E  ·  Yetenekler");
 
         // Iskeletler (altin kasmak icin)
         var skPrefab = AssetDatabase.LoadAssetAtPath<GameObject>(SkeletonPrefab);
@@ -102,7 +96,7 @@ public static class TestSceneSetup
         {
             var root = new GameObject("Iskeletler");
             float pk = Mathf.Abs(skPrefab.transform.localScale.y) * K;
-            foreach (float x in new[] { 50f, 78f })
+            foreach (float x in new[] { 58f, 84f })
             {
                 var sk = (GameObject)PrefabUtility.InstantiatePrefab(skPrefab, scene);
                 sk.transform.SetParent(root.transform, false);
@@ -125,10 +119,11 @@ public static class TestSceneSetup
         EditorUtility.DisplayDialog("Test Sahnesi",
             "Hazir: " + ScenePath + "\n\n" +
             "Play'e bas: bu sahne dogrudan baslar (ana menuye gitmez).\n" +
-            "Saticinin yanina gel, E ile alisveris. Iskeletleri kesip altin topla ya da F1 ile +10 altin.\n" +
+            "Saticinin yanina gel, E ile alisveris. Yetenek ustasinda (Aglayan Ruh) E ile yetenek agaci.\n" +
+            "Altin 99 ile baslar; iskeletleri kesip ya da F1 ile daha fazla altin.\n" +
             "Alinan iksirleri 1-4 tuslariyla kullan.\n\n" +
-            "Satici gorseli gecici: " + VendorSpritePath + "\n" +
-            "Tasarimci gorseli gelince Satici > Appearance alanina surukle.", "Tamam");
+            "NPC gorselleri gecici: Assets/Sprites/NPC\n" +
+            "Tasarimci gorseli gelince NPC'nin Appearance alanina surukle.", "Tamam");
     }
 
     private static Sprite white;
@@ -177,29 +172,46 @@ public static class TestSceneSetup
         return AssetDatabase.LoadAssetAtPath<Sprite>(WhitePath);
     }
 
-    /// <summary>Gecici satici gorselini PNG olarak kaydeder (yoksa) ve sprite olarak dondurur.</summary>
-    private static Sprite EnsureVendorSprite()
+    private static GameObject MakeNpc<T>(string name, float x, Sprite sprite, string display, string greeting, string prompt) where T : NpcBase
     {
-        if (!File.Exists(VendorSpritePath))
+        var go = new GameObject(name);
+        go.transform.position = new Vector3(x, 0f, 0f);
+        go.transform.localScale = new Vector3(K, K, 1f);
+        var visual = new GameObject("Visual");
+        visual.transform.SetParent(go.transform, false);
+        visual.AddComponent<SpriteRenderer>().sprite = sprite;
+        var npc = go.AddComponent<T>();
+        var so = new SerializedObject(npc);
+        so.FindProperty("appearance").objectReferenceValue = sprite;
+        so.FindProperty("displayName").stringValue = display;
+        so.FindProperty("greeting").stringValue = greeting;
+        so.FindProperty("promptText").stringValue = prompt;
+        so.ApplyModifiedPropertiesWithoutUndo();
+        return go;
+    }
+
+    /// <summary>Gecici NPC gorselini PNG olarak kaydeder (yoksa) ve sprite olarak dondurur.</summary>
+    private static Sprite EnsureNpcSprite(string path, Sprite source, float ppu)
+    {
+        if (!File.Exists(path))
         {
-            Directory.CreateDirectory(Path.GetDirectoryName(VendorSpritePath));
-            var tex = PlaceholderIcons.Vendor(26f / VendorHeight).texture;
-            File.WriteAllBytes(VendorSpritePath, tex.EncodeToPNG());
-            AssetDatabase.ImportAsset(VendorSpritePath, ImportAssetOptions.ForceUpdate);
-            var imp = (TextureImporter)AssetImporter.GetAtPath(VendorSpritePath);
+            Directory.CreateDirectory(Path.GetDirectoryName(path));
+            File.WriteAllBytes(path, source.texture.EncodeToPNG());
+            AssetDatabase.ImportAsset(path, ImportAssetOptions.ForceUpdate);
+            var imp = (TextureImporter)AssetImporter.GetAtPath(path);
             imp.textureType = TextureImporterType.Sprite;
             imp.spriteImportMode = SpriteImportMode.Single;
             imp.filterMode = FilterMode.Point;
             imp.textureCompression = TextureImporterCompression.Uncompressed;
             imp.mipmapEnabled = false;
-            imp.spritePixelsPerUnit = 26f / VendorHeight;
+            imp.spritePixelsPerUnit = ppu;
             var settings = new TextureImporterSettings();
             imp.ReadTextureSettings(settings);
             settings.spriteAlignment = (int)SpriteAlignment.BottomCenter;
             imp.SetTextureSettings(settings);
             imp.SaveAndReimport();
         }
-        return AssetDatabase.LoadAssetAtPath<Sprite>(VendorSpritePath);
+        return AssetDatabase.LoadAssetAtPath<Sprite>(path);
     }
 
     private static void AddToBuildSettings()

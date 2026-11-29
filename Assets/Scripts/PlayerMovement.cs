@@ -140,7 +140,13 @@ public class PlayerMovement : MonoBehaviour, IDamageBlocker
     public int FacingDirection { get; private set; } = 1;
     public bool IsGrounded => isGrounded;
     public bool IsDashing => isDashing;
-    public bool IsInvulnerable => isDashing && dashInvulnerable;
+    public bool IsInvulnerable => (isDashing && dashInvulnerable) || ExternalInvulnerable;
+    /// <summary>Baska bir yetenek (yere cakilma vb.) karakteri hasarsiz yapsin.</summary>
+    public bool ExternalInvulnerable { get; set; }
+    /// <summary>Bu ziplamada havada dash atildi mi (yere degince sifirlanir).</summary>
+    public bool AirDashUsed => airDashUsed;
+    /// <summary>Devam eden dash'i hemen bitirir (yere cakilma dash'i keser).</summary>
+    public void CancelDash() { isDashing = false; }
     /// <summary>Saldiri gibi durumlarda yurumeyi/ziplamayi/dash'i kilitler (PlayerCombat kullanir).</summary>
     public bool MovementLocked { get; set; }
     /// <summary>Yurume hizi carpani (ornegin sise icerken yavaslama).</summary>
@@ -622,7 +628,7 @@ public class PlayerMovement : MonoBehaviour, IDamageBlocker
         if (dashInAir) airDashUsed = true;
 
         bool forward = horizontal != 0f;
-        if (!stamina.TrySpend(forward ? dashStaminaCost : backstepStaminaCost)) return;
+        if (!stamina.TrySpend((forward ? dashStaminaCost : backstepStaminaCost) * PlayerUpgrades.DashCostMultiplier)) return;   // yetenek agaci: Golge Adimi
         lastDashForward = forward;
         isRunning = false;
         if (forward)

@@ -21,7 +21,8 @@ public struct ItemUseContext
 
 /// <summary>
 /// Oyundaki bir esya turu. Yeni esya eklemek icin asagidaki "Esya listesi"ne bir satir ekle.
-///  - use: 1-4 tuslariyla kullanilinca ne olur (null = kullanilamaz, ornek: Altin). true donerse esya azalir.
+///  - use: 1-4 tuslariyla kullanilinca ne olur (null = kullanilamaz, ornek: Altin). true donerse esya 1 azalir.
+///    Iksirler her kullanimda azalir (can/stamina dolu olsa bile), sadece karakter olu ya da bulunamadiysa harcanmaz.
 ///  - instant: satin alininca cantaya girmez, hemen uygulanir (kalici yukseltmeler).
 /// Ikon: Resources/Items/&lt;id&gt; adinda bir sprite varsa o kullanilir (tasarimci gorseli),
 /// yoksa koddan cizilen gecici piksel ikon kullanilir.
@@ -74,7 +75,7 @@ public sealed class ItemDefinition
         () => PlaceholderIcons.Potion("hp", new Color32(200, 30, 36, 255), new Color32(120, 10, 18, 255)),
         ctx =>
         {
-            if (ctx.health == null || ctx.health.IsDead || ctx.health.Current >= ctx.health.Max) return false;
+            if (ctx.health == null || ctx.health.IsDead) return false;
             ctx.health.Heal(30);
             GameFeel.PlaySound("FlaskDrink", 0.6f);
             return true;
@@ -85,7 +86,7 @@ public sealed class ItemDefinition
         () => PlaceholderIcons.Potion("st", new Color32(84, 176, 60, 255), new Color32(40, 100, 30, 255)),
         ctx =>
         {
-            if (ctx.stamina == null || ctx.stamina.Current >= ctx.stamina.Max) return false;
+            if (ctx.stamina == null || (ctx.health != null && ctx.health.IsDead)) return false;
             ctx.stamina.Refill();
             GameFeel.PlaySound("FlaskDrink", 0.6f);
             return true;
@@ -261,7 +262,59 @@ public static class PlaceholderIcons
             { 'R', new Color32(76, 32, 28, 255) }, { 'b', new Color32(128, 92, 52, 255) }, { 'B', new Color32(84, 58, 34, 255) },
             { 'g', new Color32(222, 172, 64, 255) }, { 'k', new Color32(176, 150, 122, 255) },
         };
-        int w = map[0].Length, h = map.Length;
+        return FromMap(key, map, pal, pixelsPerUnit);
+    }
+
+    /// <summary>Gecici yetenek ustasi gorunumu (20x26 piksel, aglayan hayalet). Ayak noktasi altta ortada.</summary>
+    public static Sprite SkillMaster(float pixelsPerUnit)
+    {
+        string key = "skillmaster_" + pixelsPerUnit.ToString("F2");
+        var c0 = Cached(key); if (c0 != null) return c0;
+        string[] map =
+        {
+            ".......oooooo.......",
+            "......ohhhhhho......",
+            ".....ohhwhhhhho.....",
+            "....ohhwhHHHhhho....",
+            "....ohhHssssHhho....",
+            "....ohhseesseho.....",
+            "....ohhstsstsho.....",
+            "....ohhssssssho.....",
+            "....ohhHtssHhho.....",
+            "...oohhhhtthhhoo....",
+            "..orrhhhhhhhhhrro...",
+            "..orrrrhhhhhhrrro...",
+            ".orrrrRrrrrrRrrrro..",
+            ".orwrrRrrrrrRrrrro..",
+            ".orwrrRrrccrRrrrro..",
+            ".orrrrRrrrrrRrrrro..",
+            ".orrrrRrrrrrRrrrro..",
+            "..orrrRrrrrrRrrro...",
+            "..orrrRrrrrrRrrro...",
+            "..orrrRrrrrrRrrro...",
+            ".orrrrRrrrrrRrrrro..",
+            ".orrrRrrrrrrrRrrro..",
+            "orrrRRrrrrrrrRRrrro.",
+            "orRRRrrRrrrRrrRRRro.",
+            ".oRRRRRRRRRRRRRRRo..",
+            "..ooooooooooooooo...",
+        };
+        var pal = new Dictionary<char, Color32>
+        {
+            { 'o', new Color32(16, 14, 26, 255) }, { 'h', new Color32(176, 186, 214, 255) }, { 'H', new Color32(120, 130, 170, 255) },
+            { 's', new Color32(12, 10, 20, 255) }, { 'e', new Color32(140, 240, 255, 255) }, { 't', new Color32(90, 200, 255, 255) },
+            { 'r', new Color32(206, 214, 236, 255) }, { 'R', new Color32(140, 150, 190, 255) }, { 'w', new Color32(240, 244, 255, 255) },
+            { 'c', new Color32(60, 70, 110, 255) },
+        };
+        return FromMap(key, map, pal, pixelsPerUnit);
+    }
+
+    /// <summary>Karakter haritasindan (ust satir = resmin ustu) piksel sprite yapar. Pivot: alt orta.</summary>
+    public static Sprite FromMap(string key, string[] map, Dictionary<char, Color32> pal, float pixelsPerUnit)
+    {
+        int w = 0;
+        foreach (var r in map) w = Mathf.Max(w, r.Length);
+        int h = map.Length;
         var px = new Color[w * h];
         for (int row = 0; row < h; row++)
             for (int x = 0; x < w; x++)
@@ -275,6 +328,26 @@ public static class PlaceholderIcons
         var s = Sprite.Create(tex, new Rect(0, 0, w, h), new Vector2(0.5f, 0f), pixelsPerUnit);
         s.name = key;
         cache[key] = s;
+        return s;
+    }
+
+    /// <summary>Daire (yetenek dugumu ikonu icin), 32x32 beyaz.</summary>
+    public static Sprite Circle()
+    {
+        var c0 = Cached("circle"); if (c0 != null) return c0;
+        const int n = 32;
+        var px = new Color[n * n];
+        for (int y = 0; y < n; y++)
+            for (int x = 0; x < n; x++)
+            {
+                float d = Vector2.Distance(new Vector2(x, y), new Vector2(15.5f, 15.5f));
+                px[y * n + x] = new Color(1f, 1f, 1f, Mathf.Clamp01(15.5f - d));
+            }
+        var tex = new Texture2D(n, n, TextureFormat.RGBA32, false) { filterMode = FilterMode.Bilinear, wrapMode = TextureWrapMode.Clamp, name = "circle" };
+        tex.SetPixels(px);
+        tex.Apply();
+        var s = Sprite.Create(tex, new Rect(0, 0, n, n), new Vector2(0.5f, 0.5f), 32f);
+        cache["circle"] = s;
         return s;
     }
 }

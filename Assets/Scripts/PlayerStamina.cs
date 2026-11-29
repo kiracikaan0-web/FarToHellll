@@ -25,13 +25,27 @@ public class PlayerStamina : MonoBehaviour
     public event Action Failed;
 
     public float Current { get; private set; }
-    public float Max => maxStamina;
-    public float Normalized => maxStamina > 0f ? Current / maxStamina : 0f;
+    public float Max => maxStamina + bonusMax;
+    public float Normalized => Max > 0f ? Current / Max : 0f;
+    /// <summary>Dolma hizi carpani (yetenek agaci).</summary>
+    public float RegenMultiplier { get; set; } = 1f;
+    private float bonusMax;
+
+    /// <summary>Yetenek agacindan gelen fazladan stamina. Artinca aradaki fark hemen dolar.</summary>
+    public void SetBonus(float bonus)
+    {
+        bonus = Mathf.Max(0f, bonus);
+        if (Mathf.Approximately(bonus, bonusMax)) return;
+        float gained = bonus - bonusMax;
+        bonusMax = bonus;
+        Current = Mathf.Clamp(Current + Mathf.Max(0f, gained), 0f, Max);
+        Changed?.Invoke(Current, Max);
+    }
 
     private float regenStartTime;
 
-    private void Awake() => Current = maxStamina;
-    private void Start() => Changed?.Invoke(Current, maxStamina);
+    private void Awake() => Current = Max;
+    private void Start() => Changed?.Invoke(Current, Max);
 
     public bool CanSpend(float amount) => allowOverspend ? Current > 0f : Current >= amount;
 
@@ -46,29 +60,29 @@ public class PlayerStamina : MonoBehaviour
         }
         Current = Mathf.Max(0f, Current - amount);
         regenStartTime = Time.time + regenDelay + (Current <= 0f ? exhaustedExtraDelay : 0f);
-        Changed?.Invoke(Current, maxStamina);
+        Changed?.Invoke(Current, Max);
         return true;
     }
 
     public void Refill()
     {
-        Current = maxStamina;
-        Changed?.Invoke(Current, maxStamina);
+        Current = Max;
+        Changed?.Invoke(Current, Max);
     }
 
     private void Update()
     {
-        if (Current >= maxStamina || Time.time < regenStartTime) return;
-        Current = Mathf.Min(maxStamina, Current + regenPerSecond * Time.deltaTime);
-        Changed?.Invoke(Current, maxStamina);
+        if (Current >= Max || Time.time < regenStartTime) return;
+        Current = Mathf.Min(Max, Current + regenPerSecond * RegenMultiplier * Time.deltaTime);
+        Changed?.Invoke(Current, Max);
     }
 
 #if UNITY_EDITOR
     private void OnValidate()
     {
         if (!Application.isPlaying) return;
-        Current = Mathf.Min(Current, maxStamina);
-        Changed?.Invoke(Current, maxStamina);
+        Current = Mathf.Min(Current, Max);
+        Changed?.Invoke(Current, Max);
     }
 #endif
 }

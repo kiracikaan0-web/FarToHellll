@@ -63,6 +63,8 @@ public class Health : MonoBehaviour
     private static void ResetStatics() { AnyDamaged = null; AnyDied = null; }
 
     public int Current { get; private set; }
+    /// <summary>Vurulunca fazladan dokunulmazlik suresi (yetenek agaci: Sarsilmaz).</summary>
+    public float ExtraInvulnerability { get; set; }
     public int Max => maxHealth;
     public float Normalized => maxHealth > 0 ? (float)Current / maxHealth : 0f;
     public bool IsDead { get; private set; }
@@ -92,7 +94,7 @@ public class Health : MonoBehaviour
         if (IsDead || info.amount <= 0 || IsInvulnerable) return false;
 
         Current = Mathf.Max(0, Current - info.amount);
-        invulnerableUntil = Time.time + invulnerableAfterHit;
+        invulnerableUntil = Time.time + invulnerableAfterHit + ExtraInvulnerability;
         Flash();
 
         Damaged?.Invoke(info);

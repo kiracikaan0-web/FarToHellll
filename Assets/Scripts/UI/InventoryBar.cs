@@ -100,10 +100,12 @@ public class InventoryBar : MonoBehaviour
         if (player == null || player.IsDead) return;
         if (s.item.Use(ItemUseContext.From(player)))
         {
-            Inventory.RemoveAt(slot, 1);
+            Inventory.RemoveAt(slot, 1);   // her kullanimda 1 azalir
             if (views != null) views[slot].punch = 1f;
+            int left = Inventory.Get(slot).item == s.item ? Inventory.Get(slot).count : 0;
+            ShowMessage(s.item.displayName + " kullanıldı" + (left > 0 ? "  (" + left + " kaldı)" : "  (bitti)"));
         }
-        else ShowMessage(s.item.displayName + " şu an işe yaramaz");
+        else ShowMessage(s.item.displayName + " şu an kullanılamaz");
     }
 
     private void ShowMessage(string msg)

@@ -69,8 +69,11 @@ public class PlayerCombat : MonoBehaviour
 
     public bool IsAttacking => state != AttackState.None;
 
+    private Health ownHealth;
+
     private void Awake()
     {
+        ownHealth = GetComponent<Health>();
         movement = GetComponent<PlayerMovement>();
         animator = GetComponent<Animator>();
 
@@ -184,9 +187,14 @@ public class PlayerCombat : MonoBehaviour
             GameObject target = col.attachedRigidbody != null ? col.attachedRigidbody.gameObject : col.gameObject;
             if (!hitThisSwing.Add(target)) continue;
             int dmg = state == AttackState.Slash ? slashDamage : attackDamage;
+            dmg = Mathf.Max(1, Mathf.RoundToInt(dmg * PlayerUpgrades.DamageMultiplier));   // yetenek agaci: Keskin Kilic
             var health = col.GetComponentInParent<Health>();
             if (health != null)
-                health.TakeDamage(new DamageInfo(dmg, transform.position, knockback));
+            {
+                bool hit = health.TakeDamage(new DamageInfo(dmg, transform.position, knockback));
+                // yetenek agaci: Kan Emme
+                if (hit && PlayerUpgrades.LifeSteal > 0 && ownHealth != null && !ownHealth.IsDead) ownHealth.Heal(PlayerUpgrades.LifeSteal);
+            }
             else
                 col.SendMessageUpwards("TakeDamage", dmg, SendMessageOptions.DontRequireReceiver);
         }

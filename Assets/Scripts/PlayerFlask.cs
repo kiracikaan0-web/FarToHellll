@@ -50,6 +50,7 @@ public class PlayerFlask : MonoBehaviour
         health = GetComponent<Health>();
         sr = GetComponent<SpriteRenderer>();
         Charges = MaxCharges;
+        knownExtra = PlayerUpgrades.ExtraFlaskCharges;
 
         if (useAction == null) useAction = new InputAction("Flask", InputActionType.Button);
         if (useAction.bindings.Count == 0)
@@ -86,7 +87,7 @@ public class PlayerFlask : MonoBehaviour
             if (!healed && t >= healTime)
             {
                 healed = true;
-                if (health != null) health.Heal(healAmount);
+                if (health != null) health.Heal(healAmount + PlayerUpgrades.FlaskHealBonus);   // yetenek agaci: Sifali Sise
                 if (GameFeelSettings.Current.hitParticles)
                     GameFeel.Burst((Vector2)transform.position + Vector2.up * 2f, 12, new Color(1f, 0.7f, 0.3f, 1f), 0f);
             }
@@ -141,10 +142,17 @@ public class PlayerFlask : MonoBehaviour
         Changed?.Invoke(Charges, MaxCharges);
     }
 
-    // Sise Parcasi alininca: yeni hak hemen dolu gelsin
+    // Sise Parcasi alininca: yeni hak hemen dolu gelsin.
+    // (PlayerUpgrades.Changed yetenek acilinca da gelir; sadece sise hakki gercekten arttiysa doldur.)
+    private int knownExtra = -1;
     private void OnUpgrade()
     {
-        Charges = Mathf.Min(Charges + 1, MaxCharges);
+        int extra = PlayerUpgrades.ExtraFlaskCharges;
+        if (knownExtra < 0) knownExtra = extra;
+        int gained = extra - knownExtra;
+        knownExtra = extra;
+        if (gained > 0) Charges = Mathf.Min(Charges + gained, MaxCharges);
+        else Charges = Mathf.Min(Charges, MaxCharges);
         Changed?.Invoke(Charges, MaxCharges);
     }
 }

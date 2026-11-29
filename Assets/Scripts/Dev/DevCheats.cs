@@ -4,11 +4,21 @@ using UnityEngine.InputSystem;
 /// <summary>
 /// Sadece test sahnesi icin kisayollar (Test Sahnesi Kur menusu koyar, oyun sahnelerinde yok):
 ///  F1: +10 Altin    F2: can, stamina ve sise dolar    F3: yanina bir iskelet dogar    F4: cantayi bosalt
+///  F5: yetenek agacini ve yukseltmeleri sifirla
+/// Test sahnesi acilinca (ve olup yeniden dogunca) altin Start Gold'un altindaysa ona tamamlanir.
 /// </summary>
 public class DevCheats : MonoBehaviour
 {
     [SerializeField] private GameObject skeletonPrefab;
     [SerializeField, Min(1)] private int goldAmount = 10;
+    [Tooltip("Sahne basinda altin bu miktarin altindaysa tamamlanir (sadece test)")]
+    [SerializeField, Min(0)] private int startGold = 99;
+
+    private void Start()
+    {
+        int have = Inventory.Count(ItemDefinition.Gold);
+        if (have < startGold) Inventory.Add(ItemDefinition.Gold, startGold - have);
+    }
 
     private void Update()
     {
@@ -34,11 +44,12 @@ public class DevCheats : MonoBehaviour
             go.transform.localScale = new Vector3(Mathf.Abs(s.x) * k * dir, Mathf.Abs(s.y) * k, 1f);  // oyuncuya baksin
         }
         if (kb.f4Key.wasPressedThisFrame) Inventory.Clear();
+        if (kb.f5Key.wasPressedThisFrame) PlayerUpgrades.Clear();
     }
 
     private void OnGUI()
     {
         GUI.color = new Color(1f, 1f, 1f, 0.6f);
-        GUI.Label(new Rect(Screen.width - 330, 10, 320, 22), "TEST  F1 +Altın  F2 doldur  F3 iskelet  F4 çanta boşalt");
+        GUI.Label(new Rect(Screen.width - 470, 10, 460, 22), "TEST  F1 +Altın  F2 doldur  F3 iskelet  F4 çanta boşalt  F5 yetenek sıfırla");
     }
 }
