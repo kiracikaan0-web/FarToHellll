@@ -160,7 +160,7 @@ public class Checkpoint : MonoBehaviour
             playerNear = near;
             if (prompt != null) prompt.SetActive(near);
         }
-        bool charms = isLit && Charms.OwnedCount > 0;
+        bool charms = isLit;   // muska olmasa da panel acilsin (bos slotlar ve "?" kartlari gorunur)
         if (near && promptText != null) promptText.text = isLit ? (charms ? restPrompt + "      " + charmPrompt : restPrompt) : lightPrompt;
 
         if (!near || PauseMenu.BlocksGameplayInput) return;
