@@ -1,0 +1,932 @@
+fileFormatVersion: 2
+guid: 361ff6e70f35ee3479dae1c2c58c9ead
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 167556885903468357
+    second: SkeletonBoneBreakWalk_Sheet_0
+  - first:
+      213: 6802663545971365666
+    second: SkeletonBoneBreakWalk_Sheet_1
+  - first:
+      213: -8686829800840802953
+    second: SkeletonBoneBreakWalk_Sheet_2
+  - first:
+      213: 2628133020246218630
+    second: SkeletonBoneBreakWalk_Sheet_3
+  - first:
+      213: -6790279270192340915
+    second: SkeletonBoneBreakWalk_Sheet_4
+  - first:
+      213: -7487040684950165619
+    second: SkeletonBoneBreakWalk_Sheet_5
+  - first:
+      213: -1511704775819807734
+    second: SkeletonBoneBreakWalk_Sheet_6
+  - first:
+      213: 2620183789148997854
+    second: SkeletonBoneBreakWalk_Sheet_7
+  - first:
+      213: 2084684252877841854
+    second: SkeletonBoneBreakWalk_Sheet_8
+  - first:
+      213: -4252560781543775730
+    second: SkeletonBoneBreakWalk_Sheet_9
+  - first:
+      213: -5297527321147916403
+    second: SkeletonBoneBreakWalk_Sheet_10
+  - first:
+      213: 6007205286108674182
+    second: SkeletonBoneBreakWalk_Sheet_11
+  - first:
+      213: -1863438830709538982
+    second: SkeletonBoneBreakWalk_Sheet_12
+  - first:
+      213: 2155768792717656206
+    second: SkeletonBoneBreakWalk_Sheet_13
+  - first:
+      213: -669861552636368559
+    second: SkeletonBoneBreakWalk_Sheet_14
+  - first:
+      213: -5386164679823992527
+    second: SkeletonBoneBreakWalk_Sheet_15
+  - first:
+      213: -231488743607940673
+    second: SkeletonBoneBreakWalk_Sheet_16
+  - first:
+      213: 5625753507357754158
+    second: SkeletonBoneBreakWalk_Sheet_17
+  - first:
+      213: -7121019266782567366
+    second: SkeletonBoneBreakWalk_Sheet_18
+  - first:
+      213: 3058690194832419551
+    second: SkeletonBoneBreakWalk_Sheet_19
+  - first:
+      213: 4960162568302517416
+    second: SkeletonBoneBreakWalk_Sheet_20
+  - first:
+      213: -6458939121946071
+    second: SkeletonBoneBreakWalk_Sheet_21
+  - first:
+      213: -377648680943716021
+    second: SkeletonBoneBreakWalk_Sheet_22
+  - first:
+      213: -8455511415672907687
+    second: SkeletonBoneBreakWalk_Sheet_23
+  - first:
+      213: 6226374932960512031
+    second: SkeletonBoneBreakWalk_Sheet_24
+  - first:
+      213: 5008908094020589982
+    second: SkeletonBoneBreakWalk_Sheet_25
+  - first:
+      213: 3147487848821876477
+    second: SkeletonBoneBreakWalk_Sheet_26
+  - first:
+      213: -8938345117046341039
+    second: SkeletonBoneBreakWalk_Sheet_27
+  - first:
+      213: 6191745203488081260
+    second: SkeletonBoneBreakWalk_Sheet_28
+  - first:
+      213: -2204459005024739406
+    second: SkeletonBoneBreakWalk_Sheet_29
+  - first:
+      213: -5857563313119152689
+    second: SkeletonBoneBreakWalk_Sheet_30
+  - first:
+      213: 4346919054836790384
+    second: SkeletonBoneBreakWalk_0
+  - first:
+      213: -2274324538895442204
+    second: SkeletonBoneBreakWalk_1
+  - first:
+      213: -7424793099930559551
+    second: SkeletonBoneBreakWalk_2
+  - first:
+      213: 3592460363226024543
+    second: SkeletonBoneBreakWalk_3
+  - first:
+      213: 2958401927224419153
+    second: SkeletonBoneBreakWalk_4
+  - first:
+      213: -1571339271367675945
+    second: SkeletonBoneBreakWalk_5
+  - first:
+      213: 7206398220133611361
+    second: SkeletonBoneBreakWalk_6
+  - first:
+      213: 8898646182424091251
+    second: SkeletonBoneBreakWalk_7
+  - first:
+      213: 1495735656135599989
+    second: SkeletonBoneBreakWalk_8
+  - first:
+      213: -1451043838704842889
+    second: SkeletonBoneBreakWalk_9
+  - first:
+      213: 1642618906045314213
+    second: SkeletonBoneBreakWalk_10
+  - first:
+      213: 3700277951387718764
+    second: SkeletonBoneBreakWalk_11
+  - first:
+      213: 6874609460941395928
+    second: SkeletonBoneBreakWalk_12
+  - first:
+      213: -998152593971939981
+    second: SkeletonBoneBreakWalk_13
+  - first:
+      213: -3744146650085508496
+    second: SkeletonBoneBreakWalk_14
+  - first:
+      213: 2421782722431269531
+    second: SkeletonBoneBreakWalk_15
+  - first:
+      213: -359588522041229842
+    second: SkeletonBoneBreakWalk_16
+  - first:
+      213: -8394735072621636659
+    second: SkeletonBoneBreakWalk_17
+  - first:
+      213: -1302314833042395226
+    second: SkeletonBoneBreakWalk_18
+  - first:
+      213: 2114211741836077628
+    second: SkeletonBoneBreakWalk_19
+  - first:
+      213: 947570471863444353
+    second: SkeletonBoneBreakWalk_20
+  - first:
+      213: -815347734365055229
+    second: SkeletonBoneBreakWalk_21
+  - first:
+      213: 3424646882884458252
+    second: SkeletonBoneBreakWalk_22
+  - first:
+      213: -3020114309045069987
+    second: SkeletonBoneBreakWalk_23
+  - first:
+      213: 353835365313835842
+    second: SkeletonBoneBreakWalk_24
+  - first:
+      213: -5587605732446607480
+    second: SkeletonBoneBreakWalk_25
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 140
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: SkeletonBoneBreakWalk_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2040
+        width: 960
+        height: 680
+      alignment: 9
+      pivot: {x: 0.6458333, y: 0.03071}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0747ce279db535c30800000000000000
+      internalID: 4346919054836790384
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SkeletonBoneBreakWalk_1
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 2040
+        width: 960
+        height: 680
+      alignment: 9
+      pivot: {x: 0.6458333, y: 0.03071}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4eede2bb1e9ff60e0800000000000000
+      internalID: -2274324538895442204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SkeletonBoneBreakWalk_2
+      rect:
+        serializedVersion: 2
+        x: 1920
+        y: 2040
+        width: 960
+        height: 680
+      alignment: 9
+      pivot: {x: 0.6458333, y: 0.03071}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1cb1edb8306d5f890800000000000000
+      internalID: -7424793099930559551
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SkeletonBoneBreakWalk_3
+      rect:
+        serializedVersion: 2
+        x: 2880
+        y: 2040
+        width: 960
+        height: 680
+      alignment: 9
+      pivot: {x: 0.6458333, y: 0.03071}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5a02cbaaabfad130800000000000000
+      internalID: 3592460363226024543
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SkeletonBoneBreakWalk_4
+      rect:
+        serializedVersion: 2
+        x: 3840
+        y: 2040
+        width: 960
+        height: 680
+      alignment: 9
+      pivot: {x: 0.6458333, y: 0.03071}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 153ea07e0ea5e0920800000000000000
+      internalID: 2958401927224419153
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SkeletonBoneBreakWalk_5
+      rect:
+        serializedVersion: 2
+        x: 4800
+        y: 2040
+        width: 960
+        height: 680
+      alignment: 9
+      pivot: {x: 0.6458333, y: 0.03071}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7df228c024b713ae0800000000000000
+      internalID: -1571339271367675945
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SkeletonBoneBreakWalk_6
+      rect:
+        serializedVersion: 2
+        x: 5760
+        y: 2040
+        width: 960
+        height: 680
+      alignment: 9
+      pivot: {x: 0.6458333, y: 0.03071}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16732150005420460800000000000000
+      internalID: 7206398220133611361
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SkeletonBoneBreakWalk_7
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1360
+        width: 960
+        height: 680
+      alignment: 9
+      pivot: {x: 0.6458333, y: 0.03071}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37a164d4e875e7b70800000000000000
+      internalID: 8898646182424091251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SkeletonBoneBreakWalk_8
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 1360
+        width: 960
+        height: 680
+      alignment: 9
+      pivot: {x: 0.6458333, y: 0.03071}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57729dd87abe1c410800000000000000
+      internalID: 1495735656135599989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SkeletonBoneBreakWalk_9
+      rect:
+        serializedVersion: 2
+        x: 1920
+        y: 1360
+        width: 960
+        height: 680
+      alignment: 9
+      pivot: {x: 0.6458333, y: 0.03071}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7778a70115bdcdbe0800000000000000
+      internalID: -1451043838704842889
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SkeletonBoneBreakWalk_10
+      rect:
+        serializedVersion: 2
+        x: 2880
+        y: 1360
+        width: 960
+        height: 680
+      alignment: 9
+      pivot: {x: 0.6458333, y: 0.03071}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a4fb2c2131cbc610800000000000000
+      internalID: 1642618906045314213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SkeletonBoneBreakWalk_11
+      rect:
+        serializedVersion: 2
+        x: 3840
+        y: 1360
+        width: 960
+        height: 680
+      alignment: 9
+      pivot: {x: 0.6458333, y: 0.03071}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c64dcae11370a5330800000000000000
+      internalID: 3700277951387718764
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SkeletonBoneBreakWalk_12
+      rect:
+        serializedVersion: 2
+        x: 4800
+        y: 1360
+        width: 960
+        height: 680
+      alignment: 9
+      pivot: {x: 0.6458333, y: 0.03071}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d793f8a1e4876f50800000000000000
+      internalID: 6874609460941395928
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SkeletonBoneBreakWalk_13
+      rect:
+        serializedVersion: 2
+        x: 5760
+        y: 1360
+        width: 960
+        height: 680
+      alignment: 9
+      pivot: {x: 0.6458333, y: 0.03071}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 375faa41189d522f0800000000000000
+      internalID: -998152593971939981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SkeletonBoneBreakWalk_14
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 680
+        width: 960
+        height: 680
+      alignment: 9
+      pivot: {x: 0.6458333, y: 0.03071}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07a3fa6857e1a0cc0800000000000000
+      internalID: -3744146650085508496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SkeletonBoneBreakWalk_15
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 680
+        width: 960
+        height: 680
+      alignment: 9
+      pivot: {x: 0.6458333, y: 0.03071}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9ab1bd0e86eb9120800000000000000
+      internalID: 2421782722431269531
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SkeletonBoneBreakWalk_16
+      rect:
+        serializedVersion: 2
+        x: 1920
+        y: 680
+        width: 960
+        height: 680
+      alignment: 9
+      pivot: {x: 0.6458333, y: 0.03071}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eedbc66f42c720bf0800000000000000
+      internalID: -359588522041229842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SkeletonBoneBreakWalk_17
+      rect:
+        serializedVersion: 2
+        x: 2880
+        y: 680
+        width: 960
+        height: 680
+      alignment: 9
+      pivot: {x: 0.6458333, y: 0.03071}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc3dfdcbde8ef7b80800000000000000
+      internalID: -8394735072621636659
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SkeletonBoneBreakWalk_18
+      rect:
+        serializedVersion: 2
+        x: 3840
+        y: 680
+        width: 960
+        height: 680
+      alignment: 9
+      pivot: {x: 0.6458333, y: 0.03071}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6af29ce2f8f3dede0800000000000000
+      internalID: -1302314833042395226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SkeletonBoneBreakWalk_19
+      rect:
+        serializedVersion: 2
+        x: 4800
+        y: 680
+        width: 960
+        height: 680
+      alignment: 9
+      pivot: {x: 0.6458333, y: 0.03071}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3a691ca060375d10800000000000000
+      internalID: 2114211741836077628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SkeletonBoneBreakWalk_20
+      rect:
+        serializedVersion: 2
+        x: 5760
+        y: 680
+        width: 960
+        height: 680
+      alignment: 9
+      pivot: {x: 0.6458333, y: 0.03071}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 183e11fd252762d00800000000000000
+      internalID: 947570471863444353
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SkeletonBoneBreakWalk_21
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 960
+        height: 680
+      alignment: 9
+      pivot: {x: 0.6458333, y: 0.03071}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30750c43e8d4fa4f0800000000000000
+      internalID: -815347734365055229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SkeletonBoneBreakWalk_22
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 0
+        width: 960
+        height: 680
+      alignment: 9
+      pivot: {x: 0.6458333, y: 0.03071}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c071a77023ac68f20800000000000000
+      internalID: 3424646882884458252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SkeletonBoneBreakWalk_23
+      rect:
+        serializedVersion: 2
+        x: 1920
+        y: 0
+        width: 960
+        height: 680
+      alignment: 9
+      pivot: {x: 0.6458333, y: 0.03071}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d575b4489066616d0800000000000000
+      internalID: -3020114309045069987
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SkeletonBoneBreakWalk_24
+      rect:
+        serializedVersion: 2
+        x: 2880
+        y: 0
+        width: 960
+        height: 680
+      alignment: 9
+      pivot: {x: 0.6458333, y: 0.03071}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 243708ad36319e400800000000000000
+      internalID: 353835365313835842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SkeletonBoneBreakWalk_25
+      rect:
+        serializedVersion: 2
+        x: 3840
+        y: 0
+        width: 960
+        height: 680
+      alignment: 9
+      pivot: {x: 0.6458333, y: 0.03071}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8876594d036d472b0800000000000000
+      internalID: -5587605732446607480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      SkeletonBoneBreakWalk_0: 4346919054836790384
+      SkeletonBoneBreakWalk_1: -2274324538895442204
+      SkeletonBoneBreakWalk_10: 1642618906045314213
+      SkeletonBoneBreakWalk_11: 3700277951387718764
+      SkeletonBoneBreakWalk_12: 6874609460941395928
+      SkeletonBoneBreakWalk_13: -998152593971939981
+      SkeletonBoneBreakWalk_14: -3744146650085508496
+      SkeletonBoneBreakWalk_15: 2421782722431269531
+      SkeletonBoneBreakWalk_16: -359588522041229842
+      SkeletonBoneBreakWalk_17: -8394735072621636659
+      SkeletonBoneBreakWalk_18: -1302314833042395226
+      SkeletonBoneBreakWalk_19: 2114211741836077628
+      SkeletonBoneBreakWalk_2: -7424793099930559551
+      SkeletonBoneBreakWalk_20: 947570471863444353
+      SkeletonBoneBreakWalk_21: -815347734365055229
+      SkeletonBoneBreakWalk_22: 3424646882884458252
+      SkeletonBoneBreakWalk_23: -3020114309045069987
+      SkeletonBoneBreakWalk_24: 353835365313835842
+      SkeletonBoneBreakWalk_25: -5587605732446607480
+      SkeletonBoneBreakWalk_3: 3592460363226024543
+      SkeletonBoneBreakWalk_4: 2958401927224419153
+      SkeletonBoneBreakWalk_5: -1571339271367675945
+      SkeletonBoneBreakWalk_6: 7206398220133611361
+      SkeletonBoneBreakWalk_7: 8898646182424091251
+      SkeletonBoneBreakWalk_8: 1495735656135599989
+      SkeletonBoneBreakWalk_9: -1451043838704842889
+      SkeletonBoneBreakWalk_Sheet_0: 167556885903468357
+      SkeletonBoneBreakWalk_Sheet_1: 6802663545971365666
+      SkeletonBoneBreakWalk_Sheet_10: -5297527321147916403
+      SkeletonBoneBreakWalk_Sheet_11: 6007205286108674182
+      SkeletonBoneBreakWalk_Sheet_12: -1863438830709538982
+      SkeletonBoneBreakWalk_Sheet_13: 2155768792717656206
+      SkeletonBoneBreakWalk_Sheet_14: -669861552636368559
+      SkeletonBoneBreakWalk_Sheet_15: -5386164679823992527
+      SkeletonBoneBreakWalk_Sheet_16: -231488743607940673
+      SkeletonBoneBreakWalk_Sheet_17: 5625753507357754158
+      SkeletonBoneBreakWalk_Sheet_18: -7121019266782567366
+      SkeletonBoneBreakWalk_Sheet_19: 3058690194832419551
+      SkeletonBoneBreakWalk_Sheet_2: -8686829800840802953
+      SkeletonBoneBreakWalk_Sheet_20: 4960162568302517416
+      SkeletonBoneBreakWalk_Sheet_21: -6458939121946071
+      SkeletonBoneBreakWalk_Sheet_22: -377648680943716021
+      SkeletonBoneBreakWalk_Sheet_23: -8455511415672907687
+      SkeletonBoneBreakWalk_Sheet_24: 6226374932960512031
+      SkeletonBoneBreakWalk_Sheet_25: 5008908094020589982
+      SkeletonBoneBreakWalk_Sheet_26: 3147487848821876477
+      SkeletonBoneBreakWalk_Sheet_27: -8938345117046341039
+      SkeletonBoneBreakWalk_Sheet_28: 6191745203488081260
+      SkeletonBoneBreakWalk_Sheet_29: -2204459005024739406
+      SkeletonBoneBreakWalk_Sheet_3: 2628133020246218630
+      SkeletonBoneBreakWalk_Sheet_30: -5857563313119152689
+      SkeletonBoneBreakWalk_Sheet_4: -6790279270192340915
+      SkeletonBoneBreakWalk_Sheet_5: -7487040684950165619
+      SkeletonBoneBreakWalk_Sheet_6: -1511704775819807734
+      SkeletonBoneBreakWalk_Sheet_7: 2620183789148997854
+      SkeletonBoneBreakWalk_Sheet_8: 2084684252877841854
+      SkeletonBoneBreakWalk_Sheet_9: -4252560781543775730
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

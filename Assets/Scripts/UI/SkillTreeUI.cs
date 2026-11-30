@@ -263,7 +263,7 @@ public class SkillTreeUI : MonoBehaviour
             "Hasar  %" + Mathf.RoundToInt(PlayerUpgrades.DamageMultiplier * 100f) +
             "     Can  " + (h != null ? h.Max.ToString() : "-") +
             "     Stamina  " + (st != null ? Mathf.RoundToInt(st.Max).ToString() : "-") +
-            "     Şişe  " + (fl != null ? fl.MaxCharges.ToString() : "-") +
+            "     Kemik  " + (fl != null ? fl.MaxCharges.ToString() : "-") +
             (PlayerUpgrades.LifeSteal > 0 ? "     Kan Emme  +" + PlayerUpgrades.LifeSteal : "");
     }
 

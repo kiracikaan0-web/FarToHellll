@@ -1,0 +1,852 @@
+fileFormatVersion: 2
+guid: f71074ae9572a0c4a81679a3ab4f09a6
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6507391423732598406
+    second: FlyingSkull_Fly_Sheet_0
+  - first:
+      213: 366611548628824554
+    second: FlyingSkull_Fly_Sheet_1
+  - first:
+      213: -6695746469993494554
+    second: FlyingSkull_Fly_Sheet_2
+  - first:
+      213: 256690305101779875
+    second: FlyingSkull_Fly_Sheet_3
+  - first:
+      213: -8490401123408843825
+    second: FlyingSkull_Fly_Sheet_4
+  - first:
+      213: 6331976627005778125
+    second: FlyingSkull_Fly_Sheet_5
+  - first:
+      213: -6968227445146604414
+    second: FlyingSkull_Fly_Sheet_6
+  - first:
+      213: 122212012742256475
+    second: FlyingSkull_Fly_Sheet_7
+  - first:
+      213: -3823471717935392098
+    second: FlyingSkull_Fly_Sheet_8
+  - first:
+      213: 8801989865906101155
+    second: FlyingSkull_Fly_Sheet_9
+  - first:
+      213: -8097118892433376297
+    second: FlyingSkull_Fly_Sheet_10
+  - first:
+      213: 9166641457799965590
+    second: FlyingSkull_Fly_Sheet_11
+  - first:
+      213: 2580544576246000391
+    second: FlyingSkull_Fly_Sheet_12
+  - first:
+      213: 7180336967476568386
+    second: FlyingSkull_Fly_Sheet_13
+  - first:
+      213: -5578739363800525948
+    second: FlyingSkull_Fly_Sheet_14
+  - first:
+      213: 1614877383179960335
+    second: FlyingSkull_Fly_Sheet_15
+  - first:
+      213: -5844394233737093993
+    second: FlyingSkull_Fly_Sheet_16
+  - first:
+      213: -8040570985944926851
+    second: FlyingSkull_Fly_Sheet_17
+  - first:
+      213: -4578295594930843558
+    second: FlyingSkull_Fly_Sheet_18
+  - first:
+      213: -8551289855375375926
+    second: FlyingSkull_Fly_Sheet_19
+  - first:
+      213: -3123945995193286951
+    second: FlyingSkull_Fly_Sheet_20
+  - first:
+      213: 901286832130779957
+    second: FlyingSkull_Fly_Sheet_21
+  - first:
+      213: -6372299846388652319
+    second: FlyingSkull_Fly_Sheet_22
+  - first:
+      213: -7374338847774096779
+    second: FlyingSkull_Fly_Sheet_23
+  - first:
+      213: -4246621363226388348
+    second: FlyingSkull_0
+  - first:
+      213: -1754095367816093519
+    second: FlyingSkull_1
+  - first:
+      213: 2841089294467124464
+    second: FlyingSkull_2
+  - first:
+      213: 6075432505504382910
+    second: FlyingSkull_3
+  - first:
+      213: -4443167298712426406
+    second: FlyingSkull_4
+  - first:
+      213: -1750717176144606996
+    second: FlyingSkull_5
+  - first:
+      213: -1619489889161642081
+    second: FlyingSkull_6
+  - first:
+      213: 1854608774924022557
+    second: FlyingSkull_7
+  - first:
+      213: 1512717702676875363
+    second: FlyingSkull_8
+  - first:
+      213: -8287350478426305155
+    second: FlyingSkull_9
+  - first:
+      213: 7891710520786531065
+    second: FlyingSkull_10
+  - first:
+      213: 5390049710009460708
+    second: FlyingSkull_11
+  - first:
+      213: -2895735810514001915
+    second: FlyingSkull_12
+  - first:
+      213: 4279885317323308840
+    second: FlyingSkull_13
+  - first:
+      213: -7338841939828106348
+    second: FlyingSkull_14
+  - first:
+      213: 9024516323035861471
+    second: FlyingSkull_15
+  - first:
+      213: 6200484212690225644
+    second: FlyingSkull_16
+  - first:
+      213: -1278315822597364598
+    second: FlyingSkull_17
+  - first:
+      213: 7332518019536451062
+    second: FlyingSkull_18
+  - first:
+      213: -9055521728059578195
+    second: FlyingSkull_19
+  - first:
+      213: -978463558445635216
+    second: FlyingSkull_20
+  - first:
+      213: -3197645466088203062
+    second: FlyingSkull_21
+  - first:
+      213: -6617016080205446082
+    second: FlyingSkull_22
+  - first:
+      213: 604534690030611463
+    second: FlyingSkull_23
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 110
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 16384
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: FlyingSkull_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 680
+        height: 470
+      alignment: 9
+      pivot: {x: 0.485, y: 0.451}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4885e45ae58f015c0800000000000000
+      internalID: -4246621363226388348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlyingSkull_1
+      rect:
+        serializedVersion: 2
+        x: 680
+        y: 0
+        width: 680
+        height: 470
+      alignment: 9
+      pivot: {x: 0.485, y: 0.451}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b0e92b7e8338a7e0800000000000000
+      internalID: -1754095367816093519
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlyingSkull_2
+      rect:
+        serializedVersion: 2
+        x: 1360
+        y: 0
+        width: 680
+        height: 470
+      alignment: 9
+      pivot: {x: 0.485, y: 0.451}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0fcc0eb19a39d6720800000000000000
+      internalID: 2841089294467124464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlyingSkull_3
+      rect:
+        serializedVersion: 2
+        x: 2040
+        y: 0
+        width: 680
+        height: 470
+      alignment: 9
+      pivot: {x: 0.485, y: 0.451}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebf337bbca5405450800000000000000
+      internalID: 6075432505504382910
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlyingSkull_4
+      rect:
+        serializedVersion: 2
+        x: 2720
+        y: 0
+        width: 680
+        height: 470
+      alignment: 9
+      pivot: {x: 0.485, y: 0.451}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a582d9af1e2b652c0800000000000000
+      internalID: -4443167298712426406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlyingSkull_5
+      rect:
+        serializedVersion: 2
+        x: 3400
+        y: 0
+        width: 680
+        height: 470
+      alignment: 9
+      pivot: {x: 0.485, y: 0.451}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce8c9b5010434b7e0800000000000000
+      internalID: -1750717176144606996
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlyingSkull_6
+      rect:
+        serializedVersion: 2
+        x: 4080
+        y: 0
+        width: 680
+        height: 470
+      alignment: 9
+      pivot: {x: 0.485, y: 0.451}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9ffe27b68a6689e0800000000000000
+      internalID: -1619489889161642081
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlyingSkull_7
+      rect:
+        serializedVersion: 2
+        x: 4760
+        y: 0
+        width: 680
+        height: 470
+      alignment: 9
+      pivot: {x: 0.485, y: 0.451}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d133baacad4ecb910800000000000000
+      internalID: 1854608774924022557
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlyingSkull_8
+      rect:
+        serializedVersion: 2
+        x: 5440
+        y: 0
+        width: 680
+        height: 470
+      alignment: 9
+      pivot: {x: 0.485, y: 0.451}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36800816cb04ef410800000000000000
+      internalID: 1512717702676875363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlyingSkull_9
+      rect:
+        serializedVersion: 2
+        x: 6120
+        y: 0
+        width: 680
+        height: 470
+      alignment: 9
+      pivot: {x: 0.485, y: 0.451}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7d8c3ce5aa6dfc80800000000000000
+      internalID: -8287350478426305155
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlyingSkull_10
+      rect:
+        serializedVersion: 2
+        x: 6800
+        y: 0
+        width: 680
+        height: 470
+      alignment: 9
+      pivot: {x: 0.485, y: 0.451}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f2b1b518ecf48d60800000000000000
+      internalID: 7891710520786531065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlyingSkull_11
+      rect:
+        serializedVersion: 2
+        x: 7480
+        y: 0
+        width: 680
+        height: 470
+      alignment: 9
+      pivot: {x: 0.485, y: 0.451}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e7afce47ad4dca40800000000000000
+      internalID: 5390049710009460708
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlyingSkull_12
+      rect:
+        serializedVersion: 2
+        x: 8160
+        y: 0
+        width: 680
+        height: 470
+      alignment: 9
+      pivot: {x: 0.485, y: 0.451}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5006fe26f9740d7d0800000000000000
+      internalID: -2895735810514001915
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlyingSkull_13
+      rect:
+        serializedVersion: 2
+        x: 8840
+        y: 0
+        width: 680
+        height: 470
+      alignment: 9
+      pivot: {x: 0.485, y: 0.451}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82f37723505356b30800000000000000
+      internalID: 4279885317323308840
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlyingSkull_14
+      rect:
+        serializedVersion: 2
+        x: 9520
+        y: 0
+        width: 680
+        height: 470
+      alignment: 9
+      pivot: {x: 0.485, y: 0.451}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49b9ec97322372a90800000000000000
+      internalID: -7338841939828106348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlyingSkull_15
+      rect:
+        serializedVersion: 2
+        x: 10200
+        y: 0
+        width: 680
+        height: 470
+      alignment: 9
+      pivot: {x: 0.485, y: 0.451}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd1544828c58d3d70800000000000000
+      internalID: 9024516323035861471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlyingSkull_16
+      rect:
+        serializedVersion: 2
+        x: 10880
+        y: 0
+        width: 680
+        height: 470
+      alignment: 9
+      pivot: {x: 0.485, y: 0.451}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce981d43a8b8c0650800000000000000
+      internalID: 6200484212690225644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlyingSkull_17
+      rect:
+        serializedVersion: 2
+        x: 11560
+        y: 0
+        width: 680
+        height: 470
+      alignment: 9
+      pivot: {x: 0.485, y: 0.451}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a84a25b3882824ee0800000000000000
+      internalID: -1278315822597364598
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlyingSkull_18
+      rect:
+        serializedVersion: 2
+        x: 12240
+        y: 0
+        width: 680
+        height: 470
+      alignment: 9
+      pivot: {x: 0.485, y: 0.451}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f5fe971a4652c560800000000000000
+      internalID: 7332518019536451062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlyingSkull_19
+      rect:
+        serializedVersion: 2
+        x: 12920
+        y: 0
+        width: 680
+        height: 470
+      alignment: 9
+      pivot: {x: 0.485, y: 0.451}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da86d2f67f2545280800000000000000
+      internalID: -9055521728059578195
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlyingSkull_20
+      rect:
+        serializedVersion: 2
+        x: 13600
+        y: 0
+        width: 680
+        height: 470
+      alignment: 9
+      pivot: {x: 0.485, y: 0.451}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 079ee25e39ccb62f0800000000000000
+      internalID: -978463558445635216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlyingSkull_21
+      rect:
+        serializedVersion: 2
+        x: 14280
+        y: 0
+        width: 680
+        height: 470
+      alignment: 9
+      pivot: {x: 0.485, y: 0.451}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: acc9c24f36eaf93d0800000000000000
+      internalID: -3197645466088203062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlyingSkull_22
+      rect:
+        serializedVersion: 2
+        x: 14960
+        y: 0
+        width: 680
+        height: 470
+      alignment: 9
+      pivot: {x: 0.485, y: 0.451}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e348e4afee2ab24a0800000000000000
+      internalID: -6617016080205446082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlyingSkull_23
+      rect:
+        serializedVersion: 2
+        x: 15640
+        y: 0
+        width: 680
+        height: 470
+      alignment: 9
+      pivot: {x: 0.485, y: 0.451}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70cecadf81db36800800000000000000
+      internalID: 604534690030611463
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      FlyingSkull_0: -4246621363226388348
+      FlyingSkull_1: -1754095367816093519
+      FlyingSkull_10: 7891710520786531065
+      FlyingSkull_11: 5390049710009460708
+      FlyingSkull_12: -2895735810514001915
+      FlyingSkull_13: 4279885317323308840
+      FlyingSkull_14: -7338841939828106348
+      FlyingSkull_15: 9024516323035861471
+      FlyingSkull_16: 6200484212690225644
+      FlyingSkull_17: -1278315822597364598
+      FlyingSkull_18: 7332518019536451062
+      FlyingSkull_19: -9055521728059578195
+      FlyingSkull_2: 2841089294467124464
+      FlyingSkull_20: -978463558445635216
+      FlyingSkull_21: -3197645466088203062
+      FlyingSkull_22: -6617016080205446082
+      FlyingSkull_23: 604534690030611463
+      FlyingSkull_3: 6075432505504382910
+      FlyingSkull_4: -4443167298712426406
+      FlyingSkull_5: -1750717176144606996
+      FlyingSkull_6: -1619489889161642081
+      FlyingSkull_7: 1854608774924022557
+      FlyingSkull_8: 1512717702676875363
+      FlyingSkull_9: -8287350478426305155
+      FlyingSkull_Fly_Sheet_0: -6507391423732598406
+      FlyingSkull_Fly_Sheet_1: 366611548628824554
+      FlyingSkull_Fly_Sheet_10: -8097118892433376297
+      FlyingSkull_Fly_Sheet_11: 9166641457799965590
+      FlyingSkull_Fly_Sheet_12: 2580544576246000391
+      FlyingSkull_Fly_Sheet_13: 7180336967476568386
+      FlyingSkull_Fly_Sheet_14: -5578739363800525948
+      FlyingSkull_Fly_Sheet_15: 1614877383179960335
+      FlyingSkull_Fly_Sheet_16: -5844394233737093993
+      FlyingSkull_Fly_Sheet_17: -8040570985944926851
+      FlyingSkull_Fly_Sheet_18: -4578295594930843558
+      FlyingSkull_Fly_Sheet_19: -8551289855375375926
+      FlyingSkull_Fly_Sheet_2: -6695746469993494554
+      FlyingSkull_Fly_Sheet_20: -3123945995193286951
+      FlyingSkull_Fly_Sheet_21: 901286832130779957
+      FlyingSkull_Fly_Sheet_22: -6372299846388652319
+      FlyingSkull_Fly_Sheet_23: -7374338847774096779
+      FlyingSkull_Fly_Sheet_3: 256690305101779875
+      FlyingSkull_Fly_Sheet_4: -8490401123408843825
+      FlyingSkull_Fly_Sheet_5: 6331976627005778125
+      FlyingSkull_Fly_Sheet_6: -6968227445146604414
+      FlyingSkull_Fly_Sheet_7: 122212012742256475
+      FlyingSkull_Fly_Sheet_8: -3823471717935392098
+      FlyingSkull_Fly_Sheet_9: 8801989865906101155
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

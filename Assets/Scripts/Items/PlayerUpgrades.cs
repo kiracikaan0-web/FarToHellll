@@ -37,7 +37,7 @@ public static class SkillTree
         N("g4", Branch.Power, 3, "Keskin Kılıç III", "Kılıç hasarı +%15.", 25, Stat.DamagePercent, 15),
 
         N("d1", Branch.Vitality, 0, "Kemik Zırh I", "Maksimum can +20.", 5, Stat.MaxHealth, 20),
-        N("d2", Branch.Vitality, 1, "Şifalı Şişe", "Şişe +15 daha fazla can doldurur.", 10, Stat.FlaskHeal, 15),
+        N("d2", Branch.Vitality, 1, "Şifalı Kemik", "Kırılan kemik +15 daha fazla can doldurur.", 10, Stat.FlaskHeal, 15),
         N("d3", Branch.Vitality, 2, "Kemik Zırh II", "Maksimum can +30.", 15, Stat.MaxHealth, 30),
         N("d4", Branch.Vitality, 3, "Sarsılmaz", "Vurulunca dokunulmazlık süresi +0,3 sn.", 25, Stat.Invulnerability, 0.3f),
 

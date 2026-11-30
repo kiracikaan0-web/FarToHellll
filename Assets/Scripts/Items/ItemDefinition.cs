@@ -93,7 +93,7 @@ public sealed class ItemDefinition
         });
 
     public static readonly ItemDefinition FlaskShard = new ItemDefinition(
-        "flask_shard", "Şişe Parçası", "Kalıcı: şişeye +1 kullanım hakkı ekler.", 1,
+        "flask_shard", "Kemik Kesesi", "Kalıcı: +1 iyileştirme kemiği taşırsın.", 1,
         PlaceholderIcons.Shard,
         ctx =>
         {
