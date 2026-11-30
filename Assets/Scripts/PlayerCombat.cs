@@ -166,7 +166,8 @@ public class PlayerCombat : MonoBehaviour
                 if (CanStartAttack)
                 {
                     // Yerdeyken agir saldiri acik: tusun basili tutulup tutulmadigini bekle (kisa basis = normal saldiri)
-                    if (heavyEnabled && movement.IsGrounded) { pressPending = true; pressStart = Time.time; }
+                    // Ruh Vurusu yetenek agacindan (Guc II) acilir; acilmadiysa basili tutmak normal saldiri yapar.
+                    if (heavyEnabled && PlayerUpgrades.HasSpiritStrike && movement.IsGrounded) { pressPending = true; pressStart = Time.time; }
                     else if (movement.Stamina.TrySpend(attackStaminaCost)) StartAttack(AttackState.Attack);
                 }
             }

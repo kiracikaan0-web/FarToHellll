@@ -32,7 +32,7 @@ public static class SkillTree
     public static readonly Node[] Nodes =
     {
         N("g1", Branch.Power, 0, "Keskin Kılıç I", "Kılıç hasarı +%10.", 5, Stat.DamagePercent, 10),
-        N("g2", Branch.Power, 1, "Keskin Kılıç II", "Kılıç hasarı +%10.", 10, Stat.DamagePercent, 10),
+        N("g2", Branch.Power, 1, "Ruh Vuruşu", "Kılıç hasarı +%10. Ruh Vuruşu açılır: sol tıkı basılı tut, bırak; ileri ruh dalgası fırlatır.", 10, Stat.DamagePercent, 10),
         N("g3", Branch.Power, 2, "Kan Emme", "Düşmana her isabette 2 can kazanırsın.", 15, Stat.LifeSteal, 2),
         N("g4", Branch.Power, 3, "Keskin Kılıç III", "Kılıç hasarı +%15.", 25, Stat.DamagePercent, 15),
 
@@ -149,6 +149,8 @@ public static class PlayerUpgrades
     public static float ExtraInvulnerability => SkillTree.Total(SkillTree.Stat.Invulnerability);
     public static float BonusStamina => SkillTree.Total(SkillTree.Stat.MaxStamina);
     public static float StaminaRegenMultiplier => 1f + SkillTree.Total(SkillTree.Stat.StaminaRegenPercent) / 100f;
+    /// <summary>Agir saldiri / Ruh Vurusu (Guc II) acik mi.</summary>
+    public static bool HasSpiritStrike => SkillTree.IsUnlocked("g2");
     /// <summary>Yere cakilma (Ceviklik IV: Golge Adimi) acik mi.</summary>
     public static bool HasGroundSlam => SkillTree.IsUnlocked("c4");
     public static float DashCostMultiplier => Mathf.Max(0f, 1f - SkillTree.Total(SkillTree.Stat.DashCostPercent) / 100f);

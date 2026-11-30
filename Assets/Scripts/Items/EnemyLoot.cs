@@ -2,12 +2,12 @@ using UnityEngine;
 
 /// <summary>
 /// Dusman olunce esya dusurur.
-/// Bu component'i eklemesen de her dusman (EnemyBody olan her obje) varsayilan olarak 1 Altin dusurur.
+/// Bu component'i eklemesen de her dusman (EnemyBody olan her obje) varsayilan olarak 3 Altin dusurur.
 /// Bir dusmana farkli miktar vermek istersen ona bu component'i ekleyip ayarla.
 /// </summary>
 public class EnemyLoot : MonoBehaviour
 {
-    public const int DefaultGold = 1;
+    public const int DefaultGold = 3;
 
     [Tooltip("Dusurdugu altin (min, max)")]
     [SerializeField] private Vector2Int gold = new Vector2Int(DefaultGold, DefaultGold);
