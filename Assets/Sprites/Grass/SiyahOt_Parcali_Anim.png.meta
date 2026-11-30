@@ -1,0 +1,4696 @@
+fileFormatVersion: 2
+guid: c15fe8aa6cb35eb4b9ff52cde8311885
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6968033968191868884
+    second: SiyahOt_Parcali_Anim_0
+  - first:
+      213: 4860901317732902257
+    second: SiyahOt_Parcali_Anim_1
+  - first:
+      213: -7279716190381632770
+    second: SiyahOt_Parcali_Anim_2
+  - first:
+      213: 2317952036546890736
+    second: SiyahOt_Parcali_Anim_3
+  - first:
+      213: -2585515745029238623
+    second: SiyahOt_Parcali_Anim_4
+  - first:
+      213: -2506657605805237746
+    second: SiyahOt_Parcali_Anim_5
+  - first:
+      213: 321450455303993784
+    second: SiyahOt_Parcali_Anim_6
+  - first:
+      213: 8794826167973100713
+    second: SiyahOt_Parcali_Anim_7
+  - first:
+      213: 6465322381948335742
+    second: SiyahOt_Parcali_Anim_8
+  - first:
+      213: -1842060042365564204
+    second: SiyahOt_Parcali_Anim_9
+  - first:
+      213: -7202013106019042798
+    second: SiyahOt_Parcali_Anim_10
+  - first:
+      213: 3899175956107649094
+    second: SiyahOt_Parcali_Anim_11
+  - first:
+      213: 5456589648875423616
+    second: SiyahOt_Parcali_Anim_12
+  - first:
+      213: 3215733857878615494
+    second: SiyahOt_Parcali_Anim_13
+  - first:
+      213: 1609599641360877944
+    second: SiyahOt_Parcali_Anim_14
+  - first:
+      213: -5049745882211573838
+    second: SiyahOt_Parcali_Anim_15
+  - first:
+      213: -4366481077073591994
+    second: SiyahOt_Parcali_Anim_16
+  - first:
+      213: -5426469236861979096
+    second: SiyahOt_Parcali_Anim_17
+  - first:
+      213: 7204655540214016367
+    second: SiyahOt_Parcali_Anim_18
+  - first:
+      213: 2322493786300434008
+    second: SiyahOt_Parcali_Anim_19
+  - first:
+      213: -5621975437523121385
+    second: SiyahOt_Parcali_Anim_20
+  - first:
+      213: 4916397627059143842
+    second: SiyahOt_Parcali_Anim_21
+  - first:
+      213: -3714925526605710127
+    second: SiyahOt_Parcali_Anim_22
+  - first:
+      213: -5712075378058162178
+    second: SiyahOt_Parcali_Anim_23
+  - first:
+      213: -6805252549423667408
+    second: SiyahOt_Parcali_Anim_24
+  - first:
+      213: -8330302594231982042
+    second: SiyahOt_Parcali_Anim_25
+  - first:
+      213: 315753141979494018
+    second: SiyahOt_Parcali_Anim_26
+  - first:
+      213: -7840342732324466055
+    second: SiyahOt_Parcali_Anim_27
+  - first:
+      213: -7373636401954157660
+    second: SiyahOt_Parcali_Anim_28
+  - first:
+      213: 4077690071215190382
+    second: SiyahOt_Parcali_Anim_29
+  - first:
+      213: 5411579960469044361
+    second: SiyahOt_Parcali_Anim_30
+  - first:
+      213: 5027118745958600226
+    second: SiyahOt_Parcali_Anim_31
+  - first:
+      213: 4080462122558902956
+    second: SiyahOt_Parcali_Anim_32
+  - first:
+      213: 6253241120368360723
+    second: SiyahOt_Parcali_Anim_33
+  - first:
+      213: 5273117600889022781
+    second: SiyahOt_Parcali_Anim_34
+  - first:
+      213: -1156638907092623665
+    second: SiyahOt_Parcali_Anim_35
+  - first:
+      213: 1133081016032715648
+    second: SiyahOt_Parcali_Anim_36
+  - first:
+      213: -8559711459878792788
+    second: SiyahOt_Parcali_Anim_37
+  - first:
+      213: -2034694035227229711
+    second: SiyahOt_Parcali_Anim_38
+  - first:
+      213: 1700518114073844239
+    second: SiyahOt_Parcali_Anim_39
+  - first:
+      213: -8226408516737513509
+    second: SiyahOt_Parcali_Anim_40
+  - first:
+      213: 2761461568555761794
+    second: SiyahOt_Parcali_Anim_41
+  - first:
+      213: 7991970245699222800
+    second: SiyahOt_Parcali_Anim_42
+  - first:
+      213: -8554589063574378563
+    second: SiyahOt_Parcali_Anim_43
+  - first:
+      213: -7988136894511455685
+    second: SiyahOt_Parcali_Anim_44
+  - first:
+      213: -4108321510025149681
+    second: SiyahOt_Parcali_Anim_45
+  - first:
+      213: -4656511961591388292
+    second: SiyahOt_Parcali_Anim_46
+  - first:
+      213: -5193059693408171967
+    second: SiyahOt_Parcali_Anim_47
+  - first:
+      213: -8091177752317616174
+    second: SiyahOt_Parcali_Anim_48
+  - first:
+      213: -7927586354522797906
+    second: SiyahOt_Parcali_Anim_49
+  - first:
+      213: -5682848573586961293
+    second: SiyahOt_Parcali_Anim_50
+  - first:
+      213: 4930301172403951560
+    second: SiyahOt_Parcali_Anim_51
+  - first:
+      213: -7012647401480826065
+    second: SiyahOt_Parcali_Anim_52
+  - first:
+      213: 8763816235095843861
+    second: SiyahOt_Parcali_Anim_53
+  - first:
+      213: -3656005060154614628
+    second: SiyahOt_Parcali_Anim_54
+  - first:
+      213: 1230944767495583684
+    second: SiyahOt_Parcali_Anim_55
+  - first:
+      213: -1328927977106349111
+    second: SiyahOt_Parcali_Anim_56
+  - first:
+      213: -2636128077766900796
+    second: SiyahOt_Parcali_Anim_57
+  - first:
+      213: 3509260596345683129
+    second: SiyahOt_Parcali_Anim_58
+  - first:
+      213: -1441962247079726811
+    second: SiyahOt_Parcali_Anim_59
+  - first:
+      213: 2489306964075224105
+    second: SiyahOt_Parcali_Anim_60
+  - first:
+      213: 8774217614209439358
+    second: SiyahOt_Parcali_Anim_61
+  - first:
+      213: -4738945569824872537
+    second: SiyahOt_Parcali_Anim_62
+  - first:
+      213: -757104505046324280
+    second: SiyahOt_Parcali_Anim_63
+  - first:
+      213: -4156752993725025878
+    second: SiyahOt_Parcali_Anim_64
+  - first:
+      213: -8202433568582753581
+    second: SiyahOt_Parcali_Anim_65
+  - first:
+      213: 5669505468124327154
+    second: SiyahOt_Parcali_Anim_66
+  - first:
+      213: 1671514321066520789
+    second: SiyahOt_Parcali_Anim_67
+  - first:
+      213: 6000408492648266999
+    second: SiyahOt_Parcali_Anim_68
+  - first:
+      213: 498009513616003814
+    second: SiyahOt_Parcali_Anim_69
+  - first:
+      213: 1947155066667184510
+    second: SiyahOt_Parcali_Anim_70
+  - first:
+      213: 139193614618567389
+    second: SiyahOt_Parcali_Anim_71
+  - first:
+      213: 4324663999676838247
+    second: SiyahOt_Parcali_Anim_72
+  - first:
+      213: -7710595279248332059
+    second: SiyahOt_Parcali_Anim_73
+  - first:
+      213: 3591075391441079124
+    second: SiyahOt_Parcali_Anim_74
+  - first:
+      213: -2834335837560396957
+    second: SiyahOt_Parcali_Anim_75
+  - first:
+      213: -1629364169696073746
+    second: SiyahOt_Parcali_Anim_76
+  - first:
+      213: 6255097627460504732
+    second: SiyahOt_Parcali_Anim_77
+  - first:
+      213: -3663143805701290675
+    second: SiyahOt_Parcali_Anim_78
+  - first:
+      213: 3959874023493702344
+    second: SiyahOt_Parcali_Anim_79
+  - first:
+      213: -8770261121009532007
+    second: SiyahOt_Parcali_Anim_80
+  - first:
+      213: 4269742726067588963
+    second: SiyahOt_Parcali_Anim_81
+  - first:
+      213: 3202732407243039239
+    second: SiyahOt_Parcali_Anim_82
+  - first:
+      213: -8576969878404655687
+    second: SiyahOt_Parcali_Anim_83
+  - first:
+      213: -300147737618628647
+    second: SiyahOt_Parcali_Anim_84
+  - first:
+      213: -5109508551312820957
+    second: SiyahOt_Parcali_Anim_85
+  - first:
+      213: -2272289257121618386
+    second: SiyahOt_Parcali_Anim_86
+  - first:
+      213: -1118489566840204156
+    second: SiyahOt_Parcali_Anim_87
+  - first:
+      213: -3172750185779695808
+    second: SiyahOt_Parcali_Anim_88
+  - first:
+      213: -7053230830538338829
+    second: SiyahOt_Parcali_Anim_89
+  - first:
+      213: 4643447905825301790
+    second: SiyahOt_Parcali_Anim_90
+  - first:
+      213: -260451269495726743
+    second: SiyahOt_Parcali_Anim_91
+  - first:
+      213: -7709732873170675778
+    second: SiyahOt_Parcali_Anim_92
+  - first:
+      213: 549581180437914454
+    second: SiyahOt_Parcali_Anim_93
+  - first:
+      213: 5483290113868488902
+    second: SiyahOt_Parcali_Anim_94
+  - first:
+      213: -623940996326189861
+    second: SiyahOt_Parcali_Anim_95
+  - first:
+      213: -7810395225493316830
+    second: SiyahOt_Parcali_Anim_96
+  - first:
+      213: 2727452515871842395
+    second: SiyahOt_Parcali_Anim_97
+  - first:
+      213: -1973527400785513076
+    second: SiyahOt_Parcali_Anim_98
+  - first:
+      213: 70509682979687596
+    second: SiyahOt_Parcali_Anim_99
+  - first:
+      213: -1240186683417099199
+    second: SiyahOt_Parcali_Anim_100
+  - first:
+      213: -382391712086737930
+    second: OtParca_0_0
+  - first:
+      213: 139283898267505315
+    second: OtParca_0_1
+  - first:
+      213: -343882156778709910
+    second: OtParca_0_2
+  - first:
+      213: -2086345223898921902
+    second: OtParca_0_3
+  - first:
+      213: 6920917317680765352
+    second: OtParca_0_4
+  - first:
+      213: 5920212863369817802
+    second: OtParca_0_5
+  - first:
+      213: 7433750680894162014
+    second: OtParca_0_6
+  - first:
+      213: -7675339542130176964
+    second: OtParca_0_7
+  - first:
+      213: 2924466214628068907
+    second: OtParca_0_8
+  - first:
+      213: -2806442482046136441
+    second: OtParca_0_9
+  - first:
+      213: -1198444310801416297
+    second: OtParca_0_10
+  - first:
+      213: 8181293807385249521
+    second: OtParca_0_11
+  - first:
+      213: 6101464753384264885
+    second: OtParca_0_12
+  - first:
+      213: -1054650348387094777
+    second: OtParca_0_13
+  - first:
+      213: -2978168196127149361
+    second: OtParca_0_14
+  - first:
+      213: 4644586531804128312
+    second: OtParca_0_15
+  - first:
+      213: 1188167642673089976
+    second: OtParca_1_0
+  - first:
+      213: -4721062652851889212
+    second: OtParca_1_1
+  - first:
+      213: -2596642113869165651
+    second: OtParca_1_2
+  - first:
+      213: 2561050386433750546
+    second: OtParca_1_3
+  - first:
+      213: 664347220882744767
+    second: OtParca_1_4
+  - first:
+      213: 2177675693039345751
+    second: OtParca_1_5
+  - first:
+      213: -5094564983217882951
+    second: OtParca_1_6
+  - first:
+      213: -1633967495557093904
+    second: OtParca_1_7
+  - first:
+      213: -1153384035525497607
+    second: OtParca_1_8
+  - first:
+      213: 5758245355633593102
+    second: OtParca_1_9
+  - first:
+      213: -2636066242738154646
+    second: OtParca_1_10
+  - first:
+      213: 7862686925760780553
+    second: OtParca_1_11
+  - first:
+      213: -4567663364706234512
+    second: OtParca_1_12
+  - first:
+      213: -1466433483495246761
+    second: OtParca_1_13
+  - first:
+      213: 7400075635993838452
+    second: OtParca_1_14
+  - first:
+      213: 8006689969286057804
+    second: OtParca_1_15
+  - first:
+      213: -8209051938701662177
+    second: OtParca_2_0
+  - first:
+      213: 4720069551867420266
+    second: OtParca_2_1
+  - first:
+      213: 7593451291386744951
+    second: OtParca_2_2
+  - first:
+      213: 758713315889093756
+    second: OtParca_2_3
+  - first:
+      213: -685079398853065614
+    second: OtParca_2_4
+  - first:
+      213: 8864955417253231917
+    second: OtParca_2_5
+  - first:
+      213: 1360051628805986179
+    second: OtParca_2_6
+  - first:
+      213: 1146748617099675934
+    second: OtParca_2_7
+  - first:
+      213: 8036397421977885066
+    second: OtParca_2_8
+  - first:
+      213: -1750399594191478792
+    second: OtParca_2_9
+  - first:
+      213: -5179053150098658545
+    second: OtParca_2_10
+  - first:
+      213: -8604912211735622157
+    second: OtParca_2_11
+  - first:
+      213: 5253034959489466360
+    second: OtParca_2_12
+  - first:
+      213: 8612068346708925208
+    second: OtParca_2_13
+  - first:
+      213: -2954085846168946230
+    second: OtParca_2_14
+  - first:
+      213: -2083783454098151502
+    second: OtParca_2_15
+  - first:
+      213: 9134709063943130374
+    second: OtParca_3_0
+  - first:
+      213: 4688731325714381467
+    second: OtParca_3_1
+  - first:
+      213: 639781886022447795
+    second: OtParca_3_2
+  - first:
+      213: 4335610584231783420
+    second: OtParca_3_3
+  - first:
+      213: -5192941215581137745
+    second: OtParca_3_4
+  - first:
+      213: -2645676575680637542
+    second: OtParca_3_5
+  - first:
+      213: 366885826896520661
+    second: OtParca_3_6
+  - first:
+      213: -4549200908602772636
+    second: OtParca_3_7
+  - first:
+      213: 6388432559471541092
+    second: OtParca_3_8
+  - first:
+      213: -6239806785800539797
+    second: OtParca_3_9
+  - first:
+      213: 1056184383362375437
+    second: OtParca_3_10
+  - first:
+      213: 2540173620160541124
+    second: OtParca_3_11
+  - first:
+      213: 3501525260055659728
+    second: OtParca_3_12
+  - first:
+      213: 410011552079502662
+    second: OtParca_3_13
+  - first:
+      213: -6786849170228362164
+    second: OtParca_3_14
+  - first:
+      213: -7689921851024913641
+    second: OtParca_3_15
+  - first:
+      213: 397135257077185756
+    second: OtParca_4_0
+  - first:
+      213: -4727210802327376343
+    second: OtParca_4_1
+  - first:
+      213: 2274554930406652015
+    second: OtParca_4_2
+  - first:
+      213: -8276907093417450648
+    second: OtParca_4_3
+  - first:
+      213: 1721864327449233038
+    second: OtParca_4_4
+  - first:
+      213: 7233666779268693599
+    second: OtParca_4_5
+  - first:
+      213: 1232835421292354243
+    second: OtParca_4_6
+  - first:
+      213: -4416510223473471437
+    second: OtParca_4_7
+  - first:
+      213: -5723767064946337332
+    second: OtParca_4_8
+  - first:
+      213: -6459273350011417955
+    second: OtParca_4_9
+  - first:
+      213: 4270411675860231516
+    second: OtParca_4_10
+  - first:
+      213: -1470047301550535229
+    second: OtParca_4_11
+  - first:
+      213: -7652240633881534284
+    second: OtParca_4_12
+  - first:
+      213: 7983529645470602775
+    second: OtParca_4_13
+  - first:
+      213: -7696617554626820658
+    second: OtParca_4_14
+  - first:
+      213: 5083327790015740610
+    second: OtParca_4_15
+  - first:
+      213: 9099896685011162642
+    second: OtParca_5_0
+  - first:
+      213: 716665040830746399
+    second: OtParca_5_1
+  - first:
+      213: 2012227482654010571
+    second: OtParca_5_2
+  - first:
+      213: -3567757457569080189
+    second: OtParca_5_3
+  - first:
+      213: 1156950980558181519
+    second: OtParca_5_4
+  - first:
+      213: 8825191697878387671
+    second: OtParca_5_5
+  - first:
+      213: -6907953508577447247
+    second: OtParca_5_6
+  - first:
+      213: -2734558385236054484
+    second: OtParca_5_7
+  - first:
+      213: -7029720270256634087
+    second: OtParca_5_8
+  - first:
+      213: -105076882029538728
+    second: OtParca_5_9
+  - first:
+      213: -6792269135371673275
+    second: OtParca_5_10
+  - first:
+      213: -6514542146803436596
+    second: OtParca_5_11
+  - first:
+      213: 7133498081516925750
+    second: OtParca_5_12
+  - first:
+      213: -8161997082708810016
+    second: OtParca_5_13
+  - first:
+      213: 1342574958875147763
+    second: OtParca_5_14
+  - first:
+      213: -7255607342708541436
+    second: OtParca_5_15
+  - first:
+      213: -4489913020956412785
+    second: OtParca_6_0
+  - first:
+      213: -2038661152366131949
+    second: OtParca_6_1
+  - first:
+      213: 7523872608349835127
+    second: OtParca_6_2
+  - first:
+      213: 7597224295364490135
+    second: OtParca_6_3
+  - first:
+      213: -7195862533836522457
+    second: OtParca_6_4
+  - first:
+      213: 4036072608607386127
+    second: OtParca_6_5
+  - first:
+      213: 7545119622721231924
+    second: OtParca_6_6
+  - first:
+      213: 7729564199404153184
+    second: OtParca_6_7
+  - first:
+      213: 2731413921134659886
+    second: OtParca_6_8
+  - first:
+      213: -4690526920608401850
+    second: OtParca_6_9
+  - first:
+      213: 5865476952044959231
+    second: OtParca_6_10
+  - first:
+      213: -6510976464638338657
+    second: OtParca_6_11
+  - first:
+      213: 5042645111060073744
+    second: OtParca_6_12
+  - first:
+      213: -6075121811701853015
+    second: OtParca_6_13
+  - first:
+      213: -14850621956963482
+    second: OtParca_6_14
+  - first:
+      213: -843320006526683976
+    second: OtParca_6_15
+  - first:
+      213: -1964738857708575718
+    second: OtParca_7_0
+  - first:
+      213: 8258307508583966979
+    second: OtParca_7_1
+  - first:
+      213: 578373993818515313
+    second: OtParca_7_2
+  - first:
+      213: 3728145813286527477
+    second: OtParca_7_3
+  - first:
+      213: 5302975735955203470
+    second: OtParca_7_4
+  - first:
+      213: -8133899902353405521
+    second: OtParca_7_5
+  - first:
+      213: -7767244458164695228
+    second: OtParca_7_6
+  - first:
+      213: -2159499910737064197
+    second: OtParca_7_7
+  - first:
+      213: 8827186775627472476
+    second: OtParca_7_8
+  - first:
+      213: -6577625740253397295
+    second: OtParca_7_9
+  - first:
+      213: -3996401392121447289
+    second: OtParca_7_10
+  - first:
+      213: -6057807015713448357
+    second: OtParca_7_11
+  - first:
+      213: -1510555591916520178
+    second: OtParca_7_12
+  - first:
+      213: 8451172754865031627
+    second: OtParca_7_13
+  - first:
+      213: -3548631446270954341
+    second: OtParca_7_14
+  - first:
+      213: 6556459205531257163
+    second: OtParca_7_15
+  - first:
+      213: 1981524841231701141
+    second: OtParca_8_0
+  - first:
+      213: -2850234637994801114
+    second: OtParca_8_1
+  - first:
+      213: 9197993708581546106
+    second: OtParca_8_2
+  - first:
+      213: 3717997995759939875
+    second: OtParca_8_3
+  - first:
+      213: 3582376288507031705
+    second: OtParca_8_4
+  - first:
+      213: 4942051367895259693
+    second: OtParca_8_5
+  - first:
+      213: -258829129504475477
+    second: OtParca_8_6
+  - first:
+      213: 3541361741030785989
+    second: OtParca_8_7
+  - first:
+      213: 4412250997707876102
+    second: OtParca_8_8
+  - first:
+      213: 2744935785159482399
+    second: OtParca_8_9
+  - first:
+      213: -8149458085877787960
+    second: OtParca_8_10
+  - first:
+      213: -4204524687541955319
+    second: OtParca_8_11
+  - first:
+      213: 8069388392097922683
+    second: OtParca_8_12
+  - first:
+      213: -7976159419429704646
+    second: OtParca_8_13
+  - first:
+      213: -6440853230341756502
+    second: OtParca_8_14
+  - first:
+      213: -3421293884271261151
+    second: OtParca_8_15
+  - first:
+      213: 8414989438003752032
+    second: OtParca_9_0
+  - first:
+      213: -3073617953750622247
+    second: OtParca_9_1
+  - first:
+      213: 4982107814827656826
+    second: OtParca_9_2
+  - first:
+      213: 3286753757909168681
+    second: OtParca_9_3
+  - first:
+      213: -1583342901319139739
+    second: OtParca_9_4
+  - first:
+      213: 7805461486480664929
+    second: OtParca_9_5
+  - first:
+      213: 3961823060959238281
+    second: OtParca_9_6
+  - first:
+      213: -4699099006576075530
+    second: OtParca_9_7
+  - first:
+      213: -2865494356824759054
+    second: OtParca_9_8
+  - first:
+      213: -3003799341307455760
+    second: OtParca_9_9
+  - first:
+      213: 9038033122038220450
+    second: OtParca_9_10
+  - first:
+      213: -8437676556945205906
+    second: OtParca_9_11
+  - first:
+      213: 4463935847438790918
+    second: OtParca_9_12
+  - first:
+      213: -5433144214085254674
+    second: OtParca_9_13
+  - first:
+      213: -3801494096499785515
+    second: OtParca_9_14
+  - first:
+      213: 4031535764704299921
+    second: OtParca_9_15
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 22.5
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: OtParca_0_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1440
+        width: 128
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6fb340c83c871baf0800000000000000
+      internalID: -382391712086737930
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OtParca_0_1
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 1440
+        width: 128
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a29a2fa7f5dee100800000000000000
+      internalID: 139283898267505315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OtParca_0_2
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 1440
+        width: 128
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6c1c9810094a3bf0800000000000000
+      internalID: -343882156778709910
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OtParca_0_3
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 1440
+        width: 128
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2540ca2a210db03e0800000000000000
+      internalID: -2086345223898921902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OtParca_0_4
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 1440
+        width: 128
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a91630c1a90c0060800000000000000
+      internalID: 6920917317680765352
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OtParca_0_5
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 1440
+        width: 128
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ace2bdb8b32d82250800000000000000
+      internalID: 5920212863369817802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OtParca_0_6
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 1440
+        width: 128
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e54c38bcbdcf92760800000000000000
+      internalID: 7433750680894162014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OtParca_0_7
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 1440
+        width: 128
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3c42d42a57bb7590800000000000000
+      internalID: -7675339542130176964
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OtParca_0_8
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 1440
+        width: 128
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2e8988178ac59820800000000000000
+      internalID: 2924466214628068907
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OtParca_0_9
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 1440
+        width: 128
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78f03178e638d09d0800000000000000
+      internalID: -2806442482046136441
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OtParca_0_10
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 1440
+        width: 128
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79ff79bbf354e5fe0800000000000000
+      internalID: -1198444310801416297
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OtParca_0_11
+      rect:
+        serializedVersion: 2
+        x: 1408
+        y: 1440
+        width: 128
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f60d481f5bc98170800000000000000
+      internalID: 8181293807385249521
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OtParca_0_12
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 1440
+        width: 128
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b41903cdd1cca450800000000000000
+      internalID: 6101464753384264885
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OtParca_0_13
+      rect:
+        serializedVersion: 2
+        x: 1664
+        y: 1440
+        width: 128
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70f252e88112d51f0800000000000000
+      internalID: -1054650348387094777
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OtParca_0_14
+      rect:
+        serializedVersion: 2
+        x: 1792
+        y: 1440
+        width: 128
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc2b97cfdcb6ba6d0800000000000000
+      internalID: -2978168196127149361
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OtParca_0_15
+      rect:
+        serializedVersion: 2
+        x: 1920
+        y: 1440
+        width: 128
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 834afb4b7d2e47040800000000000000
+      internalID: 4644586531804128312
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OtParca_1_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1280
+        width: 128
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8bd84230d283d7010800000000000000
+      internalID: 1188167642673089976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OtParca_1_1
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 1280
+        width: 128
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4cb566ec78a6b7eb0800000000000000
+      internalID: -4721062652851889212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OtParca_1_2
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 1280
+        width: 128
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dab420a41cfd6fbd0800000000000000
+      internalID: -2596642113869165651
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OtParca_1_3
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 1280
+        width: 128
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 216b247e1cdaa8320800000000000000
+      internalID: 2561050386433750546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OtParca_1_4
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 1280
+        width: 128
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb5eb3c074c383900800000000000000
+      internalID: 664347220882744767
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OtParca_1_5
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 1280
+        width: 128
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 750ec974188a83e10800000000000000
+      internalID: 2177675693039345751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OtParca_1_6
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 1280
+        width: 128
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b87722d3287c49b0800000000000000
+      internalID: -5094564983217882951
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OtParca_1_7
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 1280
+        width: 128
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f5e8cc483bf259e0800000000000000
+      internalID: -1633967495557093904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OtParca_1_8
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 1280
+        width: 128
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9fc65e0a45b5effe0800000000000000
+      internalID: -1153384035525497607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OtParca_1_9
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 1280
+        width: 128
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0b451874a569ef40800000000000000
+      internalID: 5758245355633593102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OtParca_1_10
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 1280
+        width: 128
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a63913df7bfca6bd0800000000000000
+      internalID: -2636066242738154646
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OtParca_1_11
+      rect:
+        serializedVersion: 2
+        x: 1408
+        y: 1280
+        width: 128
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9095416c910ed1d60800000000000000
+      internalID: 7862686925760780553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OtParca_1_12
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 1280
+        width: 128
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07f8e1dce566c90c0800000000000000
+      internalID: -4567663364706234512
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OtParca_1_13
+      rect:
+        serializedVersion: 2
+        x: 1664
+        y: 1280
+        width: 128
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 754f689248e26abe0800000000000000
+      internalID: -1466433483495246761
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OtParca_1_14
+      rect:
+        serializedVersion: 2
+        x: 1792
+        y: 1280
+        width: 128
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4738f6a659952b660800000000000000
+      internalID: 7400075635993838452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OtParca_1_15
+      rect:
+        serializedVersion: 2
+        x: 1920
+        y: 1280
+        width: 128
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4f8af51b1a7d1f60800000000000000
+      internalID: 8006689969286057804
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OtParca_2_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1120
+        width: 128
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f18a4f251c6931e80800000000000000
+      internalID: -8209051938701662177
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OtParca_2_1
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 1120
+        width: 128
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6ed13adf3e018140800000000000000
+      internalID: 4720069551867420266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OtParca_2_2
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 1120
+        width: 128
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 770965ab7bb516960800000000000000
+      internalID: 7593451291386744951
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OtParca_2_3
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 1120
+        width: 128
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7c9defadbd778a00800000000000000
+      internalID: 758713315889093756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OtParca_2_4
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 1120
+        width: 128
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 274cc6c9aeb1e76f0800000000000000
+      internalID: -685079398853065614
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OtParca_2_5
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 1120
+        width: 128
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2dbd03cbf5a60b70800000000000000
+      internalID: 8864955417253231917
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OtParca_2_6
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 1120
+        width: 128
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3871c2320cfdfd210800000000000000
+      internalID: 1360051628805986179
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OtParca_2_7
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 1120
+        width: 128
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1985e0aac11aef00800000000000000
+      internalID: 1146748617099675934
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OtParca_2_8
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 1120
+        width: 128
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a895bda60e4078f60800000000000000
+      internalID: 8036397421977885066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OtParca_2_9
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 1120
+        width: 128
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ff9a35d7d455b7e0800000000000000
+      internalID: -1750399594191478792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OtParca_2_10
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 1120
+        width: 128
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0b608b899e4028b0800000000000000
+      internalID: -5179053150098658545
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OtParca_2_11
+      rect:
+        serializedVersion: 2
+        x: 1408
+        y: 1120
+        width: 128
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3fdc3182fe5359880800000000000000
+      internalID: -8604912211735622157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OtParca_2_12
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 1120
+        width: 128
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8fff311c67786e840800000000000000
+      internalID: 5253034959489466360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OtParca_2_13
+      rect:
+        serializedVersion: 2
+        x: 1664
+        y: 1120
+        width: 128
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81b98fa5886348770800000000000000
+      internalID: 8612068346708925208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OtParca_2_14
+      rect:
+        serializedVersion: 2
+        x: 1792
+        y: 1120
+        width: 128
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac93717039af007d0800000000000000
+      internalID: -2954085846168946230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OtParca_2_15
+      rect:
+        serializedVersion: 2
+        x: 1920
+        y: 1120
+        width: 128
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b7a4a52df9e413e0800000000000000
+      internalID: -2083783454098151502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OtParca_3_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 960
+        width: 128
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60d0fd2fe7105ce70800000000000000
+      internalID: 9134709063943130374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OtParca_3_1
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 960
+        width: 128
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9ab37c7c48b11140800000000000000
+      internalID: 4688731325714381467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OtParca_3_2
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 960
+        width: 128
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b2f8125c36f0e800800000000000000
+      internalID: 639781886022447795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OtParca_3_3
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 960
+        width: 128
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfb2f85fade2b2c30800000000000000
+      internalID: 4335610584231783420
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OtParca_3_4
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 960
+        width: 128
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa41dc15a77fee7b0800000000000000
+      internalID: -5192941215581137745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OtParca_3_5
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 960
+        width: 128
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a95dbfbfb2ba84bd0800000000000000
+      internalID: -2645676575680637542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OtParca_3_6
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 960
+        width: 128
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d5ea4937b0771500800000000000000
+      internalID: 366885826896520661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OtParca_3_7
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 960
+        width: 128
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 463f8d650edfdd0c0800000000000000
+      internalID: -4549200908602772636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OtParca_3_8
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 960
+        width: 128
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46b37d2c09548a850800000000000000
+      internalID: 6388432559471541092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OtParca_3_9
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 960
+        width: 128
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b617949c9c0c769a0800000000000000
+      internalID: -6239806785800539797
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OtParca_3_10
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 960
+        width: 128
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0f11abc91258ae00800000000000000
+      internalID: 1056184383362375437
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OtParca_3_11
+      rect:
+        serializedVersion: 2
+        x: 1408
+        y: 960
+        width: 128
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c1bc79f272804320800000000000000
+      internalID: 2540173620160541124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OtParca_3_12
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 960
+        width: 128
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d4cca11caae79030800000000000000
+      internalID: 3501525260055659728
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OtParca_3_13
+      rect:
+        serializedVersion: 2
+        x: 1664
+        y: 960
+        width: 128
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64d51839557a0b500800000000000000
+      internalID: 410011552079502662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OtParca_3_14
+      rect:
+        serializedVersion: 2
+        x: 1792
+        y: 960
+        width: 128
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c44426053a440d1a0800000000000000
+      internalID: -6786849170228362164
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OtParca_3_15
+      rect:
+        serializedVersion: 2
+        x: 1920
+        y: 960
+        width: 128
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71b4527c1d8e74590800000000000000
+      internalID: -7689921851024913641
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OtParca_4_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 800
+        width: 128
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cdc7ed58968e28500800000000000000
+      internalID: 397135257077185756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OtParca_4_1
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 800
+        width: 128
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92e23e432d2956eb0800000000000000
+      internalID: -4727210802327376343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OtParca_4_2
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 800
+        width: 128
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f68700978a7d09f10800000000000000
+      internalID: 2274554930406652015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OtParca_4_3
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 800
+        width: 128
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86321f9f9d4822d80800000000000000
+      internalID: -8276907093417450648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OtParca_4_4
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 800
+        width: 128
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e864705ab7a45e710800000000000000
+      internalID: 1721864327449233038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OtParca_4_5
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 800
+        width: 128
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5ebad13c95236460800000000000000
+      internalID: 7233666779268693599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OtParca_4_6
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 800
+        width: 128
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ca56a8a849eb1110800000000000000
+      internalID: 1232835421292354243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OtParca_4_7
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 800
+        width: 128
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3309bf6f95765b2c0800000000000000
+      internalID: -4416510223473471437
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OtParca_4_8
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 800
+        width: 128
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc91bc42e281190b0800000000000000
+      internalID: -5723767064946337332
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OtParca_4_9
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 800
+        width: 128
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9a0c616c1d0c56a0800000000000000
+      internalID: -6459273350011417955
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OtParca_4_10
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 800
+        width: 128
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5564582bcc834b30800000000000000
+      internalID: 4270411675860231516
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OtParca_4_11
+      rect:
+        serializedVersion: 2
+        x: 1408
+        y: 800
+        width: 128
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3cd0f0494c7599be0800000000000000
+      internalID: -1470047301550535229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OtParca_4_12
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 800
+        width: 128
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b06ea1dfa7cdc590800000000000000
+      internalID: -7652240633881534284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OtParca_4_13
+      rect:
+        serializedVersion: 2
+        x: 1664
+        y: 800
+        width: 128
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 716531cf9e13bce60800000000000000
+      internalID: 7983529645470602775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OtParca_4_14
+      rect:
+        serializedVersion: 2
+        x: 1792
+        y: 800
+        width: 128
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec5ce6ccc1f103590800000000000000
+      internalID: -7696617554626820658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OtParca_4_15
+      rect:
+        serializedVersion: 2
+        x: 1920
+        y: 800
+        width: 128
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ca72c041bb9b8640800000000000000
+      internalID: 5083327790015740610
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OtParca_5_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 640
+        width: 128
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21658da52d3594e70800000000000000
+      internalID: 9099896685011162642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OtParca_5_1
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 640
+        width: 128
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1f48adbe0b12f900800000000000000
+      internalID: 716665040830746399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OtParca_5_2
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 640
+        width: 128
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bcceed6fb3edceb10800000000000000
+      internalID: 2012227482654010571
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OtParca_5_3
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 640
+        width: 128
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38c18d0ce77cc7ec0800000000000000
+      internalID: -3567757457569080189
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OtParca_5_4
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 640
+        width: 128
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f84d5ba79c05e0010800000000000000
+      internalID: 1156950980558181519
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OtParca_5_5
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 640
+        width: 128
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7db84c26711697a70800000000000000
+      internalID: 8825191697878387671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OtParca_5_6
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 640
+        width: 128
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b2f35442e40220a0800000000000000
+      internalID: -6907953508577447247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OtParca_5_7
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 640
+        width: 128
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2e607e03a5ec0ad0800000000000000
+      internalID: -2734558385236054484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OtParca_5_8
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 640
+        width: 128
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9178df4c8aa617e90800000000000000
+      internalID: -7029720270256634087
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OtParca_5_9
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 640
+        width: 128
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 852168ce121ba8ef0800000000000000
+      internalID: -105076882029538728
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OtParca_5_10
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 640
+        width: 128
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 541625755330db1a0800000000000000
+      internalID: -6792269135371673275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OtParca_5_11
+      rect:
+        serializedVersion: 2
+        x: 1408
+        y: 640
+        width: 128
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc37879de62b795a0800000000000000
+      internalID: -6514542146803436596
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OtParca_5_12
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 640
+        width: 128
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6333fb2d5b64ff260800000000000000
+      internalID: 7133498081516925750
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OtParca_5_13
+      rect:
+        serializedVersion: 2
+        x: 1664
+        y: 640
+        width: 128
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e6ed5bb5e2cabe80800000000000000
+      internalID: -8161997082708810016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OtParca_5_14
+      rect:
+        serializedVersion: 2
+        x: 1792
+        y: 640
+        width: 128
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3fd7614dfc8c1a210800000000000000
+      internalID: 1342574958875147763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OtParca_5_15
+      rect:
+        serializedVersion: 2
+        x: 1920
+        y: 640
+        width: 128
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 408342c4097ee4b90800000000000000
+      internalID: -7255607342708541436
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OtParca_6_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 480
+        width: 128
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f84fd7165ef90b1c0800000000000000
+      internalID: -4489913020956412785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OtParca_6_1
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 480
+        width: 128
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31504d3bb7835b3e0800000000000000
+      internalID: -2038661152366131949
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OtParca_6_2
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 480
+        width: 128
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77fcbfb264a2a6860800000000000000
+      internalID: 7523872608349835127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OtParca_6_3
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 480
+        width: 128
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 793fa2cae33ce6960800000000000000
+      internalID: 7597224295364490135
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OtParca_6_4
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 480
+        width: 128
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72cb12a9629232c90800000000000000
+      internalID: -7195862533836522457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OtParca_6_5
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 480
+        width: 128
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0a3abb47a2030830800000000000000
+      internalID: 4036072608607386127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OtParca_6_6
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 480
+        width: 128
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43cd0243256a5b860800000000000000
+      internalID: 7545119622721231924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OtParca_6_7
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 480
+        width: 128
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 069af06bfade44b60800000000000000
+      internalID: 7729564199404153184
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OtParca_6_8
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 480
+        width: 128
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e29c9c75d7ee7e520800000000000000
+      internalID: 2731413921134659886
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OtParca_6_9
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 480
+        width: 128
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 646babffd96e7eeb0800000000000000
+      internalID: -4690526920608401850
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OtParca_6_10
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 480
+        width: 128
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff571e4163c566150800000000000000
+      internalID: 5865476952044959231
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OtParca_6_11
+      rect:
+        serializedVersion: 2
+        x: 1408
+        y: 480
+        width: 128
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f999d4ce66d54a5a0800000000000000
+      internalID: -6510976464638338657
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OtParca_6_12
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 480
+        width: 128
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01d881de2031bf540800000000000000
+      internalID: 5042645111060073744
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OtParca_6_13
+      rect:
+        serializedVersion: 2
+        x: 1664
+        y: 480
+        width: 128
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a4984e46e4d0bba0800000000000000
+      internalID: -6075121811701853015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OtParca_6_14
+      rect:
+        serializedVersion: 2
+        x: 1792
+        y: 480
+        width: 128
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 663cf81207d3bcff0800000000000000
+      internalID: -14850621956963482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OtParca_6_15
+      rect:
+        serializedVersion: 2
+        x: 1920
+        y: 480
+        width: 128
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b43ff21ceceb44f0800000000000000
+      internalID: -843320006526683976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OtParca_7_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 320
+        width: 128
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a14afd52b68dbb4e0800000000000000
+      internalID: -1964738857708575718
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OtParca_7_1
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 320
+        width: 128
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 309a617bce66b9270800000000000000
+      internalID: 8258307508583966979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OtParca_7_2
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 320
+        width: 128
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17760e0451cc60800800000000000000
+      internalID: 578373993818515313
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OtParca_7_3
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 320
+        width: 128
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f1adc75dd80db330800000000000000
+      internalID: 3728145813286527477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OtParca_7_4
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 320
+        width: 128
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e852022e554f79940800000000000000
+      internalID: 5302975735955203470
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OtParca_7_5
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 320
+        width: 128
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa904a152259e1f80800000000000000
+      internalID: -8133899902353405521
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OtParca_7_6
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 320
+        width: 128
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44fc8736154353490800000000000000
+      internalID: -7767244458164695228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OtParca_7_7
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 320
+        width: 128
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfe8700d54ae702e0800000000000000
+      internalID: -2159499910737064197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OtParca_7_8
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 320
+        width: 128
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5e1d4f9a97708a70800000000000000
+      internalID: 8827186775627472476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OtParca_7_9
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 320
+        width: 128
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1defabe2d3497b4a0800000000000000
+      internalID: -6577625740253397295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OtParca_7_10
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 320
+        width: 128
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78c79b29b1ee988c0800000000000000
+      internalID: -3996401392121447289
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OtParca_7_11
+      rect:
+        serializedVersion: 2
+        x: 1408
+        y: 320
+        width: 128
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5ed7866d985eeba0800000000000000
+      internalID: -6057807015713448357
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OtParca_7_12
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 320
+        width: 128
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0df55241bd690be0800000000000000
+      internalID: -1510555591916520178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OtParca_7_13
+      rect:
+        serializedVersion: 2
+        x: 1664
+        y: 320
+        width: 128
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc9803528d8984570800000000000000
+      internalID: 8451172754865031627
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OtParca_7_14
+      rect:
+        serializedVersion: 2
+        x: 1792
+        y: 320
+        width: 128
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b943d36408ab0cec0800000000000000
+      internalID: -3548631446270954341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OtParca_7_15
+      rect:
+        serializedVersion: 2
+        x: 1920
+        y: 320
+        width: 128
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b49c70ae8e83dfa50800000000000000
+      internalID: 6556459205531257163
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OtParca_8_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 160
+        width: 128
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5945a33385acf7b10800000000000000
+      internalID: 1981524841231701141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OtParca_8_1
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 160
+        width: 128
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6284ecba2bee178d0800000000000000
+      internalID: -2850234637994801114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OtParca_8_2
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 160
+        width: 128
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a78e74e7b86d5af70800000000000000
+      internalID: 9197993708581546106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OtParca_8_3
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 160
+        width: 128
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 321b2e47a7bf89330800000000000000
+      internalID: 3717997995759939875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OtParca_8_4
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 160
+        width: 128
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9907e30114827b130800000000000000
+      internalID: 3582376288507031705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OtParca_8_5
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 160
+        width: 128
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2a5125f881b59440800000000000000
+      internalID: 4942051367895259693
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OtParca_8_6
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 160
+        width: 128
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba6bc5e2744786cf0800000000000000
+      internalID: -258829129504475477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OtParca_8_7
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 160
+        width: 128
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c38c439db1752130800000000000000
+      internalID: 3541361741030785989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OtParca_8_8
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 160
+        width: 128
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 607ad32c7e67b3d30800000000000000
+      internalID: 4412250997707876102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OtParca_8_9
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 160
+        width: 128
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1c50b5ad88f71620800000000000000
+      internalID: 2744935785159482399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OtParca_8_10
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 160
+        width: 128
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c2d15f6c0f47ee80800000000000000
+      internalID: -8149458085877787960
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OtParca_8_11
+      rect:
+        serializedVersion: 2
+        x: 1408
+        y: 160
+        width: 128
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90593bdb21786a5c0800000000000000
+      internalID: -4204524687541955319
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OtParca_8_12
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 160
+        width: 128
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7e38a93df93cff60800000000000000
+      internalID: 8069388392097922683
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OtParca_8_13
+      rect:
+        serializedVersion: 2
+        x: 1664
+        y: 160
+        width: 128
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3ca10d744dfe4190800000000000000
+      internalID: -7976159419429704646
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OtParca_8_14
+      rect:
+        serializedVersion: 2
+        x: 1792
+        y: 160
+        width: 128
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa96d03bc1e7d96a0800000000000000
+      internalID: -6440853230341756502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OtParca_8_15
+      rect:
+        serializedVersion: 2
+        x: 1920
+        y: 160
+        width: 128
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12a8bcbc65f1580d0800000000000000
+      internalID: -3421293884271261151
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OtParca_9_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 128
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06ca0e03f4c08c470800000000000000
+      internalID: 8414989438003752032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OtParca_9_1
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 0
+        width: 128
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9df5e6b71c05855d0800000000000000
+      internalID: -3073617953750622247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OtParca_9_2
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 0
+        width: 128
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a76008749a0042540800000000000000
+      internalID: 4982107814827656826
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OtParca_9_3
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 0
+        width: 128
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9223b5cf025ec9d20800000000000000
+      internalID: 3286753757909168681
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OtParca_9_4
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 0
+        width: 128
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56e7c392506d60ae0800000000000000
+      internalID: -1583342901319139739
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OtParca_9_5
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 0
+        width: 128
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1692ca9edd1925c60800000000000000
+      internalID: 7805461486480664929
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OtParca_9_6
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 0
+        width: 128
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9881d6355193bf630800000000000000
+      internalID: 3961823060959238281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OtParca_9_7
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 0
+        width: 128
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6fc54a4b95279ceb0800000000000000
+      internalID: -4699099006576075530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OtParca_9_8
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 0
+        width: 128
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f4e2938018bb38d0800000000000000
+      internalID: -2865494356824759054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OtParca_9_9
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 0
+        width: 128
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f611d4f96c5056d0800000000000000
+      internalID: -3003799341307455760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OtParca_9_10
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 0
+        width: 128
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a68d4b2d3b8d6d70800000000000000
+      internalID: 9038033122038220450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OtParca_9_11
+      rect:
+        serializedVersion: 2
+        x: 1408
+        y: 0
+        width: 128
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e65d3ad40e957ea80800000000000000
+      internalID: -8437676556945205906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OtParca_9_12
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 0
+        width: 128
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 601b8b6900613fd30800000000000000
+      internalID: 4463935847438790918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OtParca_9_13
+      rect:
+        serializedVersion: 2
+        x: 1664
+        y: 0
+        width: 128
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee1caf19f189994b0800000000000000
+      internalID: -5433144214085254674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OtParca_9_14
+      rect:
+        serializedVersion: 2
+        x: 1792
+        y: 0
+        width: 128
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d0c26aa2416e3bc0800000000000000
+      internalID: -3801494096499785515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OtParca_9_15
+      rect:
+        serializedVersion: 2
+        x: 1920
+        y: 0
+        width: 128
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19b8b720b64e2f730800000000000000
+      internalID: 4031535764704299921
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      OtParca_0_0: -382391712086737930
+      OtParca_0_1: 139283898267505315
+      OtParca_0_10: -1198444310801416297
+      OtParca_0_11: 8181293807385249521
+      OtParca_0_12: 6101464753384264885
+      OtParca_0_13: -1054650348387094777
+      OtParca_0_14: -2978168196127149361
+      OtParca_0_15: 4644586531804128312
+      OtParca_0_2: -343882156778709910
+      OtParca_0_3: -2086345223898921902
+      OtParca_0_4: 6920917317680765352
+      OtParca_0_5: 5920212863369817802
+      OtParca_0_6: 7433750680894162014
+      OtParca_0_7: -7675339542130176964
+      OtParca_0_8: 2924466214628068907
+      OtParca_0_9: -2806442482046136441
+      OtParca_1_0: 1188167642673089976
+      OtParca_1_1: -4721062652851889212
+      OtParca_1_10: -2636066242738154646
+      OtParca_1_11: 7862686925760780553
+      OtParca_1_12: -4567663364706234512
+      OtParca_1_13: -1466433483495246761
+      OtParca_1_14: 7400075635993838452
+      OtParca_1_15: 8006689969286057804
+      OtParca_1_2: -2596642113869165651
+      OtParca_1_3: 2561050386433750546
+      OtParca_1_4: 664347220882744767
+      OtParca_1_5: 2177675693039345751
+      OtParca_1_6: -5094564983217882951
+      OtParca_1_7: -1633967495557093904
+      OtParca_1_8: -1153384035525497607
+      OtParca_1_9: 5758245355633593102
+      OtParca_2_0: -8209051938701662177
+      OtParca_2_1: 4720069551867420266
+      OtParca_2_10: -5179053150098658545
+      OtParca_2_11: -8604912211735622157
+      OtParca_2_12: 5253034959489466360
+      OtParca_2_13: 8612068346708925208
+      OtParca_2_14: -2954085846168946230
+      OtParca_2_15: -2083783454098151502
+      OtParca_2_2: 7593451291386744951
+      OtParca_2_3: 758713315889093756
+      OtParca_2_4: -685079398853065614
+      OtParca_2_5: 8864955417253231917
+      OtParca_2_6: 1360051628805986179
+      OtParca_2_7: 1146748617099675934
+      OtParca_2_8: 8036397421977885066
+      OtParca_2_9: -1750399594191478792
+      OtParca_3_0: 9134709063943130374
+      OtParca_3_1: 4688731325714381467
+      OtParca_3_10: 1056184383362375437
+      OtParca_3_11: 2540173620160541124
+      OtParca_3_12: 3501525260055659728
+      OtParca_3_13: 410011552079502662
+      OtParca_3_14: -6786849170228362164
+      OtParca_3_15: -7689921851024913641
+      OtParca_3_2: 639781886022447795
+      OtParca_3_3: 4335610584231783420
+      OtParca_3_4: -5192941215581137745
+      OtParca_3_5: -2645676575680637542
+      OtParca_3_6: 366885826896520661
+      OtParca_3_7: -4549200908602772636
+      OtParca_3_8: 6388432559471541092
+      OtParca_3_9: -6239806785800539797
+      OtParca_4_0: 397135257077185756
+      OtParca_4_1: -4727210802327376343
+      OtParca_4_10: 4270411675860231516
+      OtParca_4_11: -1470047301550535229
+      OtParca_4_12: -7652240633881534284
+      OtParca_4_13: 7983529645470602775
+      OtParca_4_14: -7696617554626820658
+      OtParca_4_15: 5083327790015740610
+      OtParca_4_2: 2274554930406652015
+      OtParca_4_3: -8276907093417450648
+      OtParca_4_4: 1721864327449233038
+      OtParca_4_5: 7233666779268693599
+      OtParca_4_6: 1232835421292354243
+      OtParca_4_7: -4416510223473471437
+      OtParca_4_8: -5723767064946337332
+      OtParca_4_9: -6459273350011417955
+      OtParca_5_0: 9099896685011162642
+      OtParca_5_1: 716665040830746399
+      OtParca_5_10: -6792269135371673275
+      OtParca_5_11: -6514542146803436596
+      OtParca_5_12: 7133498081516925750
+      OtParca_5_13: -8161997082708810016
+      OtParca_5_14: 1342574958875147763
+      OtParca_5_15: -7255607342708541436
+      OtParca_5_2: 2012227482654010571
+      OtParca_5_3: -3567757457569080189
+      OtParca_5_4: 1156950980558181519
+      OtParca_5_5: 8825191697878387671
+      OtParca_5_6: -6907953508577447247
+      OtParca_5_7: -2734558385236054484
+      OtParca_5_8: -7029720270256634087
+      OtParca_5_9: -105076882029538728
+      OtParca_6_0: -4489913020956412785
+      OtParca_6_1: -2038661152366131949
+      OtParca_6_10: 5865476952044959231
+      OtParca_6_11: -6510976464638338657
+      OtParca_6_12: 5042645111060073744
+      OtParca_6_13: -6075121811701853015
+      OtParca_6_14: -14850621956963482
+      OtParca_6_15: -843320006526683976
+      OtParca_6_2: 7523872608349835127
+      OtParca_6_3: 7597224295364490135
+      OtParca_6_4: -7195862533836522457
+      OtParca_6_5: 4036072608607386127
+      OtParca_6_6: 7545119622721231924
+      OtParca_6_7: 7729564199404153184
+      OtParca_6_8: 2731413921134659886
+      OtParca_6_9: -4690526920608401850
+      OtParca_7_0: -1964738857708575718
+      OtParca_7_1: 8258307508583966979
+      OtParca_7_10: -3996401392121447289
+      OtParca_7_11: -6057807015713448357
+      OtParca_7_12: -1510555591916520178
+      OtParca_7_13: 8451172754865031627
+      OtParca_7_14: -3548631446270954341
+      OtParca_7_15: 6556459205531257163
+      OtParca_7_2: 578373993818515313
+      OtParca_7_3: 3728145813286527477
+      OtParca_7_4: 5302975735955203470
+      OtParca_7_5: -8133899902353405521
+      OtParca_7_6: -7767244458164695228
+      OtParca_7_7: -2159499910737064197
+      OtParca_7_8: 8827186775627472476
+      OtParca_7_9: -6577625740253397295
+      OtParca_8_0: 1981524841231701141
+      OtParca_8_1: -2850234637994801114
+      OtParca_8_10: -8149458085877787960
+      OtParca_8_11: -4204524687541955319
+      OtParca_8_12: 8069388392097922683
+      OtParca_8_13: -7976159419429704646
+      OtParca_8_14: -6440853230341756502
+      OtParca_8_15: -3421293884271261151
+      OtParca_8_2: 9197993708581546106
+      OtParca_8_3: 3717997995759939875
+      OtParca_8_4: 3582376288507031705
+      OtParca_8_5: 4942051367895259693
+      OtParca_8_6: -258829129504475477
+      OtParca_8_7: 3541361741030785989
+      OtParca_8_8: 4412250997707876102
+      OtParca_8_9: 2744935785159482399
+      OtParca_9_0: 8414989438003752032
+      OtParca_9_1: -3073617953750622247
+      OtParca_9_10: 9038033122038220450
+      OtParca_9_11: -8437676556945205906
+      OtParca_9_12: 4463935847438790918
+      OtParca_9_13: -5433144214085254674
+      OtParca_9_14: -3801494096499785515
+      OtParca_9_15: 4031535764704299921
+      OtParca_9_2: 4982107814827656826
+      OtParca_9_3: 3286753757909168681
+      OtParca_9_4: -1583342901319139739
+      OtParca_9_5: 7805461486480664929
+      OtParca_9_6: 3961823060959238281
+      OtParca_9_7: -4699099006576075530
+      OtParca_9_8: -2865494356824759054
+      OtParca_9_9: -3003799341307455760
+      SiyahOt_Parcali_Anim_0: -6968033968191868884
+      SiyahOt_Parcali_Anim_1: 4860901317732902257
+      SiyahOt_Parcali_Anim_10: -7202013106019042798
+      SiyahOt_Parcali_Anim_100: -1240186683417099199
+      SiyahOt_Parcali_Anim_11: 3899175956107649094
+      SiyahOt_Parcali_Anim_12: 5456589648875423616
+      SiyahOt_Parcali_Anim_13: 3215733857878615494
+      SiyahOt_Parcali_Anim_14: 1609599641360877944
+      SiyahOt_Parcali_Anim_15: -5049745882211573838
+      SiyahOt_Parcali_Anim_16: -4366481077073591994
+      SiyahOt_Parcali_Anim_17: -5426469236861979096
+      SiyahOt_Parcali_Anim_18: 7204655540214016367
+      SiyahOt_Parcali_Anim_19: 2322493786300434008
+      SiyahOt_Parcali_Anim_2: -7279716190381632770
+      SiyahOt_Parcali_Anim_20: -5621975437523121385
+      SiyahOt_Parcali_Anim_21: 4916397627059143842
+      SiyahOt_Parcali_Anim_22: -3714925526605710127
+      SiyahOt_Parcali_Anim_23: -5712075378058162178
+      SiyahOt_Parcali_Anim_24: -6805252549423667408
+      SiyahOt_Parcali_Anim_25: -8330302594231982042
+      SiyahOt_Parcali_Anim_26: 315753141979494018
+      SiyahOt_Parcali_Anim_27: -7840342732324466055
+      SiyahOt_Parcali_Anim_28: -7373636401954157660
+      SiyahOt_Parcali_Anim_29: 4077690071215190382
+      SiyahOt_Parcali_Anim_3: 2317952036546890736
+      SiyahOt_Parcali_Anim_30: 5411579960469044361
+      SiyahOt_Parcali_Anim_31: 5027118745958600226
+      SiyahOt_Parcali_Anim_32: 4080462122558902956
+      SiyahOt_Parcali_Anim_33: 6253241120368360723
+      SiyahOt_Parcali_Anim_34: 5273117600889022781
+      SiyahOt_Parcali_Anim_35: -1156638907092623665
+      SiyahOt_Parcali_Anim_36: 1133081016032715648
+      SiyahOt_Parcali_Anim_37: -8559711459878792788
+      SiyahOt_Parcali_Anim_38: -2034694035227229711
+      SiyahOt_Parcali_Anim_39: 1700518114073844239
+      SiyahOt_Parcali_Anim_4: -2585515745029238623
+      SiyahOt_Parcali_Anim_40: -8226408516737513509
+      SiyahOt_Parcali_Anim_41: 2761461568555761794
+      SiyahOt_Parcali_Anim_42: 7991970245699222800
+      SiyahOt_Parcali_Anim_43: -8554589063574378563
+      SiyahOt_Parcali_Anim_44: -7988136894511455685
+      SiyahOt_Parcali_Anim_45: -4108321510025149681
+      SiyahOt_Parcali_Anim_46: -4656511961591388292
+      SiyahOt_Parcali_Anim_47: -5193059693408171967
+      SiyahOt_Parcali_Anim_48: -8091177752317616174
+      SiyahOt_Parcali_Anim_49: -7927586354522797906
+      SiyahOt_Parcali_Anim_5: -2506657605805237746
+      SiyahOt_Parcali_Anim_50: -5682848573586961293
+      SiyahOt_Parcali_Anim_51: 4930301172403951560
+      SiyahOt_Parcali_Anim_52: -7012647401480826065
+      SiyahOt_Parcali_Anim_53: 8763816235095843861
+      SiyahOt_Parcali_Anim_54: -3656005060154614628
+      SiyahOt_Parcali_Anim_55: 1230944767495583684
+      SiyahOt_Parcali_Anim_56: -1328927977106349111
+      SiyahOt_Parcali_Anim_57: -2636128077766900796
+      SiyahOt_Parcali_Anim_58: 3509260596345683129
+      SiyahOt_Parcali_Anim_59: -1441962247079726811
+      SiyahOt_Parcali_Anim_6: 321450455303993784
+      SiyahOt_Parcali_Anim_60: 2489306964075224105
+      SiyahOt_Parcali_Anim_61: 8774217614209439358
+      SiyahOt_Parcali_Anim_62: -4738945569824872537
+      SiyahOt_Parcali_Anim_63: -757104505046324280
+      SiyahOt_Parcali_Anim_64: -4156752993725025878
+      SiyahOt_Parcali_Anim_65: -8202433568582753581
+      SiyahOt_Parcali_Anim_66: 5669505468124327154
+      SiyahOt_Parcali_Anim_67: 1671514321066520789
+      SiyahOt_Parcali_Anim_68: 6000408492648266999
+      SiyahOt_Parcali_Anim_69: 498009513616003814
+      SiyahOt_Parcali_Anim_7: 8794826167973100713
+      SiyahOt_Parcali_Anim_70: 1947155066667184510
+      SiyahOt_Parcali_Anim_71: 139193614618567389
+      SiyahOt_Parcali_Anim_72: 4324663999676838247
+      SiyahOt_Parcali_Anim_73: -7710595279248332059
+      SiyahOt_Parcali_Anim_74: 3591075391441079124
+      SiyahOt_Parcali_Anim_75: -2834335837560396957
+      SiyahOt_Parcali_Anim_76: -1629364169696073746
+      SiyahOt_Parcali_Anim_77: 6255097627460504732
+      SiyahOt_Parcali_Anim_78: -3663143805701290675
+      SiyahOt_Parcali_Anim_79: 3959874023493702344
+      SiyahOt_Parcali_Anim_8: 6465322381948335742
+      SiyahOt_Parcali_Anim_80: -8770261121009532007
+      SiyahOt_Parcali_Anim_81: 4269742726067588963
+      SiyahOt_Parcali_Anim_82: 3202732407243039239
+      SiyahOt_Parcali_Anim_83: -8576969878404655687
+      SiyahOt_Parcali_Anim_84: -300147737618628647
+      SiyahOt_Parcali_Anim_85: -5109508551312820957
+      SiyahOt_Parcali_Anim_86: -2272289257121618386
+      SiyahOt_Parcali_Anim_87: -1118489566840204156
+      SiyahOt_Parcali_Anim_88: -3172750185779695808
+      SiyahOt_Parcali_Anim_89: -7053230830538338829
+      SiyahOt_Parcali_Anim_9: -1842060042365564204
+      SiyahOt_Parcali_Anim_90: 4643447905825301790
+      SiyahOt_Parcali_Anim_91: -260451269495726743
+      SiyahOt_Parcali_Anim_92: -7709732873170675778
+      SiyahOt_Parcali_Anim_93: 549581180437914454
+      SiyahOt_Parcali_Anim_94: 5483290113868488902
+      SiyahOt_Parcali_Anim_95: -623940996326189861
+      SiyahOt_Parcali_Anim_96: -7810395225493316830
+      SiyahOt_Parcali_Anim_97: 2727452515871842395
+      SiyahOt_Parcali_Anim_98: -1973527400785513076
+      SiyahOt_Parcali_Anim_99: 70509682979687596
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

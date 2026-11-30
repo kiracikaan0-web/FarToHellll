@@ -18,9 +18,9 @@ public class SpiritWave : MonoBehaviour
 
         public static Palette Default => new Palette
         {
-            core = new Color(1f, 0.86f, 0.78f, 1f),    // akkor (beyaza yakin kirmizi)
-            mid = new Color(1f, 0.12f, 0.08f, 1f),     // parlak kirmizi
-            tail = new Color(0.62f, 0.02f, 0.06f, 1f),  // koyu kan kirmizisi
+            core = new Color(1f, 0.22f, 0.16f, 1f),     // parlak kirmizi (beyaza kacmaz)
+            mid = new Color(0.78f, 0.04f, 0.05f, 1f),    // kan kirmizisi
+            tail = new Color(0.4f, 0.0f, 0.03f, 1f),     // koyu bordo
         };
     }
 
@@ -51,6 +51,9 @@ public class SpiritWave : MonoBehaviour
     private static Material additive;
     private static bool additiveTried;
 
+    /// <summary>Kapali: dalga ve hale normal boyanir, her zeminde ayni renkte kalir (eklemeli cizim acik zeminde beyaza kacar).</summary>
+    public static bool UseAdditive = false;
+
     /// <summary>Isik gibi parlayan (renk ekleyen) malzeme; shader bulunamazsa null (normal cizilir).</summary>
     public static Material Additive
     {
@@ -64,7 +67,7 @@ public class SpiritWave : MonoBehaviour
                 if (sh != null && sh.isSupported) additive = new Material(sh) { name = "SpriteAdditive (runtime)" };
                 Debug.Log(additive != null ? "[RuhDalgasi] Parlama shader'i calisiyor." : "[RuhDalgasi] Parlama shader'i bulunamadi/desteklenmiyor, normal cizim kullaniliyor.");
             }
-            return additive;
+            return UseAdditive ? additive : null;
         }
     }
 

@@ -1,0 +1,704 @@
+fileFormatVersion: 2
+guid: 78c7ad9ce4eec02409c76c2ab4915cf8
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5307688706396925031
+    second: LavSlime_Surunme_Sheet_0
+  - first:
+      213: 3965138481321323238
+    second: LavSlime_Surunme_Sheet_1
+  - first:
+      213: -9123807634110209947
+    second: LavSlime_Surunme_Sheet_2
+  - first:
+      213: -8331705225480087958
+    second: LavSlime_Surunme_Sheet_3
+  - first:
+      213: 6405130378626074346
+    second: LavSlime_Surunme_Sheet_4
+  - first:
+      213: -1817878789125908344
+    second: LavSlime_Surunme_Sheet_5
+  - first:
+      213: -6322979707441984230
+    second: LavSlime_Surunme_Sheet_6
+  - first:
+      213: -2846943654300181852
+    second: LavSlime_Surunme_Sheet_7
+  - first:
+      213: 8374514063651345078
+    second: LavSlime_Surunme_Sheet_8
+  - first:
+      213: 9152417349584679425
+    second: LavSlime_Surunme_Sheet_9
+  - first:
+      213: -4721047652367774523
+    second: LavSlime_Surunme_Sheet_10
+  - first:
+      213: 1673956932647642406
+    second: LavSlime_Surunme_Sheet_11
+  - first:
+      213: -5361396456662713955
+    second: LavSlime_Surunme_Sheet_12
+  - first:
+      213: 7609108195003584375
+    second: LavSlime_Surunme_Sheet_13
+  - first:
+      213: -6800573759526987843
+    second: LavSlime_Surunme_Sheet_14
+  - first:
+      213: -5492498192147367357
+    second: LavSlime_Surunme_Sheet_15
+  - first:
+      213: -4082762568738538481
+    second: LavSlime_Surunme_Sheet_16
+  - first:
+      213: 4677470331859893540
+    second: LavSlime_Surunme_Sheet_17
+  - first:
+      213: -2930731148728858145
+    second: LavSlime_Surunme_Sheet_18
+  - first:
+      213: -5489736584499467472
+    second: LavSlime_Surunme_Sheet_19
+  - first:
+      213: 6032866706379132475
+    second: LavSlime_Surunme_Sheet_20
+  - first:
+      213: -7321868119889506837
+    second: LavSlime_Surunme_Sheet_21
+  - first:
+      213: 979980858994019517
+    second: LavSlime_Surunme_Sheet_22
+  - first:
+      213: 6287036901759054013
+    second: LavSlime_Surunme_Sheet_23
+  - first:
+      213: -6994151559360488372
+    second: LavSlime_Surunme_Sheet_24
+  - first:
+      213: -3914958146272304445
+    second: LavSlime_Surunme_Sheet_25
+  - first:
+      213: -5973055244176091467
+    second: LavSlime_Surunme_Sheet_26
+  - first:
+      213: 7187779610590564266
+    second: LavSlime_Surunme_Sheet_27
+  - first:
+      213: 1700895278475829519
+    second: LavSlime_Surunme_Sheet_28
+  - first:
+      213: 4473036164063136738
+    second: LavSlime_Surunme_Sheet_29
+  - first:
+      213: -2763740579453977100
+    second: LavSlime_Surunme_Sheet_30
+  - first:
+      213: -6855709921063353514
+    second: LavSlime_Surunme_Sheet_31
+  - first:
+      213: 2817552000602686151
+    second: LavSlime_Surunme_Sheet_32
+  - first:
+      213: 6996671175130398841
+    second: LavSlime_Surunme_Sheet_33
+  - first:
+      213: -132753523683363451
+    second: LavSlime_Surunme_Sheet_34
+  - first:
+      213: -690523175565420405
+    second: LavSlime_Surunme_Sheet_35
+  - first:
+      213: 1426946290781794665
+    second: LavSlime_Surunme_Sheet_36
+  - first:
+      213: -5312497661616194022
+    second: LavSlime_Surunme_Sheet_37
+  - first:
+      213: 6301720050526626639
+    second: LavSlime_Surunme_Sheet_38
+  - first:
+      213: -7372359642849040575
+    second: LavaSlime_0
+  - first:
+      213: -1137986661880347094
+    second: LavaSlime_1
+  - first:
+      213: -3886300825082206827
+    second: LavaSlime_2
+  - first:
+      213: -1863586289694611035
+    second: LavaSlime_3
+  - first:
+      213: -8917362420507786026
+    second: LavaSlime_4
+  - first:
+      213: 4441098724659614728
+    second: LavaSlime_5
+  - first:
+      213: -277661644581571186
+    second: LavaSlime_6
+  - first:
+      213: 6169464372713975952
+    second: LavaSlime_7
+  - first:
+      213: 3331180433556526913
+    second: LavaSlime_8
+  - first:
+      213: -6935643589883393215
+    second: LavaSlime_9
+  - first:
+      213: -402598835781387618
+    second: LavaSlime_10
+  - first:
+      213: 143182174853328053
+    second: LavaSlime_11
+  - first:
+      213: -2313000169539634790
+    second: LavaSlime_12
+  - first:
+      213: 5032362214971701610
+    second: LavaSlime_13
+  - first:
+      213: -43229296079427226
+    second: LavaSlime_14
+  - first:
+      213: -6464188033525449273
+    second: LavaSlime_15
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 110
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: LavaSlime_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 498
+        height: 418
+      alignment: 9
+      pivot: {x: 0.5, y: 0.024}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 147ae8b17fd10b990800000000000000
+      internalID: -7372359642849040575
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LavaSlime_1
+      rect:
+        serializedVersion: 2
+        x: 498
+        y: 0
+        width: 498
+        height: 418
+      alignment: 9
+      pivot: {x: 0.5, y: 0.024}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a264d7b092f0530f0800000000000000
+      internalID: -1137986661880347094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LavaSlime_2
+      rect:
+        serializedVersion: 2
+        x: 996
+        y: 0
+        width: 498
+        height: 418
+      alignment: 9
+      pivot: {x: 0.5, y: 0.024}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 595eaa67df5111ac0800000000000000
+      internalID: -3886300825082206827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LavaSlime_3
+      rect:
+        serializedVersion: 2
+        x: 1494
+        y: 0
+        width: 498
+        height: 418
+      alignment: 9
+      pivot: {x: 0.5, y: 0.024}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a9e67aa4263326e0800000000000000
+      internalID: -1863586289694611035
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LavaSlime_4
+      rect:
+        serializedVersion: 2
+        x: 1992
+        y: 0
+        width: 498
+        height: 418
+      alignment: 9
+      pivot: {x: 0.5, y: 0.024}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d44730ff1a2f3480800000000000000
+      internalID: -8917362420507786026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LavaSlime_5
+      rect:
+        serializedVersion: 2
+        x: 2490
+        y: 0
+        width: 498
+        height: 418
+      alignment: 9
+      pivot: {x: 0.5, y: 0.024}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 804d6c792c3f1ad30800000000000000
+      internalID: 4441098724659614728
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LavaSlime_6
+      rect:
+        serializedVersion: 2
+        x: 2988
+        y: 0
+        width: 498
+        height: 418
+      alignment: 9
+      pivot: {x: 0.5, y: 0.024}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e85f6f2943c852cf0800000000000000
+      internalID: -277661644581571186
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LavaSlime_7
+      rect:
+        serializedVersion: 2
+        x: 3486
+        y: 0
+        width: 498
+        height: 418
+      alignment: 9
+      pivot: {x: 0.5, y: 0.024}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0907b06e8275e9550800000000000000
+      internalID: 6169464372713975952
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LavaSlime_8
+      rect:
+        serializedVersion: 2
+        x: 3984
+        y: 0
+        width: 498
+        height: 418
+      alignment: 9
+      pivot: {x: 0.5, y: 0.024}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1475ed874faba3e20800000000000000
+      internalID: 3331180433556526913
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LavaSlime_9
+      rect:
+        serializedVersion: 2
+        x: 4482
+        y: 0
+        width: 498
+        height: 418
+      alignment: 9
+      pivot: {x: 0.5, y: 0.024}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14b0940d6e4afbf90800000000000000
+      internalID: -6935643589883393215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LavaSlime_10
+      rect:
+        serializedVersion: 2
+        x: 4980
+        y: 0
+        width: 498
+        height: 418
+      alignment: 9
+      pivot: {x: 0.5, y: 0.024}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9ab34eed7ea96af0800000000000000
+      internalID: -402598835781387618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LavaSlime_11
+      rect:
+        serializedVersion: 2
+        x: 5478
+        y: 0
+        width: 498
+        height: 418
+      alignment: 9
+      pivot: {x: 0.5, y: 0.024}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5bcec4eed6facf100800000000000000
+      internalID: 143182174853328053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LavaSlime_12
+      rect:
+        serializedVersion: 2
+        x: 5976
+        y: 0
+        width: 498
+        height: 418
+      alignment: 9
+      pivot: {x: 0.5, y: 0.024}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a99fb21c99296efd0800000000000000
+      internalID: -2313000169539634790
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LavaSlime_13
+      rect:
+        serializedVersion: 2
+        x: 6474
+        y: 0
+        width: 498
+        height: 418
+      alignment: 9
+      pivot: {x: 0.5, y: 0.024}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a697c7c95ca86d540800000000000000
+      internalID: 5032362214971701610
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LavaSlime_14
+      rect:
+        serializedVersion: 2
+        x: 6972
+        y: 0
+        width: 498
+        height: 418
+      alignment: 9
+      pivot: {x: 0.5, y: 0.024}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 669ab4b2f2b666ff0800000000000000
+      internalID: -43229296079427226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LavaSlime_15
+      rect:
+        serializedVersion: 2
+        x: 7470
+        y: 0
+        width: 498
+        height: 418
+      alignment: 9
+      pivot: {x: 0.5, y: 0.024}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7cd72647b379a46a0800000000000000
+      internalID: -6464188033525449273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      LavSlime_Surunme_Sheet_0: -5307688706396925031
+      LavSlime_Surunme_Sheet_1: 3965138481321323238
+      LavSlime_Surunme_Sheet_10: -4721047652367774523
+      LavSlime_Surunme_Sheet_11: 1673956932647642406
+      LavSlime_Surunme_Sheet_12: -5361396456662713955
+      LavSlime_Surunme_Sheet_13: 7609108195003584375
+      LavSlime_Surunme_Sheet_14: -6800573759526987843
+      LavSlime_Surunme_Sheet_15: -5492498192147367357
+      LavSlime_Surunme_Sheet_16: -4082762568738538481
+      LavSlime_Surunme_Sheet_17: 4677470331859893540
+      LavSlime_Surunme_Sheet_18: -2930731148728858145
+      LavSlime_Surunme_Sheet_19: -5489736584499467472
+      LavSlime_Surunme_Sheet_2: -9123807634110209947
+      LavSlime_Surunme_Sheet_20: 6032866706379132475
+      LavSlime_Surunme_Sheet_21: -7321868119889506837
+      LavSlime_Surunme_Sheet_22: 979980858994019517
+      LavSlime_Surunme_Sheet_23: 6287036901759054013
+      LavSlime_Surunme_Sheet_24: -6994151559360488372
+      LavSlime_Surunme_Sheet_25: -3914958146272304445
+      LavSlime_Surunme_Sheet_26: -5973055244176091467
+      LavSlime_Surunme_Sheet_27: 7187779610590564266
+      LavSlime_Surunme_Sheet_28: 1700895278475829519
+      LavSlime_Surunme_Sheet_29: 4473036164063136738
+      LavSlime_Surunme_Sheet_3: -8331705225480087958
+      LavSlime_Surunme_Sheet_30: -2763740579453977100
+      LavSlime_Surunme_Sheet_31: -6855709921063353514
+      LavSlime_Surunme_Sheet_32: 2817552000602686151
+      LavSlime_Surunme_Sheet_33: 6996671175130398841
+      LavSlime_Surunme_Sheet_34: -132753523683363451
+      LavSlime_Surunme_Sheet_35: -690523175565420405
+      LavSlime_Surunme_Sheet_36: 1426946290781794665
+      LavSlime_Surunme_Sheet_37: -5312497661616194022
+      LavSlime_Surunme_Sheet_38: 6301720050526626639
+      LavSlime_Surunme_Sheet_4: 6405130378626074346
+      LavSlime_Surunme_Sheet_5: -1817878789125908344
+      LavSlime_Surunme_Sheet_6: -6322979707441984230
+      LavSlime_Surunme_Sheet_7: -2846943654300181852
+      LavSlime_Surunme_Sheet_8: 8374514063651345078
+      LavSlime_Surunme_Sheet_9: 9152417349584679425
+      LavaSlime_0: -7372359642849040575
+      LavaSlime_1: -1137986661880347094
+      LavaSlime_10: -402598835781387618
+      LavaSlime_11: 143182174853328053
+      LavaSlime_12: -2313000169539634790
+      LavaSlime_13: 5032362214971701610
+      LavaSlime_14: -43229296079427226
+      LavaSlime_15: -6464188033525449273
+      LavaSlime_2: -3886300825082206827
+      LavaSlime_3: -1863586289694611035
+      LavaSlime_4: -8917362420507786026
+      LavaSlime_5: 4441098724659614728
+      LavaSlime_6: -277661644581571186
+      LavaSlime_7: 6169464372713975952
+      LavaSlime_8: 3331180433556526913
+      LavaSlime_9: -6935643589883393215
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

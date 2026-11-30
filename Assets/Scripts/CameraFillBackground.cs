@@ -1,4 +1,5 @@
 using UnityEngine;
+using UnityEngine.Tilemaps;
 
 /// <summary>
 /// Arka plan resmini kameraya kilitler ve ekrani kaplayacak sekilde olcekler (en-boy orani korunur, bos kenar kalmaz).
@@ -12,6 +13,17 @@ using UnityEngine;
 [RequireComponent(typeof(SpriteRenderer))]
 public class CameraFillBackground : MonoBehaviour
 {
+    [Header("Haritaya oturt")]
+    [Tooltip("Acik: resim kameraya kilitlenmez, dunyada sabit durur ve zemin tilemap'inin dis sinirlarini TAM kaplar (kenarlarina oturur).")]
+    [SerializeField] private bool fitToTilemap = false;
+    [Tooltip("Bos birakilirsa sahnedeki collider'li (zemin) tilemap kullanilir")]
+    [SerializeField] private Tilemap fitTarget;
+    [Tooltip("Acik: resmin en-boy orani korunur (tasan kisim kirpilmaz, hafif disari tasar). Kapali: tam kenarlara gerilir.")]
+    [SerializeField] private bool keepAspect = false;
+    [Tooltip("Sinirlarin disina ne kadar tassin (her kenardan, dunya birimi)")]
+    [SerializeField] private float margin = 0f;
+
+    [Header("Kameraya kilitli (haritaya oturt kapaliyken)")]
     [Tooltip("Bos birakilirsa Main Camera kullanilir")]
     [SerializeField] private Camera targetCamera;
     [Tooltip("Kameradan ne kadar geride dursun (z)")]
@@ -24,12 +36,44 @@ public class CameraFillBackground : MonoBehaviour
     private SpriteRenderer sr;
     private Vector3 lastPos, lastScale;
     private bool placed;
+    private bool compressed;
 
     private void OnEnable() { sr = GetComponent<SpriteRenderer>(); placed = false; Fit(); }
     private void LateUpdate() => Fit();
 
+    /// <summary>Resmi zemin tilemap'inin dunyadaki sinirlarina oturtur. Tilemap bulunamazsa false (kamera moduna duser).</summary>
+    private bool FitTilemap()
+    {
+        if (sr == null || sr.sprite == null) return false;
+        if (fitTarget == null)
+        {
+            foreach (var tc in FindObjectsByType<TilemapCollider2D>(FindObjectsSortMode.None))
+                if (tc.gameObject.scene == gameObject.scene) { fitTarget = tc.GetComponent<Tilemap>(); break; }
+            if (fitTarget == null) return false;
+        }
+#if UNITY_EDITOR
+        if (!Application.isPlaying && !compressed) { fitTarget.CompressBounds(); compressed = true; }   // bos hucreler sinira sayilmasin (bir kez)
+#endif
+        var lb = fitTarget.localBounds;
+        if (lb.size.x <= 0f || lb.size.y <= 0f) return false;
+        Vector3 min = fitTarget.transform.TransformPoint(lb.min), max = fitTarget.transform.TransformPoint(lb.max);
+        float bw = Mathf.Abs(max.x - min.x) + margin * 2f, bh = Mathf.Abs(max.y - min.y) + margin * 2f;
+        Vector2 s = sr.sprite.bounds.size;
+        float kx = bw / s.x, ky = bh / s.y;
+        if (keepAspect) { float k = Mathf.Max(kx, ky); kx = ky = k; }
+        // sprite pivotu ortada degilse de dogru otursun
+        Vector2 pivotOff = new Vector2(sr.sprite.bounds.center.x * kx, sr.sprite.bounds.center.y * ky);
+        Vector3 c = (min + max) * 0.5f;
+        transform.rotation = Quaternion.identity;
+        transform.localScale = new Vector3(kx, ky, 1f);
+        transform.position = new Vector3(c.x - pivotOff.x, c.y - pivotOff.y, transform.position.z);
+        lastPos = transform.position; lastScale = transform.localScale; placed = true;
+        return true;
+    }
+
     private void Fit()
     {
+        if (fitToTilemap && FitTilemap()) return;
         var cam = targetCamera != null ? targetCamera : Camera.main;
         if (cam == null || sr == null || sr.sprite == null) return;
         Vector2 s = sr.sprite.bounds.size;

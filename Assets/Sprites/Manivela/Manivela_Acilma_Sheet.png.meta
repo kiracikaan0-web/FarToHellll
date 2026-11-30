@@ -1,0 +1,912 @@
+fileFormatVersion: 2
+guid: 27e14d76f493b93448c08507d17aad72
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3777703126054698022
+    second: Manivela_Acilma_Sheet_0
+  - first:
+      213: 3404745142877110184
+    second: Manivela_Acilma_Sheet_1
+  - first:
+      213: -8503918570495747267
+    second: Manivela_Acilma_Sheet_2
+  - first:
+      213: -97734038860251856
+    second: Manivela_Acilma_Sheet_3
+  - first:
+      213: 266698160767354262
+    second: Manivela_Acilma_Sheet_4
+  - first:
+      213: -1612503571156838350
+    second: Manivela_Acilma_Sheet_5
+  - first:
+      213: 2346184205212683056
+    second: Manivela_Acilma_Sheet_6
+  - first:
+      213: 8917919342901244134
+    second: Manivela_Acilma_Sheet_7
+  - first:
+      213: -6010083825702238476
+    second: Manivela_Acilma_Sheet_8
+  - first:
+      213: -6973639348034629739
+    second: Manivela_Acilma_Sheet_9
+  - first:
+      213: -2353202490829748985
+    second: Manivela_Acilma_Sheet_10
+  - first:
+      213: -4948529843580639486
+    second: Manivela_Acilma_Sheet_11
+  - first:
+      213: -8062054076656361098
+    second: Manivela_Acilma_Sheet_12
+  - first:
+      213: -775168533209630586
+    second: Manivela_Acilma_Sheet_13
+  - first:
+      213: -7756947861042004761
+    second: Manivela_Acilma_Sheet_14
+  - first:
+      213: 5157570033486082199
+    second: Manivela_Acilma_Sheet_15
+  - first:
+      213: -5075378351470365006
+    second: Manivela_Acilma_Sheet_16
+  - first:
+      213: -7004386472260322232
+    second: Manivela_Acilma_Sheet_17
+  - first:
+      213: 4407796547820759782
+    second: Manivela_Acilma_Sheet_18
+  - first:
+      213: -4637400698278712073
+    second: Manivela_Acilma_Sheet_19
+  - first:
+      213: -2779577475383225331
+    second: Manivela_Acilma_Sheet_20
+  - first:
+      213: 5991338196115926482
+    second: Manivela_Acilma_Sheet_21
+  - first:
+      213: -2708382159341098553
+    second: Manivela_Acilma_Sheet_22
+  - first:
+      213: -8422137187332589513
+    second: Manivela_Acilma_Sheet_23
+  - first:
+      213: 5256906896680077259
+    second: Manivela_Acilma_Sheet_24
+  - first:
+      213: 2854789729793447251
+    second: Manivela_Acilma_Sheet_25
+  - first:
+      213: 8371679150426064098
+    second: Manivela_Acilma_Sheet_26
+  - first:
+      213: -7425526957883420466
+    second: Manivela_Acilma_Sheet_27
+  - first:
+      213: -7400167615301124592
+    second: Manivela_Acilma_Sheet_28
+  - first:
+      213: -4541161144507104759
+    second: Manivela_Acilma_Sheet_29
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Manivela_Acilma_Sheet_0
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 338
+        width: 256
+        height: 224
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad380a0a507e29bc0800000000000000
+      internalID: -3777703126054698022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Manivela_Acilma_Sheet_1
+      rect:
+        serializedVersion: 2
+        x: 350
+        y: 338
+        width: 258
+        height: 218
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8af3de71ba5104f20800000000000000
+      internalID: 3404745142877110184
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Manivela_Acilma_Sheet_2
+      rect:
+        serializedVersion: 2
+        x: 668
+        y: 338
+        width: 260
+        height: 216
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3bd0c6ad130cf980800000000000000
+      internalID: -8503918570495747267
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Manivela_Acilma_Sheet_3
+      rect:
+        serializedVersion: 2
+        x: 991
+        y: 338
+        width: 257
+        height: 219
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03d3543d867c4aef0800000000000000
+      internalID: -97734038860251856
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Manivela_Acilma_Sheet_4
+      rect:
+        serializedVersion: 2
+        x: 1312
+        y: 338
+        width: 256
+        height: 226
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 695c9ce609083b300800000000000000
+      internalID: 266698160767354262
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Manivela_Acilma_Sheet_5
+      rect:
+        serializedVersion: 2
+        x: 1632
+        y: 338
+        width: 256
+        height: 236
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 238d522ab8c3f99e0800000000000000
+      internalID: -1612503571156838350
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Manivela_Acilma_Sheet_6
+      rect:
+        serializedVersion: 2
+        x: 1952
+        y: 338
+        width: 256
+        height: 247
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03b8551aa125f8020800000000000000
+      internalID: 2346184205212683056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Manivela_Acilma_Sheet_7
+      rect:
+        serializedVersion: 2
+        x: 2272
+        y: 338
+        width: 256
+        height: 253
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e0b639a460d2cb70800000000000000
+      internalID: 8917919342901244134
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Manivela_Acilma_Sheet_8
+      rect:
+        serializedVersion: 2
+        x: 2592
+        y: 338
+        width: 256
+        height: 250
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f682b27a94e79ca0800000000000000
+      internalID: -6010083825702238476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Manivela_Acilma_Sheet_9
+      rect:
+        serializedVersion: 2
+        x: 2912
+        y: 338
+        width: 256
+        height: 231
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59f85bcf5f7a83f90800000000000000
+      internalID: -6973639348034629739
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Manivela_Acilma_Sheet_10
+      rect:
+        serializedVersion: 2
+        x: 3232
+        y: 338
+        width: 260
+        height: 216
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70547896dceb75fd0800000000000000
+      internalID: -2353202490829748985
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Manivela_Acilma_Sheet_11
+      rect:
+        serializedVersion: 2
+        x: 3552
+        y: 338
+        width: 256
+        height: 223
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 207e4f0635a435bb0800000000000000
+      internalID: -4948529843580639486
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Manivela_Acilma_Sheet_12
+      rect:
+        serializedVersion: 2
+        x: 3872
+        y: 338
+        width: 256
+        height: 225
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67168e82884dd1090800000000000000
+      internalID: -8062054076656361098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Manivela_Acilma_Sheet_13
+      rect:
+        serializedVersion: 2
+        x: 4192
+        y: 338
+        width: 256
+        height: 225
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 688baf8735c0e35f0800000000000000
+      internalID: -775168533209630586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Manivela_Acilma_Sheet_14
+      rect:
+        serializedVersion: 2
+        x: 4512
+        y: 338
+        width: 256
+        height: 224
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ec7d59b409c95490800000000000000
+      internalID: -7756947861042004761
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Manivela_Acilma_Sheet_15
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 18
+        width: 256
+        height: 224
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79033269e9e539740800000000000000
+      internalID: 5157570033486082199
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Manivela_Acilma_Sheet_16
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 18
+        width: 258
+        height: 218
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b6b6e3a742a099b0800000000000000
+      internalID: -5075378351470365006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Manivela_Acilma_Sheet_17
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 18
+        width: 260
+        height: 216
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84c3f534d9b6bce90800000000000000
+      internalID: -7004386472260322232
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Manivela_Acilma_Sheet_18
+      rect:
+        serializedVersion: 2
+        x: 992
+        y: 18
+        width: 257
+        height: 219
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6eaac035b93ab2d30800000000000000
+      internalID: 4407796547820759782
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Manivela_Acilma_Sheet_19
+      rect:
+        serializedVersion: 2
+        x: 1312
+        y: 18
+        width: 256
+        height: 226
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fce2f982a4a4afb0800000000000000
+      internalID: -4637400698278712073
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Manivela_Acilma_Sheet_20
+      rect:
+        serializedVersion: 2
+        x: 1632
+        y: 18
+        width: 256
+        height: 236
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d041b125305fc69d0800000000000000
+      internalID: -2779577475383225331
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Manivela_Acilma_Sheet_21
+      rect:
+        serializedVersion: 2
+        x: 1952
+        y: 18
+        width: 256
+        height: 247
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2dd28bc8852852350800000000000000
+      internalID: 5991338196115926482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Manivela_Acilma_Sheet_22
+      rect:
+        serializedVersion: 2
+        x: 2272
+        y: 18
+        width: 256
+        height: 253
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c9e77496c4e96ad0800000000000000
+      internalID: -2708382159341098553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Manivela_Acilma_Sheet_23
+      rect:
+        serializedVersion: 2
+        x: 2592
+        y: 18
+        width: 256
+        height: 250
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 738fe6bb9de8e1b80800000000000000
+      internalID: -8422137187332589513
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Manivela_Acilma_Sheet_24
+      rect:
+        serializedVersion: 2
+        x: 2912
+        y: 18
+        width: 256
+        height: 231
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc7cae168f844f840800000000000000
+      internalID: 5256906896680077259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Manivela_Acilma_Sheet_25
+      rect:
+        serializedVersion: 2
+        x: 3228
+        y: 18
+        width: 260
+        height: 216
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35595c842204e9720800000000000000
+      internalID: 2854789729793447251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Manivela_Acilma_Sheet_26
+      rect:
+        serializedVersion: 2
+        x: 3552
+        y: 18
+        width: 256
+        height: 223
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e480be05dd2e2470800000000000000
+      internalID: 8371679150426064098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Manivela_Acilma_Sheet_27
+      rect:
+        serializedVersion: 2
+        x: 3872
+        y: 18
+        width: 256
+        height: 225
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec0954de29a33f890800000000000000
+      internalID: -7425526957883420466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Manivela_Acilma_Sheet_28
+      rect:
+        serializedVersion: 2
+        x: 4192
+        y: 18
+        width: 256
+        height: 225
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01e70abf2c25d4990800000000000000
+      internalID: -7400167615301124592
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Manivela_Acilma_Sheet_29
+      rect:
+        serializedVersion: 2
+        x: 4512
+        y: 18
+        width: 256
+        height: 224
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90209d9cffd8af0c0800000000000000
+      internalID: -4541161144507104759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Manivela_Acilma_Sheet_0: -3777703126054698022
+      Manivela_Acilma_Sheet_1: 3404745142877110184
+      Manivela_Acilma_Sheet_10: -2353202490829748985
+      Manivela_Acilma_Sheet_11: -4948529843580639486
+      Manivela_Acilma_Sheet_12: -8062054076656361098
+      Manivela_Acilma_Sheet_13: -775168533209630586
+      Manivela_Acilma_Sheet_14: -7756947861042004761
+      Manivela_Acilma_Sheet_15: 5157570033486082199
+      Manivela_Acilma_Sheet_16: -5075378351470365006
+      Manivela_Acilma_Sheet_17: -7004386472260322232
+      Manivela_Acilma_Sheet_18: 4407796547820759782
+      Manivela_Acilma_Sheet_19: -4637400698278712073
+      Manivela_Acilma_Sheet_2: -8503918570495747267
+      Manivela_Acilma_Sheet_20: -2779577475383225331
+      Manivela_Acilma_Sheet_21: 5991338196115926482
+      Manivela_Acilma_Sheet_22: -2708382159341098553
+      Manivela_Acilma_Sheet_23: -8422137187332589513
+      Manivela_Acilma_Sheet_24: 5256906896680077259
+      Manivela_Acilma_Sheet_25: 2854789729793447251
+      Manivela_Acilma_Sheet_26: 8371679150426064098
+      Manivela_Acilma_Sheet_27: -7425526957883420466
+      Manivela_Acilma_Sheet_28: -7400167615301124592
+      Manivela_Acilma_Sheet_29: -4541161144507104759
+      Manivela_Acilma_Sheet_3: -97734038860251856
+      Manivela_Acilma_Sheet_4: 266698160767354262
+      Manivela_Acilma_Sheet_5: -1612503571156838350
+      Manivela_Acilma_Sheet_6: 2346184205212683056
+      Manivela_Acilma_Sheet_7: 8917919342901244134
+      Manivela_Acilma_Sheet_8: -6010083825702238476
+      Manivela_Acilma_Sheet_9: -6973639348034629739
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

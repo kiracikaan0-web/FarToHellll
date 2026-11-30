@@ -79,8 +79,8 @@ public class PlayerCombat : MonoBehaviour
     [SerializeField, Min(0f)] private float strikeReleaseTime = 0.12f;
     [Tooltip("HeavyStrike animasyonunun suresi (sn): kilic bu sure havada kalir")]
     [SerializeField, Min(0.1f)] private float strikeDuration = 0.45f;
-    [SerializeField] private SpiritWave.Palette wavePalette = SpiritWave.Palette.Default;
-    [SerializeField] private SpiritWave.Palette chargePalette = SpiritWave.Palette.Default;
+    [SerializeField] private SpiritWave.Palette waveColorsKirmizi = SpiritWave.Palette.Default;
+    [SerializeField] private SpiritWave.Palette chargeColorsKirmizi = SpiritWave.Palette.Default;
 
     private static readonly int AttackStateHash = Animator.StringToHash("Attack");
     private static readonly int SlashStateHash = Animator.StringToHash("Slash");
@@ -252,7 +252,7 @@ public class PlayerCombat : MonoBehaviour
         // Basili tutarken karakter serbestce hareket eder, saldiri animasyonuna girmez;
         // sadece etrafinda ruh halesi parlar. Animasyon tus birakilinca baslar.
         if (aura == null) aura = SpiritAura.Attach(gameObject);
-        aura.Begin(chargePalette);
+        aura.Begin(chargeColorsKirmizi);
     }
 
     private void UpdateCharge()
@@ -264,7 +264,7 @@ public class PlayerCombat : MonoBehaviour
         {
             chargeFull = true;
             if (aura != null) aura.Flash();
-            GameFeel.Burst((Vector2)transform.position + Vector2.up * 2.5f * K, 14, chargePalette.core, 0f);
+            GameFeel.Burst((Vector2)transform.position + Vector2.up * 2.5f * K, 14, chargeColorsKirmizi.core, 0f);
             GameFeel.PlaySound("FlaskDrink", 0.5f);
         }
 
@@ -326,11 +326,11 @@ public class PlayerCombat : MonoBehaviour
             hitLayers = hitLayers,
             owner = transform,
             ownerHealth = ownHealth,
-            colors = wavePalette,
+            colors = waveColorsKirmizi,
         });
         GameFeel.Shake(0.7f, 0.25f);
         GameFeel.HitStop(0.05f);
-        GameFeel.Burst((Vector2)transform.position + new Vector2(facing * 3.2f * k, 0.2f * k), 22, wavePalette.core, facing);
+        GameFeel.Burst((Vector2)transform.position + new Vector2(facing * 3.2f * k, 0.2f * k), 22, waveColorsKirmizi.core, facing);
     }
 
     private float currentHeavyHitDelay;
