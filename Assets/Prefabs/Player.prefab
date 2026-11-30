@@ -219,7 +219,7 @@ MonoBehaviour:
     serializedVersion: 2
     m_Bits: 64
   animGroundedGrace: 0.12
-  dashSpeed: 24
+  dashSpeed: 36
   dashDuration: 0.5
   backstepSpeed: 12
   backstepDuration: 0.5

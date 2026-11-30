@@ -73,6 +73,13 @@ public abstract class NpcBase : MonoBehaviour
         if (appearance != null) visual.sprite = appearance;
         else if (visual.sprite == null)
             visual.sprite = PlaceholderSprite(PlaceholderPixelHeight / Mathf.Max(0.5f, placeholderHeight));
+        // Sahnede Visual cocugu ana objeden ayri suruklendiyse NPC'yi gorundugu yere tasi (etkilesim ana objeden olculur)
+        if (t.localPosition.sqrMagnitude > 0.0001f)
+        {
+            Vector3 world = t.position;
+            transform.position = new Vector3(world.x, world.y, transform.position.z);
+            t.localPosition = Vector3.zero;
+        }
         visualBase = t.localPosition;
     }
 
@@ -120,17 +127,64 @@ public abstract class NpcBase : MonoBehaviour
         if (visual != null && visual.GetComponent<Animator>() == null)
             visual.transform.localPosition = visualBase + Vector3.up * (Mathf.Sin(Time.time * 2.2f + transform.position.x) * 0.04f);
 
-        bool near = player != null && Vector2.Distance(player.position, transform.position) <= interactRadius * K;
+        bool near = IsPlayerNear();
         bool open = IsWindowOpen;
         if (prompt != null) prompt.SetActive(near && !open);
 
         // gorseller sola bakacak sekilde cizildi: oyuncu sagdaysa cevir
         if (near && faceThePlayer && visual != null) visual.flipX = player.position.x > transform.position.x;
 
+        bool pressed = InteractPressed();
         if (!near || open || PauseMenu.BlocksGameplayInput) return;
         var pmv = player.GetComponent<PlayerMovement>();
         if (pmv != null && (pmv.IsDead || pmv.ControlsLocked)) return;
-        if (interactAction.WasPressedThisFrame()) OnInteract();
+        if (pressed) OnInteract();
+    }
+
+    /// <summary>E (gamepad: Y) bu karede basildi mi. Action bir sebeple tetiklenmezse tusu dogrudan da okur.</summary>
+    private bool InteractPressed()
+    {
+        if (interactAction != null && interactAction.WasPressedThisFrame()) return true;
+        if (Keyboard.current != null && Keyboard.current.eKey.wasPressedThisFrame) return true;
+        return Gamepad.current != null && Gamepad.current.buttonNorth.wasPressedThisFrame;
+    }
+
+    protected virtual void Start()
+    {
+        SnapToGround();
+    }
+
+    /// <summary>Sahnede havada ya da zeminin icinde kaldiysa ayaklarini altindaki zemine oturtur.</summary>
+    private void SnapToGround()
+    {
+        float k = Mathf.Max(0.1f, K);
+        Vector2 from = (Vector2)transform.position + Vector2.up * (2f * k);
+        foreach (var hit in Physics2D.RaycastAll(from, Vector2.down, 60f * k))
+        {
+            if (hit.collider == null || hit.collider.isTrigger || hit.distance <= 0f) continue;
+            if (hit.collider.transform.IsChildOf(transform)) continue;
+            if (hit.collider.GetComponentInParent<PlayerMovement>() != null) continue;
+            if (hit.collider.GetComponentInParent<NpcBase>() != null) continue;
+            var rb = hit.collider.attachedRigidbody;
+            if (rb != null && rb.bodyType == RigidbodyType2D.Dynamic) continue;   // dusmanlar
+            transform.position = new Vector3(transform.position.x, hit.point.y, transform.position.z);
+            visualBase = visual != null ? visual.transform.localPosition : visualBase;
+            return;
+        }
+    }
+
+    /// <summary>Oyuncu yakinda mi: yatayda interactRadius, dikeyde NPC boyu kadar tolerans (oyuncunun ayak noktasi farkli olabilir).</summary>
+    private bool IsPlayerNear()
+    {
+        if (player == null) return false;
+        Vector2 p = player.position;
+        var col = player.GetComponent<Collider2D>();
+        if (col != null) p = col.bounds.center;
+        float k = K;
+        float dx = Mathf.Abs(p.x - transform.position.x);
+        float dy = p.y - transform.position.y;
+        float height = (visual != null && visual.sprite != null ? visual.bounds.size.y : placeholderHeight * k);
+        return dx <= interactRadius * k && dy >= -1.5f * k && dy <= height + 1.5f * k;
     }
 
     protected virtual void OnDrawGizmosSelected()

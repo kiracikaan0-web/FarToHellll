@@ -375,7 +375,8 @@ public class SkeletonEnemy : MonoBehaviour
 
         float dx = transform.position.x - info.sourcePosition.x;
         float dir = Mathf.Abs(dx) > 0.01f ? Mathf.Sign(dx) : -facing;
-        rb.linearVelocity = new Vector2(dir * info.knockback * knockbackMultiplier, rb.linearVelocity.y + 1.5f);
+        if (info.knockback > 0f)   // geri itmesiz vuruslar (ruh dalgasi) dusmani yerinden oynatmaz
+            rb.linearVelocity = new Vector2(dir * info.knockback * knockbackMultiplier, rb.linearVelocity.y + 1.5f);
         Face(-(int)dir); // vurana don
     }
 
