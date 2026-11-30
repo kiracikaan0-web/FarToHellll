@@ -11,7 +11,9 @@ using UnityEngine;
 ///  - Altin 99 ile baslar (sadece bu sahnede, DevCheats > Start Gold)
 ///  - Build Settings'e eklenir (olunce sahne yeniden yuklenebilsin diye); ana menudeki BASLA yine Map1'i acar
 ///  - Bu sahne acikken Play'e basinca ana menuye gitmeden dogrudan bu sahne baslar
-///  - Kisayollar (sadece bu sahnede): F1 +10 Altin, F2 doldur, F3 iskelet, F4 canta bosalt, F5 yetenekleri sifirla
+///  - Kisayollar (sadece bu sahnede): F1 +10 Altin, F2 doldur, F3 iskelet, F4 canta bosalt, F5 yetenekleri sifirla,
+///    F6 tum muskalar, F7 ruh barini doldur
+///  - 2 muska: Catlak Kaburga (baslangic ile ates arasinda), Cam Kemik (yuksek platformda)
 /// Tekrar calistirirsan sahneyi bastan kurar.
 /// </summary>
 public static class TestSceneSetup
@@ -105,6 +107,10 @@ public static class TestSceneSetup
             }
         }
 
+        // Muskalar: biri baslangicla kontrol noktasi arasinda (ogretici), biri yuksek platformda (gizli)
+        MakeCharm(Charms.CrackedRib, new Vector2(-9f, 1.6f));
+        MakeCharm(Charms.GlassBone, new Vector2(-52f, 16.6f));
+
         // Test kisayollari
         var cheats = new GameObject("TestKisayollari (F1-F4)").AddComponent<DevCheats>();
         var cso = new SerializedObject(cheats);
@@ -170,6 +176,17 @@ public static class TestSceneSetup
             imp.SaveAndReimport();
         }
         return AssetDatabase.LoadAssetAtPath<Sprite>(WhitePath);
+    }
+
+    private static void MakeCharm(string id, Vector2 pos)
+    {
+        var go = new GameObject("Muska_" + id);
+        go.transform.position = pos;
+        go.transform.localScale = new Vector3(K, K, 1f);
+        var p = go.AddComponent<CharmPickup>();
+        var so = new SerializedObject(p);
+        so.FindProperty("charmId").stringValue = id;
+        so.ApplyModifiedPropertiesWithoutUndo();
     }
 
     private static GameObject MakeNpc<T>(string name, float x, Sprite sprite, string display, string greeting, string prompt) where T : NpcBase

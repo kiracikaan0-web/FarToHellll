@@ -40,6 +40,7 @@ public class GroundSlam : MonoBehaviour
     private PlayerMovement movement;
     private Rigidbody2D rb;
     private Health health;
+    private PlayerSoul soul;
     private SpriteRenderer sr;
     private InputAction downAction;
     private readonly List<Collider2D> hits = new List<Collider2D>();
@@ -54,6 +55,7 @@ public class GroundSlam : MonoBehaviour
         rb = GetComponent<Rigidbody2D>();
         health = GetComponent<Health>();
         sr = GetComponent<SpriteRenderer>();
+        soul = GetComponent<PlayerSoul>();
         downAction = new InputAction("Slam", InputActionType.Button);
         downAction.AddBinding("<Keyboard>/s");
         downAction.AddBinding("<Keyboard>/downArrow");
@@ -168,6 +170,7 @@ public class GroundSlam : MonoBehaviour
             var h = c.GetComponentInParent<Health>();
             if (h == null || h == health || h.IsDead || !damaged.Add(h)) continue;
             bool hit = h.TakeDamage(new DamageInfo(dmg, center, knockback));
+            if (hit && soul != null) soul.Gain(PlayerSoul.Source.Slam);
             if (hit && PlayerUpgrades.LifeSteal > 0 && health != null && !health.IsDead) health.Heal(PlayerUpgrades.LifeSteal);
         }
 

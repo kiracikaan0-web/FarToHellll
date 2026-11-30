@@ -20,6 +20,8 @@ public class Checkpoint : MonoBehaviour
     [SerializeField] private InputAction interactAction = new InputAction("Interact", InputActionType.Button);
     [SerializeField] private string lightPrompt = "E  ·  Ateşi yak";
     [SerializeField] private string restPrompt = "E  ·  Dinlen";
+    [Tooltip("Yanan ateste, muskan varsa ipucuna eklenir")]
+    [SerializeField] private string charmPrompt = "C  ·  Muskalar";
     [SerializeField] private string litBanner = "ATEŞ YAKILDI";
 
     [Header("Baglantilar (kurulum menusu doldurur)")]
@@ -117,8 +119,27 @@ public class Checkpoint : MonoBehaviour
         if (prompt != null) prompt.SetActive(false);
     }
 
-    private void OnEnable() => interactAction.Enable();
-    private void OnDisable() => interactAction.Disable();
+    private InputAction charmAction;
+
+    private void OnEnable()
+    {
+        interactAction.Enable();
+        if (charmAction == null)
+        {
+            charmAction = new InputAction("Charms", InputActionType.Button);
+            charmAction.AddBinding("<Keyboard>/c");
+            charmAction.AddBinding("<Gamepad>/rightShoulder");   // RB (Select envanteri acar)
+        }
+        charmAction.Enable();
+    }
+
+    private void OnDisable()
+    {
+        interactAction.Disable();
+        charmAction?.Disable();
+    }
+
+    private void OnDestroy() => charmAction?.Dispose();
 
     private void Update()
     {
@@ -139,9 +160,11 @@ public class Checkpoint : MonoBehaviour
             playerNear = near;
             if (prompt != null) prompt.SetActive(near);
         }
-        if (near && promptText != null) promptText.text = isLit ? restPrompt : lightPrompt;
+        bool charms = isLit && Charms.OwnedCount > 0;
+        if (near && promptText != null) promptText.text = isLit ? (charms ? restPrompt + "      " + charmPrompt : restPrompt) : lightPrompt;
 
         if (!near || PauseMenu.BlocksGameplayInput) return;
+        if (charms && charmAction != null && charmAction.WasPressedThisFrame()) { CharmUI.Open(); return; }   // muska takma
         if (interactAction.WasPressedThisFrame())
         {
             if (!isLit) LightFire();

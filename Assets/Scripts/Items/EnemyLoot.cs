@@ -38,7 +38,7 @@ public class EnemyLoot : MonoBehaviour
         var loot = h.GetComponent<EnemyLoot>();
         if (loot == null && h.GetComponent<EnemyBody>() == null) return;   // dusman degil
 
-        int amount = loot != null ? loot.RollGold() : DefaultGold;
+        int amount = (loot != null ? loot.RollGold() : DefaultGold) + Charms.ExtraGold;   // muska: Acgozlu Dis
         if (amount <= 0) return;
 
         float k = Mathf.Abs(h.transform.lossyScale.y);

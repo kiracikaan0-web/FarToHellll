@@ -32,7 +32,7 @@ public static class SkillTree
     public static readonly Node[] Nodes =
     {
         N("g1", Branch.Power, 0, "Keskin Kılıç I", "Kılıç hasarı +%10.", 5, Stat.DamagePercent, 10),
-        N("g2", Branch.Power, 1, "Ruh Vuruşu", "Kılıç hasarı +%10. Ruh Vuruşu açılır: sol tıkı basılı tut, bırak; ileri ruh dalgası fırlatır.", 10, Stat.DamagePercent, 10),
+        N("g2", Branch.Power, 1, "Ruh Vuruşu", "Kılıç hasarı +%10. Ruh Vuruşu ve ruh barı açılır: vurdukça bar dolar; sol tıkı basılı tut, bırak (50 ruh).", 10, Stat.DamagePercent, 10),
         N("g3", Branch.Power, 2, "Kan Emme", "Düşmana her isabette 2 can kazanırsın.", 15, Stat.LifeSteal, 2),
         N("g4", Branch.Power, 3, "Keskin Kılıç III", "Kılıç hasarı +%15.", 25, Stat.DamagePercent, 15),
 
@@ -142,7 +142,7 @@ public static class PlayerUpgrades
     }
 
     // ---- yetenek agacindan gelen degerler ----
-    public static float DamageMultiplier => 1f + SkillTree.Total(SkillTree.Stat.DamagePercent) / 100f;
+    public static float DamageMultiplier => (1f + SkillTree.Total(SkillTree.Stat.DamagePercent) / 100f) * Charms.DamageMultiplier;
     public static int LifeSteal => Mathf.RoundToInt(SkillTree.Total(SkillTree.Stat.LifeSteal));
     public static int BonusHealth => Mathf.RoundToInt(SkillTree.Total(SkillTree.Stat.MaxHealth));
     public static int FlaskHealBonus => Mathf.RoundToInt(SkillTree.Total(SkillTree.Stat.FlaskHeal));

@@ -96,7 +96,7 @@ public class PlayerFlask : MonoBehaviour
 
         if (IsDrinking)
         {
-            float t = Time.time - drinkStart;
+            float t = (Time.time - drinkStart) * Charms.BoneBreakSpeed;   // muska: Catlak Kaburga
             float healAt = breakAnim ? breakHealTime : healTime;
             float total = breakAnim ? breakDuration : drinkDuration;
             if (breakAnim) SyncBreakAnim(t, total);

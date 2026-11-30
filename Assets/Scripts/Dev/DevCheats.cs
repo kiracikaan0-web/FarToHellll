@@ -4,7 +4,7 @@ using UnityEngine.InputSystem;
 /// <summary>
 /// Sadece test sahnesi icin kisayollar (Test Sahnesi Kur menusu koyar, oyun sahnelerinde yok):
 ///  F1: +10 Altin    F2: can, stamina ve sise dolar    F3: yanina bir iskelet dogar    F4: cantayi bosalt
-///  F5: yetenek agacini ve yukseltmeleri sifirla
+///  F5: yetenek agacini ve yukseltmeleri sifirla    F6: tum muskalar    F7: ruh barini doldur
 /// Test sahnesi acilinca (ve olup yeniden dogunca) altin Start Gold'un altindaysa ona tamamlanir.
 /// </summary>
 public class DevCheats : MonoBehaviour
@@ -45,11 +45,17 @@ public class DevCheats : MonoBehaviour
         }
         if (kb.f4Key.wasPressedThisFrame) Inventory.Clear();
         if (kb.f5Key.wasPressedThisFrame) PlayerUpgrades.Clear();
+        if (kb.f6Key.wasPressedThisFrame) foreach (var c in Charms.All) Charms.Acquire(c.id);
+        if (kb.f7Key.wasPressedThisFrame && player != null)
+        {
+            var soul = player.GetComponent<PlayerSoul>();
+            if (soul != null) for (int i = 0; i < 20; i++) soul.Gain(PlayerSoul.Source.Slash);
+        }
     }
 
     private void OnGUI()
     {
         GUI.color = new Color(1f, 1f, 1f, 0.6f);
-        GUI.Label(new Rect(Screen.width - 470, 10, 460, 22), "TEST  F1 +Altın  F2 doldur  F3 iskelet  F4 çanta boşalt  F5 yetenek sıfırla");
+        GUI.Label(new Rect(Screen.width - 560, 10, 550, 22), "TEST  F1 +Altın  F2 doldur  F3 iskelet  F4 çanta  F5 yetenek sıfırla  F6 muskalar  F7 ruh");
     }
 }

@@ -7,6 +7,7 @@ using UnityEngine.UI;
 /// - Hasar alinca can bari hemen duser, arkasindaki sari "kayip" bari biraz bekleyip yavasca erir
 /// - Stamina yetmeyince stamina bari kirmizi yanip soner
 /// - Bar uzunlugu istenirse maksimum degere gore uzar (can arttikca bar da uzar)
+/// - Staminanin altinda ruh bari (Ruh Vurusu acilinca gorunur): ortadan ikiye bolunmus, her yarisi bir Ruh Vurusu
 /// Renkler ve cerceve gorseli UI Theme'den gelir.
 /// Prefab: Assets/UI/Resources/PlayerHUD.prefab — Player olan her sahneye otomatik eklenir.
 /// Kurulum: Tools > FarToHell > Can ve Stamina Kur
@@ -55,6 +56,15 @@ public class PlayerHUD : MonoBehaviour
     private float shownHealth = 1f, shownChip = 1f, shownStamina = 1f;
     private float chipWaitUntil;
     private float staminaFlashUntil;
+
+    // ruh bari (kodla kurulur)
+    private PlayerSoul soul;
+    private RectTransform soulRoot, soulFill;
+    private Image soulFillImg, soulBackImg;
+    private float shownSoul, soulFlashUntil, soulPulse;
+    private int lastSoulSegments;
+    private static readonly Color SoulColor = new Color(0.35f, 0.85f, 1f, 1f);
+    private static readonly Color SoulReadyColor = new Color(1f, 0.82f, 0.4f, 1f);
 
     // --- Otomatik ekleme (PauseMenu ile ayni mantik) ---
     [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.SubsystemRegistration)]
@@ -147,7 +157,7 @@ public class PlayerHUD : MonoBehaviour
         var root = new GameObject("Flask", typeof(RectTransform)).GetComponent<RectTransform>();
         root.SetParent(parent, false);
         root.anchorMin = root.anchorMax = root.pivot = new Vector2(0f, 1f);
-        root.anchoredPosition = new Vector2(-6f, -58f);
+        root.anchoredPosition = new Vector2(-6f, -70f);   // ruh barina yer acmak icin biraz asagida
         root.sizeDelta = new Vector2(160f, 56f);
 
         var icon = new GameObject("Icon", typeof(RectTransform)).AddComponent<Image>();
@@ -177,8 +187,83 @@ public class PlayerHUD : MonoBehaviour
         flaskCount = txt;
     }
 
+    /// <summary>Staminanin altina ruh barini kurar.</summary>
+    private void BuildSoulBar()
+    {
+        var parent = healthBar != null ? healthBar.parent as RectTransform : transform as RectTransform;
+        soulRoot = new GameObject("SoulBar", typeof(RectTransform)).GetComponent<RectTransform>();
+        soulRoot.SetParent(parent, false);
+        soulRoot.anchorMin = soulRoot.anchorMax = soulRoot.pivot = new Vector2(0f, 1f);
+        soulRoot.anchoredPosition = new Vector2(0f, -53f);
+        soulRoot.sizeDelta = new Vector2(260f, 10f);
+        soulBackImg = soulRoot.gameObject.AddComponent<Image>();
+        soulBackImg.color = backColor;
+        soulBackImg.raycastTarget = false;
+        var ol = soulRoot.gameObject.AddComponent<Outline>();
+        var t = theme != null ? theme : UITheme.Default;
+        ol.effectColor = t != null ? t.hudBarBorder : new Color(0.55f, 0.4f, 0.28f, 0.9f);
+        ol.effectDistance = new Vector2(1.5f, -1.5f);
+
+        soulFill = new GameObject("Fill", typeof(RectTransform)).GetComponent<RectTransform>();
+        soulFill.SetParent(soulRoot, false);
+        soulFill.anchorMin = new Vector2(0f, 0f); soulFill.anchorMax = new Vector2(0f, 1f);
+        soulFill.pivot = new Vector2(0f, 0.5f);
+        soulFill.offsetMin = Vector2.zero; soulFill.offsetMax = Vector2.zero;
+        soulFillImg = soulFill.gameObject.AddComponent<Image>();
+        soulFillImg.color = SoulColor;
+        soulFillImg.raycastTarget = false;
+
+        // ortadaki ayrac: her yarim bir Ruh Vurusu
+        var div = new GameObject("Ayrac", typeof(RectTransform)).GetComponent<RectTransform>();
+        div.SetParent(soulRoot, false);
+        div.anchorMin = new Vector2(0.5f, 0f); div.anchorMax = new Vector2(0.5f, 1f);
+        div.pivot = new Vector2(0.5f, 0.5f);
+        div.sizeDelta = new Vector2(3f, 4f);
+        var dimg = div.gameObject.AddComponent<Image>();
+        dimg.color = new Color(0f, 0f, 0f, 0.85f);
+        dimg.raycastTarget = false;
+        soulRoot.gameObject.SetActive(false);
+    }
+
+    private void OnSoulFailed() => soulFlashUntil = Time.time + 0.4f;
+
+    private void UpdateSoul(float dt)
+    {
+        if (soul == null)
+        {
+            var p = health != null ? health.GetComponent<PlayerSoul>() : null;
+            if (p == null) return;
+            soul = p;
+            soul.Failed += OnSoulFailed;
+            shownSoul = soul.Normalized;
+            lastSoulSegments = Mathf.FloorToInt(soul.Current / soul.StrikeCost);
+        }
+        if (soulRoot == null) BuildSoulBar();
+        bool show = PlayerUpgrades.HasSpiritStrike;
+        if (soulRoot.gameObject.activeSelf != show) soulRoot.gameObject.SetActive(show);
+        if (!show) return;
+
+        shownSoul = Mathf.MoveTowards(shownSoul, soul.Normalized, fillSpeed * dt);
+        float w = soulRoot.rect.width;
+        soulFill.sizeDelta = new Vector2(w * shownSoul, 0f);
+
+        int seg = Mathf.FloorToInt(soul.Current / soul.StrikeCost);
+        if (seg > lastSoulSegments) soulPulse = 1f;   // bir Ruh Vurusu'luk doldu: parla
+        lastSoulSegments = seg;
+        soulPulse = Mathf.MoveTowards(soulPulse, 0f, dt * 3f);
+
+        Color c = soul.CanStrike ? SoulReadyColor : SoulColor;
+        c = Color.Lerp(c, Color.white, soulPulse * 0.7f);
+        bool flashing = Time.time < soulFlashUntil && Mathf.Repeat(Time.time * 12f, 1f) < 0.5f;
+        soulFillImg.color = c;
+        soulBackImg.color = flashing ? Color.Lerp(backColor, staminaEmptyColor, 0.6f) : backColor;
+        float s = 1f + soulPulse * 0.12f;
+        soulRoot.localScale = new Vector3(1f, s, 1f);
+    }
+
     private void Unbind()
     {
+        if (soul != null) soul.Failed -= OnSoulFailed;
         if (health != null) health.Changed -= OnHealthChanged;
         if (stamina != null) stamina.Failed -= OnStaminaFailed;
         if (flask != null) flask.Changed -= OnFlaskChanged;
@@ -205,6 +290,8 @@ public class PlayerHUD : MonoBehaviour
         else if (Time.time >= chipWaitUntil) shownChip = Mathf.MoveTowards(shownChip, hpTarget, chipSpeed * dt);
         SetFill(healthFill, shownHealth);
         SetFill(healthChip, shownChip);
+
+        UpdateSoul(dt);
 
         // Stamina
         if (stamina != null)

@@ -13,7 +13,7 @@ public class Vendor : NpcBase
     [Serializable]
     public class StockEntry
     {
-        [Tooltip("ItemDefinition'daki esya kimligi: health_potion, stamina_potion, flask_shard ...")]
+        [Tooltip("ItemDefinition'daki esya kimligi: flask_shard, bone_chain, charm_ruh_emici_kafatasi, charm_golge_omur, charm_catlak_kaburga, charm_acgozlu_dis, charm_cam_kemik, health_potion ...")]
         public string itemId = "health_potion";
         [Min(0)] public int price = 3;
         [Tooltip("-1 = sinirsiz")]
@@ -47,16 +47,20 @@ public class Vendor : NpcBase
     {
         stockList = new List<StockEntry>
         {
-            new StockEntry { itemId = "health_potion", price = 3, stock = -1 },
-            new StockEntry { itemId = "stamina_potion", price = 2, stock = -1 },
+            new StockEntry { itemId = ItemDefinition.CharmPrefix + Charms.SoulSkull, price = 12, stock = 1 },
+            new StockEntry { itemId = ItemDefinition.CharmPrefix + Charms.ShadowVertebra, price = 15, stock = 1 },
             new StockEntry { itemId = "flask_shard", price = 10, stock = 2 },
+            new StockEntry { itemId = "bone_chain", price = 25, stock = 1 },
         };
     }
 
     protected override void Awake()
     {
         id = $"{gameObject.scene.name}:{transform.position.x:F1},{transform.position.y:F1}";
-        if (stockList == null || stockList.Count == 0) FillDefaultStock();
+        // Eski (iksirli) stok listesi kayitli sahnelerde: muskasiz listeyi yeni varsayilanla degistir
+        if (stockList == null || stockList.Count == 0 || !stockList.Exists(e => e != null && e.itemId != null &&
+                (e.itemId.StartsWith(ItemDefinition.CharmPrefix) || e.itemId == "bone_chain")))
+            FillDefaultStock();
         base.Awake();
     }
 

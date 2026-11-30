@@ -94,7 +94,7 @@ public sealed class ItemDefinition
 
     public static readonly ItemDefinition FlaskShard = new ItemDefinition(
         "flask_shard", "Kemik Kesesi", "Kalıcı: +1 iyileştirme kemiği taşırsın.", 1,
-        PlaceholderIcons.Shard,
+        () => Resources.Load<Sprite>("FlaskIcon") ?? PlaceholderIcons.Shard(),   // HUD'daki iyilestirme kemigi gorseli
         ctx =>
         {
             PlayerUpgrades.AddFlaskCharge();
@@ -109,6 +109,31 @@ public sealed class ItemDefinition
         { StaminaPotion.id, StaminaPotion },
         { FlaskShard.id, FlaskShard },
     };
+
+    /// <summary>Kemik Zinciri: muska slotu +1 (en fazla 3). Satin alininca hemen uygulanir.</summary>
+    public static readonly ItemDefinition BoneChain = new ItemDefinition(
+        "bone_chain", "Kemik Zinciri", "Kalıcı: +1 muska slotu (en fazla 3).", 1,
+        () => CharmIcons.Get("chain"),
+        ctx => Charms.AddSlot(),
+        instant: true);
+
+    /// <summary>Saticida satilabilen muskalar: "charm_" + muska kimligi (ornek: charm_ruh_emici_kafatasi).</summary>
+    public const string CharmPrefix = "charm_";
+
+    static ItemDefinition()
+    {
+        all[BoneChain.id] = BoneChain;   // (alan sirasi: BoneChain sozlukten sonra tanimli)
+        foreach (var c in Charms.All)
+        {
+            var charm = c;
+            var item = new ItemDefinition(CharmPrefix + charm.id, charm.name, "Muska: " + charm.description + " (Ateşin başında takılır.)", 1,
+                () => charm.Icon, ctx => Charms.Acquire(charm.id), instant: true);
+            all[item.id] = item;
+        }
+    }
+
+    /// <summary>Bu esya bir muska mi, oyuncuda zaten var mi.</summary>
+    public bool IsOwnedCharm => id.StartsWith(CharmPrefix) && Charms.Owns(id.Substring(CharmPrefix.Length));
 
     public static ItemDefinition Get(string id) => id != null && all.TryGetValue(id, out var d) ? d : null;
 }

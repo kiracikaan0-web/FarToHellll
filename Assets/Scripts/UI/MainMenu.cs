@@ -62,6 +62,8 @@ public class MainMenu : MonoBehaviour
         Inventory.Clear();          // yeni oyun: canta bos
         PlayerUpgrades.Clear();     // yeni oyun: yukseltmeler sifir
         Vendor.ClearProgress();     // yeni oyun: saticilarin stoklari dolu
+        Charms.Clear();             // yeni oyun: muska yok
+        PlayerSoul.Clear();         // yeni oyun: ruh bari bos
         StartCoroutine(LoadGame());
     }
 

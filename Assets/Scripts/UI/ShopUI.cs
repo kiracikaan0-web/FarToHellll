@@ -178,7 +178,11 @@ public class ShopUI : MonoBehaviour
         if (item.instant)
         {
             var pm = FindAnyObjectByType<PlayerMovement>();
+            if (item.IsOwnedCharm) { Say("Bu muska zaten sende.", Bad); return; }
+            if (item == ItemDefinition.BoneChain && Charms.SlotCount >= Charms.MaxSlots) { Say("Muska slotların zaten en fazla.", Bad); return; }
             if (!item.Use(ItemUseContext.From(pm))) { Say("Şu an alınamaz.", Bad); return; }
+            if (item.id.StartsWith(ItemDefinition.CharmPrefix) && DeathScreen.Instance != null)
+                DeathScreen.Instance.ShowBanner("MUSKA ALINDI · " + item.displayName.ToUpperInvariant());
         }
         else if (Inventory.Add(item, 1) > 0) { Say("Çantanda yer yok.", Bad); return; }
 

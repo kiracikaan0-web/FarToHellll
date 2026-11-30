@@ -65,6 +65,8 @@ public class Health : MonoBehaviour
     public int Current { get; private set; }
     /// <summary>Vurulunca fazladan dokunulmazlik suresi (yetenek agaci: Sarsilmaz).</summary>
     public float ExtraInvulnerability { get; set; }
+    /// <summary>Alinan hasar carpani (muska: Cam Kemik). 1 = normal.</summary>
+    public float IncomingDamageMultiplier { get; set; } = 1f;
     public int Max => maxHealth;
     public float Normalized => maxHealth > 0 ? (float)Current / maxHealth : 0f;
     public bool IsDead { get; private set; }
@@ -93,6 +95,8 @@ public class Health : MonoBehaviour
     {
         if (IsDead || info.amount <= 0 || IsInvulnerable) return false;
 
+        if (!Mathf.Approximately(IncomingDamageMultiplier, 1f))
+            info.amount = Mathf.Max(1, Mathf.RoundToInt(info.amount * IncomingDamageMultiplier));
         Current = Mathf.Max(0, Current - info.amount);
         invulnerableUntil = Time.time + invulnerableAfterHit + ExtraInvulnerability;
         Flash();

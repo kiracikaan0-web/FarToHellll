@@ -38,6 +38,8 @@ public class PlayerStatsApplier : MonoBehaviour
         health = GetComponent<Health>();
         stamina = GetComponent<PlayerStamina>();
         if (health != null) baseMaxHealth = health.Max;
+        if (GetComponent<PlayerSoul>() == null) gameObject.AddComponent<PlayerSoul>();     // ruh bari (Ruh Vurusu)
+        if (GetComponent<CharmEffects>() == null) gameObject.AddComponent<CharmEffects>(); // muska etkileri
         if (GetComponent<GroundSlam>() == null) gameObject.AddComponent<GroundSlam>();   // yetenek: yere cakilma
     }
 

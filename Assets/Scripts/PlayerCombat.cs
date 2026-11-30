@@ -188,7 +188,10 @@ public class PlayerCombat : MonoBehaviour
             else if (Time.time - pressStart >= tapTime)
             {
                 pressPending = false;
-                if (CanStartAttack && movement.IsGrounded && Time.time >= nextHeavyTime) StartCharge();
+                // Ruh Vurusu ruh barindan harcanir (PlayerSoul): yetmiyorsa bar yanip soner, normal saldiri yapilir
+                bool enoughSoul = Soul != null && Soul.CanStrike;
+                if (!enoughSoul && Soul != null) Soul.NotifyFailed();
+                if (enoughSoul && CanStartAttack && movement.IsGrounded && Time.time >= nextHeavyTime) StartCharge();
                 else if (CanStartAttack && movement.Stamina.TrySpend(attackStaminaCost)) StartAttack(AttackState.Attack);
             }
         }
@@ -275,7 +278,7 @@ public class PlayerCombat : MonoBehaviour
         if (aura != null) aura.End();
         state = AttackState.None;
         if (movement.IsDashing || movement.IsClimbing || movement.ActionLock) { EndAttack(); return; }
-        if (chargeFull && movement.IsGrounded && movement.Stamina.TrySpend(heavyStaminaCost)) StartHeavy();
+        if (chargeFull && movement.IsGrounded && Soul != null && Soul.TrySpend()) StartHeavy();   // ruh harcar (stamina degil)
         else if (movement.Stamina.TrySpend(attackStaminaCost)) StartAttack(AttackState.Attack);
         else EndAttack();
     }
@@ -344,6 +347,9 @@ public class PlayerCombat : MonoBehaviour
 
     private float K => Mathf.Abs(transform.lossyScale.y);
 
+    private PlayerSoul soul;
+    private PlayerSoul Soul => soul != null ? soul : (soul = GetComponent<PlayerSoul>());
+
     private void DoHit()
     {
         GetAttackBox(out Vector2 center, out Vector2 size);
@@ -366,6 +372,8 @@ public class PlayerCombat : MonoBehaviour
             if (health != null)
             {
                 bool hit = health.TakeDamage(new DamageInfo(dmg, transform.position, state == AttackState.Heavy ? 0f : knockback));
+                // Ruh bari: kilic vuruslari doldurur (Ruh Vurusu'nun kendisi doldurmaz)
+                if (hit && Soul != null && state != AttackState.Heavy) Soul.Gain(state == AttackState.Slash ? PlayerSoul.Source.Slash : PlayerSoul.Source.Attack);
                 // yetenek agaci: Kan Emme
                 if (hit && PlayerUpgrades.LifeSteal > 0 && ownHealth != null && !ownHealth.IsDead) ownHealth.Heal(PlayerUpgrades.LifeSteal);
             }
