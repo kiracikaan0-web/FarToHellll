@@ -1,0 +1,492 @@
+fileFormatVersion: 2
+guid: 4a47d12d075077448ad942879346e18e
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8872601771746362324
+    second: SkeletonIdle_Nefes_Sheet_0
+  - first:
+      213: 5417973398472814751
+    second: SkeletonIdle_Nefes_Sheet_1
+  - first:
+      213: 2774779555022864963
+    second: SkeletonIdle_Nefes_Sheet_2
+  - first:
+      213: 6366126708151488906
+    second: SkeletonIdle_Nefes_Sheet_3
+  - first:
+      213: 1336149995353342792
+    second: SkeletonIdle_Nefes_Sheet_4
+  - first:
+      213: -1219063787912746107
+    second: SkeletonIdle_Nefes_Sheet_5
+  - first:
+      213: 4507156009675074434
+    second: SkeletonIdle_Nefes_Sheet_6
+  - first:
+      213: 7904706237833997257
+    second: SkeletonIdle_Nefes_Sheet_7
+  - first:
+      213: -1369632733686593782
+    second: SkeletonIdle_Nefes_Sheet_8
+  - first:
+      213: -467022616041856820
+    second: SkeletonIdle_Nefes_Sheet_9
+  - first:
+      213: 4387186222342121252
+    second: SkeletonIdle_Nefes_Sheet_10
+  - first:
+      213: -1767760350642108215
+    second: SkeletonIdle_Nefes_Sheet_11
+  - first:
+      213: 1905241600175020345
+    second: SkeletonIdleNefes_0
+  - first:
+      213: 9053143026233616706
+    second: SkeletonIdleNefes_1
+  - first:
+      213: -1872733803129382539
+    second: SkeletonIdleNefes_2
+  - first:
+      213: -8952910189943811171
+    second: SkeletonIdleNefes_3
+  - first:
+      213: 5737516718140132520
+    second: SkeletonIdleNefes_4
+  - first:
+      213: -2273175023513587352
+    second: SkeletonIdleNefes_5
+  - first:
+      213: -8696514397284293208
+    second: SkeletonIdleNefes_6
+  - first:
+      213: 8040922668167781444
+    second: SkeletonIdleNefes_7
+  - first:
+      213: -4522078521112271608
+    second: SkeletonIdleNefes_8
+  - first:
+      213: -8636850309164686424
+    second: SkeletonIdleNefes_9
+  - first:
+      213: -423303858764718666
+    second: SkeletonIdleNefes_10
+  - first:
+      213: 8116287387531673516
+    second: SkeletonIdleNefes_11
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 140
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 16384
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: SkeletonIdleNefes_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 840
+        height: 680
+      alignment: 9
+      pivot: {x: 0.7381, y: 0.03071}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9399ab51427c07a10800000000000000
+      internalID: 1905241600175020345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SkeletonIdleNefes_1
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 0
+        width: 840
+        height: 680
+      alignment: 9
+      pivot: {x: 0.7381, y: 0.03071}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 249a573ed9933ad70800000000000000
+      internalID: 9053143026233616706
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SkeletonIdleNefes_2
+      rect:
+        serializedVersion: 2
+        x: 1680
+        y: 0
+        width: 840
+        height: 680
+      alignment: 9
+      pivot: {x: 0.7381, y: 0.03071}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5795b993786b206e0800000000000000
+      internalID: -1872733803129382539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SkeletonIdleNefes_3
+      rect:
+        serializedVersion: 2
+        x: 2520
+        y: 0
+        width: 840
+        height: 680
+      alignment: 9
+      pivot: {x: 0.7381, y: 0.03071}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d939c66ed9fd0c380800000000000000
+      internalID: -8952910189943811171
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SkeletonIdleNefes_4
+      rect:
+        serializedVersion: 2
+        x: 3360
+        y: 0
+        width: 840
+        height: 680
+      alignment: 9
+      pivot: {x: 0.7381, y: 0.03071}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ac8b957e01cf9f40800000000000000
+      internalID: 5737516718140132520
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SkeletonIdleNefes_5
+      rect:
+        serializedVersion: 2
+        x: 4200
+        y: 0
+        width: 840
+        height: 680
+      alignment: 9
+      pivot: {x: 0.7381, y: 0.03071}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 861be232c5f0470e0800000000000000
+      internalID: -2273175023513587352
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SkeletonIdleNefes_6
+      rect:
+        serializedVersion: 2
+        x: 5040
+        y: 0
+        width: 840
+        height: 680
+      alignment: 9
+      pivot: {x: 0.7381, y: 0.03071}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a5acc55b36cf4780800000000000000
+      internalID: -8696514397284293208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SkeletonIdleNefes_7
+      rect:
+        serializedVersion: 2
+        x: 5880
+        y: 0
+        width: 840
+        height: 680
+      alignment: 9
+      pivot: {x: 0.7381, y: 0.03071}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44cd6866098179f60800000000000000
+      internalID: 8040922668167781444
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SkeletonIdleNefes_8
+      rect:
+        serializedVersion: 2
+        x: 6720
+        y: 0
+        width: 840
+        height: 680
+      alignment: 9
+      pivot: {x: 0.7381, y: 0.03071}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 805eda64b895e31c0800000000000000
+      internalID: -4522078521112271608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SkeletonIdleNefes_9
+      rect:
+        serializedVersion: 2
+        x: 7560
+        y: 0
+        width: 840
+        height: 680
+      alignment: 9
+      pivot: {x: 0.7381, y: 0.03071}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a32400676eb32880800000000000000
+      internalID: -8636850309164686424
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SkeletonIdleNefes_10
+      rect:
+        serializedVersion: 2
+        x: 8400
+        y: 0
+        width: 840
+        height: 680
+      alignment: 9
+      pivot: {x: 0.7381, y: 0.03071}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6bdd64a126f102af0800000000000000
+      internalID: -423303858764718666
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SkeletonIdleNefes_11
+      rect:
+        serializedVersion: 2
+        x: 9240
+        y: 0
+        width: 840
+        height: 680
+      alignment: 9
+      pivot: {x: 0.7381, y: 0.03071}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: caffec48068d2a070800000000000000
+      internalID: 8116287387531673516
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      SkeletonIdleNefes_0: 1905241600175020345
+      SkeletonIdleNefes_1: 9053143026233616706
+      SkeletonIdleNefes_10: -423303858764718666
+      SkeletonIdleNefes_11: 8116287387531673516
+      SkeletonIdleNefes_2: -1872733803129382539
+      SkeletonIdleNefes_3: -8952910189943811171
+      SkeletonIdleNefes_4: 5737516718140132520
+      SkeletonIdleNefes_5: -2273175023513587352
+      SkeletonIdleNefes_6: -8696514397284293208
+      SkeletonIdleNefes_7: 8040922668167781444
+      SkeletonIdleNefes_8: -4522078521112271608
+      SkeletonIdleNefes_9: -8636850309164686424
+      SkeletonIdle_Nefes_Sheet_0: 8872601771746362324
+      SkeletonIdle_Nefes_Sheet_1: 5417973398472814751
+      SkeletonIdle_Nefes_Sheet_10: 4387186222342121252
+      SkeletonIdle_Nefes_Sheet_11: -1767760350642108215
+      SkeletonIdle_Nefes_Sheet_2: 2774779555022864963
+      SkeletonIdle_Nefes_Sheet_3: 6366126708151488906
+      SkeletonIdle_Nefes_Sheet_4: 1336149995353342792
+      SkeletonIdle_Nefes_Sheet_5: -1219063787912746107
+      SkeletonIdle_Nefes_Sheet_6: 4507156009675074434
+      SkeletonIdle_Nefes_Sheet_7: 7904706237833997257
+      SkeletonIdle_Nefes_Sheet_8: -1369632733686593782
+      SkeletonIdle_Nefes_Sheet_9: -467022616041856820
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
