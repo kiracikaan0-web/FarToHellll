@@ -58,12 +58,9 @@ public class SwordSwingSound : MonoBehaviour
         if (swingClips == null || swingClips.Length == 0)
             swingClips = Resources.LoadAll<AudioClip>("SFX/SwordSwing");
 
-        if (attackAction == null)
-            attackAction = new InputAction("Attack", InputActionType.Button);
-        if (attackAction.bindings.Count == 0)
+        attackAction = new InputAction("Attack", InputActionType.Button);
         {
-            attackAction.AddBinding("<Mouse>/leftButton");
-            attackAction.AddBinding("<Keyboard>/j");
+            attackAction.AddBinding("<Keyboard>/x");
             attackAction.AddBinding("<Gamepad>/buttonWest");
         }
 

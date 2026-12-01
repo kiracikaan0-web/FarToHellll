@@ -250,17 +250,12 @@ public class PlayerMovement : MonoBehaviour, IDamageBlocker
 
     private void SetupDefaultBindings()
     {
-        if (moveAction == null) moveAction = new InputAction("Move", InputActionType.Value);
-        if (jumpAction == null) jumpAction = new InputAction("Jump", InputActionType.Button);
-        if (dashAction == null) dashAction = new InputAction("Dash", InputActionType.Button);
+        // Tus duzeni (demo): hareket SADECE yon tuslari, C ziplama, Z dash / kosu.
+        // Inspector'daki eski tuslar (WASD, Space, Shift) karismasin diye aksiyonlar her zaman sifirdan kurulur.
+        moveAction = new InputAction("Move", InputActionType.Value);
+        jumpAction = new InputAction("Jump", InputActionType.Button);
+        dashAction = new InputAction("Dash", InputActionType.Button);
 
-        // Inspector'da girilmis tuslar korunur; eksik olanlar eklenir.
-        if (!HasBinding(moveAction, "<Keyboard>/a"))
-            moveAction.AddCompositeBinding("2DVector")
-                .With("Up", "<Keyboard>/w")
-                .With("Down", "<Keyboard>/s")
-                .With("Left", "<Keyboard>/a")
-                .With("Right", "<Keyboard>/d");
         if (!HasBinding(moveAction, "<Keyboard>/leftArrow"))
             moveAction.AddCompositeBinding("2DVector")
                 .With("Up", "<Keyboard>/upArrow")
@@ -270,11 +265,10 @@ public class PlayerMovement : MonoBehaviour, IDamageBlocker
         if (!HasBinding(moveAction, "<Gamepad>/leftStick"))
             moveAction.AddBinding("<Gamepad>/leftStick");
 
-        if (!HasBinding(jumpAction, "<Keyboard>/space")) jumpAction.AddBinding("<Keyboard>/space");
-        if (!HasBinding(jumpAction, "<Keyboard>/upArrow")) jumpAction.AddBinding("<Keyboard>/upArrow");
+        jumpAction.AddBinding("<Keyboard>/c");
         if (!HasBinding(jumpAction, "<Gamepad>/buttonSouth")) jumpAction.AddBinding("<Gamepad>/buttonSouth");
 
-        if (!HasBinding(dashAction, "<Keyboard>/leftShift")) dashAction.AddBinding("<Keyboard>/leftShift");
+        dashAction.AddBinding("<Keyboard>/z");
         if (!HasBinding(dashAction, "<Gamepad>/buttonEast")) dashAction.AddBinding("<Gamepad>/buttonEast");
     }
 

@@ -20,8 +20,7 @@ public class Checkpoint : MonoBehaviour
     [SerializeField] private InputAction interactAction = new InputAction("Interact", InputActionType.Button);
     [SerializeField] private string lightPrompt = "E  ·  Ateşi yak";
     [SerializeField] private string restPrompt = "E  ·  Dinlen";
-    [Tooltip("Yanan ateste, muskan varsa ipucuna eklenir")]
-    [SerializeField] private string charmPrompt = "C  ·  Muskalar";
+    private const string charmPrompt = "V  ·  Muskalar";   // sahnedeki eski "C" yazisi kalmasin diye sabit
     [SerializeField] private string litBanner = "ATEŞ YAKILDI";
 
     [Header("Baglantilar (kurulum menusu doldurur)")]
@@ -127,7 +126,7 @@ public class Checkpoint : MonoBehaviour
         if (charmAction == null)
         {
             charmAction = new InputAction("Charms", InputActionType.Button);
-            charmAction.AddBinding("<Keyboard>/c");
+            charmAction.AddBinding("<Keyboard>/v");   // C artik ziplama
             charmAction.AddBinding("<Gamepad>/rightShoulder");   // RB (Select envanteri acar)
         }
         charmAction.Enable();

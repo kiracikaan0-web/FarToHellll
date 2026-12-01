@@ -64,10 +64,10 @@ public class CharmUI : MonoBehaviour
     {
         theme = UITheme.Default;
         DontDestroyOnLoad(gameObject);
-        left = Act("Left", "<Keyboard>/a", "<Keyboard>/leftArrow", "<Gamepad>/dpad/left", "<Gamepad>/leftStick/left");
-        right = Act("Right", "<Keyboard>/d", "<Keyboard>/rightArrow", "<Gamepad>/dpad/right", "<Gamepad>/leftStick/right");
+        left = Act("Left", "<Keyboard>/leftArrow", "<Gamepad>/dpad/left", "<Gamepad>/leftStick/left");
+        right = Act("Right", "<Keyboard>/rightArrow", "<Gamepad>/dpad/right", "<Gamepad>/leftStick/right");
         toggle = Act("Toggle", "<Keyboard>/e", "<Keyboard>/enter", "<Keyboard>/numpadEnter", "<Gamepad>/buttonSouth");
-        close = Act("Close", "<Keyboard>/escape", "<Keyboard>/c", "<Gamepad>/buttonEast", "<Gamepad>/rightShoulder", "<Gamepad>/start");
+        close = Act("Close", "<Keyboard>/escape", "<Keyboard>/v", "<Gamepad>/buttonEast", "<Gamepad>/rightShoulder", "<Gamepad>/start");
         Build();
         SetVisible(false);
         Charms.Changed += Refresh;
@@ -319,7 +319,7 @@ public class CharmUI : MonoBehaviour
         Bottom(message.rectTransform, 54f, 36f);
         var hint = NewText("Ipucu", panel, 22, TextAnchor.MiddleCenter, HintCol);
         Bottom(hint.rectTransform, 16f, 32f);
-        hint.text = "A / D  ·  seç        E / Enter  ·  tak / çıkar        ESC / C  ·  kapat";
+        hint.text = "Oklar  ·  seç        E / Enter  ·  tak / çıkar        ESC / V  ·  kapat";
     }
 
     private static RectTransform NewRect(string name, RectTransform parent)
