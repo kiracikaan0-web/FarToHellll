@@ -14,6 +14,9 @@ public class EnemyLoot : MonoBehaviour
     [Tooltip("Dusurme ihtimali (1 = her zaman dusurur)")]
     [SerializeField, Range(0f, 1f)] private float dropChance = 1f;
 
+    /// <summary>Altin miktarini koddan ayarlar (or. boss odulu).</summary>
+    public void SetGold(int min, int max) { gold = new Vector2Int(min, max); }
+
     public int RollGold()
     {
         if (Random.value > dropChance) return 0;

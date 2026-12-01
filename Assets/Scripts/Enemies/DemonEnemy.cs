@@ -17,6 +17,8 @@ public class DemonEnemy : MonoBehaviour
     private enum State { Patrol, Chase, Lunge, Whip, Slam, Grapple, Pull, Stagger, Dead }
 
     [Header("Hareket")]
+    [Tooltip("Boss olunce dusurdugu altin")]
+    [SerializeField, Min(0)] private int bossGold = 30;
     [SerializeField, Min(0f)] private float patrolSpeed = 1.6f;
     [SerializeField, Min(0f)] private float chaseSpeed = 3.2f;
     [SerializeField, Min(0f)] private float patrolDistance = 3f;
@@ -213,6 +215,9 @@ public class DemonEnemy : MonoBehaviour
         startX = transform.position.x;
         facing = transform.localScale.x >= 0f ? -1 : 1;
         if (GetComponent<EnemyBody>() == null) gameObject.AddComponent<EnemyBody>();
+        var loot = GetComponent<EnemyLoot>();   // boss odulu
+        if (loot == null) loot = gameObject.AddComponent<EnemyLoot>();
+        loot.SetGold(bossGold, bossGold);
     }
 
     private void OnEnable() { health.Damaged += OnDamaged; health.Died += OnDied; }
