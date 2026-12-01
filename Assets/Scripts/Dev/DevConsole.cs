@@ -14,6 +14,7 @@ using UnityEngine.UI;
 /// Komutlar (buyuk/kucuk harf ve Turkce karakter fark etmez: "RUH VURUŞU" = "ruh vurusu"):
 ///   ruh vurusu : Ruh Vurusu yetenegini altin harcamadan acar ve ruh barini doldurur
 ///   ruh doldur : ruh barini doldurur (Ruh Vurusu her vurusta 50 ruh harcar)
+///   500 coin   : o kadar altin verir ("coin 500", "500 altin" de olur)
 ///   yardim     : komut listesi
 ///   temizle    : konsol yazilarini siler
 /// Yeni komut eklemek icin Run() icindeki switch'e bir satir ekle.
@@ -130,6 +131,7 @@ public class DevConsole : MonoBehaviour
     {
         Log("> " + raw.Trim());
         string cmd = Normalize(raw);
+        if (TryGold(cmd)) return;
         switch (cmd)
         {
             case "ruh vurusu":
@@ -154,7 +156,7 @@ public class DevConsole : MonoBehaviour
                 break;
             case "yardim":
             case "help":
-                Log("Komutlar:  ruh vuruşu  ·  ruh doldur  ·  yardım  ·  temizle      (ESC: kapat, ↑/↓: önceki komutlar)");
+                Log("Komutlar:  [sayı] coin (ör. 500 coin)  ·  ruh vuruşu  ·  ruh doldur  ·  yardım  ·  temizle      (ESC: kapat, ↑/↓: önceki komutlar)");
                 break;
             case "temizle":
             case "clear":
@@ -165,6 +167,37 @@ public class DevConsole : MonoBehaviour
                 Log("<color=#ff7766>Bilinmeyen komut:</color> " + raw.Trim() + "   ('yardım' yaz)");
                 break;
         }
+    }
+
+    /// <summary>
+    /// "500 coin" (ya da "coin 500", "500 altin", "500 gold"): o kadar altin verir.
+    /// Canta dolarsa sigan kadarini verir ve soyler. Komut altin komutu degilse false.
+    /// </summary>
+    private bool TryGold(string cmd)
+    {
+        var m = System.Text.RegularExpressions.Regex.Match(cmd, @"^(?:(\d+)\s*(?:coin|altin|gold)|(?:coin|altin|gold)\s*(\d+))$");
+        if (!m.Success)
+        {
+            if (cmd == "coin" || cmd == "altin" || cmd == "gold") { Log("Kaç altın? Örnek:  500 coin"); return true; }
+            return false;
+        }
+        string digits = m.Groups[1].Success ? m.Groups[1].Value : m.Groups[2].Value;
+        if (!int.TryParse(digits, out int amount) || amount <= 0)
+        {
+            Log("<color=#ff7766>Geçersiz miktar.</color> Örnek:  500 coin");
+            return true;
+        }
+        int left = Inventory.Add(ItemDefinition.Gold, amount);
+        int added = amount - left;
+        int total = Inventory.Count(ItemDefinition.Gold);
+        if (added <= 0) Log("<color=#ff7766>Çantada altına yer yok.</color> (Şu an " + total + " altın)");
+        else
+        {
+            Log("<color=#ffcc66>+" + added + " altın</color>  ·  toplam " + total +
+                (left > 0 ? "   (çanta doldu, " + left + " altın sığmadı)" : ""));
+            GameFeel.PlaySound("Pickup", 0.6f);
+        }
+        return true;
     }
 
     /// <summary>Karakterin ruh barini doldurur. Karakter yoksa false.</summary>
