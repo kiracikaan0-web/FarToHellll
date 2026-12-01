@@ -120,9 +120,10 @@ public class PlayerCombat : MonoBehaviour
         movement = GetComponent<PlayerMovement>();
         animator = GetComponent<Animator>();
 
-        // Tus duzeni (demo): X saldiri, X basili tut + birak = Ruh Vurusu. Eski tuslar (fare, J) temizlenir.
+        // Tus duzeni: X veya sol tik saldiri, basili tut + birak = Ruh Vurusu.
         attackAction = new InputAction("Attack", InputActionType.Button);
         AddBindingIfMissing(attackAction, "<Keyboard>/x");
+        AddBindingIfMissing(attackAction, "<Mouse>/leftButton");
         AddBindingIfMissing(attackAction, "<Gamepad>/buttonWest");
 
         // Kilic sesini artik bu script tetikliyor

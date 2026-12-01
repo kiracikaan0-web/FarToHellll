@@ -4,7 +4,7 @@ using UnityEngine;
 
 /// <summary>
 /// Ana karakterin Idle animasyonunu nefes alan hale getirir: SkeletonIdle_Nefes_Sheet.png (12 kare, 840x680, idle ile ayni
-/// ayak noktasi) bolunur ve Player.controller'daki Idle state'inin kullandigi SkeletonIdle.anim bu karelerle (8 fps, dongu) doldurulur.
+/// ayak noktasi) bolunur ve Player.controller'daki Idle state'inin kullandigi SkeletonIdle.anim bu karelerle (12 fps, dongu) doldurulur.
 /// Geri almak icin: Tools > FarToHell > Idle Animasyonunu Eski Haline Getir (tek kare)
 /// Derlemeden sonra bir kez kendiliginden calisir. Elle: Tools > FarToHell > Idle Nefes Animasyonunu Kur
 /// </summary>
@@ -14,9 +14,9 @@ public static class IdleBreathSetup
     private const string OldSpritePath = "Assets/Sprites/SkeletonIdle/SkeletonIdle.png";
     private const string ClipPath = "Assets/Animations/Player/SkeletonIdle.anim";
     private const int FrameW = 840, FrameH = 680, Frames = 12;
-    private const float Fps = 8f;
+    private const float Fps = 12f;
     private static readonly Vector2 Pivot = new Vector2(0.7381f, 0.03071f);
-    private const string Key = "FarToHell.IdleBreath.v1";
+    private const string Key = "FarToHell.IdleBreath.v3";
 
     [InitializeOnLoadMethod]
     private static void Auto()

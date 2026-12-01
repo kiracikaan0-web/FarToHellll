@@ -194,6 +194,30 @@ public class GameFeel : MonoBehaviour
         instance.audioSource.PlayOneShot(clip, volume * GameSettings.SfxVolume);
     }
 
+    /// <summary>
+    /// Sesi oldugu gibi calar: perde oynatmasi yok (kullanicinin kendi kaydi gibi sesler icin).
+    /// Resources/SFX/Feel icinde tam bu isimdeki klip.
+    /// </summary>
+    public static void PlaySoundExact(string name, float volume = 1f)
+    {
+        if (instance == null) return;
+        var arr = instance.GetClips(name);
+        AudioClip clip = null;
+        foreach (var c in arr) if (c.name == name) { clip = c; break; }
+        if (clip == null && arr.Length > 0) clip = arr[0];
+        if (clip == null) return;
+        if (instance.exactSource == null)
+        {
+            instance.exactSource = instance.gameObject.AddComponent<AudioSource>();
+            instance.exactSource.playOnAwake = false;
+            instance.exactSource.spatialBlend = 0f;
+        }
+        instance.exactSource.pitch = 1f;
+        instance.exactSource.PlayOneShot(clip, volume * GameSettings.SfxVolume);
+    }
+
+    private AudioSource exactSource;
+
     private AudioClip[] GetClips(string name)
     {
         if (clips.TryGetValue(name, out var arr)) return arr;

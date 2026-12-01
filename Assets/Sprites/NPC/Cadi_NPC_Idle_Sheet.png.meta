@@ -1,0 +1,492 @@
+fileFormatVersion: 2
+guid: 15836c4a766a9a84a8892fd93f0ec71b
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 7332877509669232518
+    second: Cadi_NPC_Idle_Sheet_0
+  - first:
+      213: 6951535225957556075
+    second: Cadi_NPC_Idle_Sheet_1
+  - first:
+      213: 5936251120547635737
+    second: Cadi_NPC_Idle_Sheet_2
+  - first:
+      213: -562648399344383363
+    second: Cadi_NPC_Idle_Sheet_3
+  - first:
+      213: -7836424152536537885
+    second: Cadi_NPC_Idle_Sheet_4
+  - first:
+      213: 7111618326849178053
+    second: Cadi_NPC_Idle_Sheet_5
+  - first:
+      213: 2298443285838729112
+    second: Cadi_NPC_Idle_Sheet_6
+  - first:
+      213: -4905916990338873654
+    second: Cadi_NPC_Idle_Sheet_7
+  - first:
+      213: -5611192897660806462
+    second: Cadi_NPC_Idle_Sheet_8
+  - first:
+      213: -4892790852036349708
+    second: Cadi_NPC_Idle_Sheet_9
+  - first:
+      213: 3142535573648563603
+    second: Cadi_NPC_Idle_Sheet_10
+  - first:
+      213: -5891756330519099884
+    second: Cadi_NPC_Idle_Sheet_11
+  - first:
+      213: -5635617534806799260
+    second: VendorIdle_0
+  - first:
+      213: 9061521913687514519
+    second: VendorIdle_1
+  - first:
+      213: -9179530955533440083
+    second: VendorIdle_2
+  - first:
+      213: 9151804052113240110
+    second: VendorIdle_3
+  - first:
+      213: -5564527707236441136
+    second: VendorIdle_4
+  - first:
+      213: -1111342320515300064
+    second: VendorIdle_5
+  - first:
+      213: 26693879793109102
+    second: VendorIdle_6
+  - first:
+      213: 7892261218312675422
+    second: VendorIdle_7
+  - first:
+      213: -1541600643576013300
+    second: VendorIdle_8
+  - first:
+      213: 260536785758280954
+    second: VendorIdle_9
+  - first:
+      213: -8223968144061905977
+    second: VendorIdle_10
+  - first:
+      213: -1490613738279284542
+    second: VendorIdle_11
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 150
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: VendorIdle_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 398
+        height: 485
+      alignment: 9
+      pivot: {x: 0.5, y: 0.008}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46cc0ebf5b34ac1b0800000000000000
+      internalID: -5635617534806799260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VendorIdle_1
+      rect:
+        serializedVersion: 2
+        x: 398
+        y: 0
+        width: 398
+        height: 485
+      alignment: 9
+      pivot: {x: 0.5, y: 0.008}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79d13c5ab2ef0cd70800000000000000
+      internalID: 9061521913687514519
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VendorIdle_2
+      rect:
+        serializedVersion: 2
+        x: 796
+        y: 0
+        width: 398
+        height: 485
+      alignment: 9
+      pivot: {x: 0.5, y: 0.008}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dab2abe2b31cb9080800000000000000
+      internalID: -9179530955533440083
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VendorIdle_3
+      rect:
+        serializedVersion: 2
+        x: 1194
+        y: 0
+        width: 398
+        height: 485
+      alignment: 9
+      pivot: {x: 0.5, y: 0.008}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e20b03c0c4db10f70800000000000000
+      internalID: 9151804052113240110
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VendorIdle_4
+      rect:
+        serializedVersion: 2
+        x: 1592
+        y: 0
+        width: 398
+        height: 485
+      alignment: 9
+      pivot: {x: 0.5, y: 0.008}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d36a5b4883d6c2b0800000000000000
+      internalID: -5564527707236441136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VendorIdle_5
+      rect:
+        serializedVersion: 2
+        x: 1990
+        y: 0
+        width: 398
+        height: 485
+      alignment: 9
+      pivot: {x: 0.5, y: 0.008}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 025c3d13c08b390f0800000000000000
+      internalID: -1111342320515300064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VendorIdle_6
+      rect:
+        serializedVersion: 2
+        x: 2388
+        y: 0
+        width: 398
+        height: 485
+      alignment: 9
+      pivot: {x: 0.5, y: 0.008}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e68ceb631f5de5000800000000000000
+      internalID: 26693879793109102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VendorIdle_7
+      rect:
+        serializedVersion: 2
+        x: 2786
+        y: 0
+        width: 398
+        height: 485
+      alignment: 9
+      pivot: {x: 0.5, y: 0.008}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e506e1853c1f68d60800000000000000
+      internalID: 7892261218312675422
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VendorIdle_8
+      rect:
+        serializedVersion: 2
+        x: 3184
+        y: 0
+        width: 398
+        height: 485
+      alignment: 9
+      pivot: {x: 0.5, y: 0.008}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0e5326e1622b9ae0800000000000000
+      internalID: -1541600643576013300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VendorIdle_9
+      rect:
+        serializedVersion: 2
+        x: 3582
+        y: 0
+        width: 398
+        height: 485
+      alignment: 9
+      pivot: {x: 0.5, y: 0.008}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: afc5b0683dc9d9300800000000000000
+      internalID: 260536785758280954
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VendorIdle_10
+      rect:
+        serializedVersion: 2
+        x: 3980
+        y: 0
+        width: 398
+        height: 485
+      alignment: 9
+      pivot: {x: 0.5, y: 0.008}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c3cf01ab889edd80800000000000000
+      internalID: -8223968144061905977
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VendorIdle_11
+      rect:
+        serializedVersion: 2
+        x: 4378
+        y: 0
+        width: 398
+        height: 485
+      alignment: 9
+      pivot: {x: 0.5, y: 0.008}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c0db80e3b6405be0800000000000000
+      internalID: -1490613738279284542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Cadi_NPC_Idle_Sheet_0: 7332877509669232518
+      Cadi_NPC_Idle_Sheet_1: 6951535225957556075
+      Cadi_NPC_Idle_Sheet_10: 3142535573648563603
+      Cadi_NPC_Idle_Sheet_11: -5891756330519099884
+      Cadi_NPC_Idle_Sheet_2: 5936251120547635737
+      Cadi_NPC_Idle_Sheet_3: -562648399344383363
+      Cadi_NPC_Idle_Sheet_4: -7836424152536537885
+      Cadi_NPC_Idle_Sheet_5: 7111618326849178053
+      Cadi_NPC_Idle_Sheet_6: 2298443285838729112
+      Cadi_NPC_Idle_Sheet_7: -4905916990338873654
+      Cadi_NPC_Idle_Sheet_8: -5611192897660806462
+      Cadi_NPC_Idle_Sheet_9: -4892790852036349708
+      VendorIdle_0: -5635617534806799260
+      VendorIdle_1: 9061521913687514519
+      VendorIdle_10: -8223968144061905977
+      VendorIdle_11: -1490613738279284542
+      VendorIdle_2: -9179530955533440083
+      VendorIdle_3: 9151804052113240110
+      VendorIdle_4: -5564527707236441136
+      VendorIdle_5: -1111342320515300064
+      VendorIdle_6: 26693879793109102
+      VendorIdle_7: 7892261218312675422
+      VendorIdle_8: -1541600643576013300
+      VendorIdle_9: 260536785758280954
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

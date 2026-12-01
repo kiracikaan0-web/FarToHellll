@@ -61,6 +61,7 @@ public class SwordSwingSound : MonoBehaviour
         attackAction = new InputAction("Attack", InputActionType.Button);
         {
             attackAction.AddBinding("<Keyboard>/x");
+            attackAction.AddBinding("<Mouse>/leftButton");
             attackAction.AddBinding("<Gamepad>/buttonWest");
         }
 

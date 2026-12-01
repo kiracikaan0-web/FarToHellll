@@ -16,15 +16,17 @@ public class GrassSway : MonoBehaviour
     [Tooltip("Ek gecikme (sn) - ayni yerdeki otlar ayni anda sallanmasin")]
     [SerializeField] private float extraOffset;
 
-    [Tooltip("Ruzgar gecikmesi bu x'e gore hesaplanir (ayni zemindeki parcalar birlikte sallansin diye). Bos (NaN) = kendi konumu")]
-    [SerializeField] private float phaseX = float.NaN;
+    [Tooltip("Acik: ruzgar gecikmesi Phase X'e gore hesaplanir (ayni zemindeki parcalar birlikte sallansin diye). Kapali: kendi konumu")]
+    [SerializeField] private bool usePhaseX;
+    [SerializeField] private float phaseX;
 
     private SpriteRenderer sr;
     private int last = -1;
 
     public void Setup(Sprite[] f, float framesPerSecond, float offset, float phaseFromX = float.NaN)
     {
-        frames = f; fps = framesPerSecond; extraOffset = offset; phaseX = phaseFromX;
+        frames = f; fps = framesPerSecond; extraOffset = offset;
+        usePhaseX = !float.IsNaN(phaseFromX); phaseX = usePhaseX ? phaseFromX : 0f;
         sr = GetComponent<SpriteRenderer>();
         if (frames != null && frames.Length > 0) sr.sprite = frames[0];
     }
@@ -34,7 +36,9 @@ public class GrassSway : MonoBehaviour
     private void Update()
     {
         if (frames == null || frames.Length == 0) return;
-        float px = float.IsNaN(phaseX) ? transform.position.x : phaseX;
+        // eski kayitlar: phaseX dolu (NaN degil, 0 degil) ise de kullan
+        bool shared = usePhaseX || (!float.IsNaN(phaseX) && phaseX != 0f);
+        float px = shared ? phaseX : transform.position.x;
         float t = Time.time - px * waveDelayPerUnit + extraOffset;
         int i = (int)Mathf.Repeat(t * fps, frames.Length);
         if (i == last) return;

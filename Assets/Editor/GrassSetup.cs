@@ -209,6 +209,45 @@ public static class GrassSetup
         return true;
     }
 
+    /// <summary>Kaburgayi kilicla kirilabilir yap: trigger collider + BreakableProp (parca sprite'lari: kucuk kemikler).</summary>
+    public static void MakeBreakable(GameObject go)
+    {
+        var sr = go.GetComponent<SpriteRenderer>(); if (sr == null || sr.sprite == null) return;
+        var box = go.GetComponent<BoxCollider2D>(); if (box == null) box = go.AddComponent<BoxCollider2D>();
+        box.isTrigger = true;
+        var b = sr.sprite.bounds; box.size = new Vector2(b.size.x * 0.85f, b.size.y * 0.85f); box.offset = b.center;
+        var bp = go.GetComponent<BreakableProp>(); if (bp == null) bp = go.AddComponent<BreakableProp>();
+        var shards = new[] { "Parca_17", "Parca_13", "Parca_28", "Parca_16" }.Select(n => AssetDatabase.LoadAssetAtPath<Sprite>("Assets/Sprites/Tiles/TasLav/" + n + ".png")).Where(s => s != null).ToArray();
+        bp.Setup(shards);
+        EditorUtility.SetDirty(go);
+    }
+
+    // Sahnede zaten olan kaburgalari bir kez kirilabilir yap
+    [InitializeOnLoadMethod]
+    private static void UpgradeRibs()
+    {
+        EditorApplication.delayCall += () =>
+        {
+            const string k = "FarToHell.BreakableRibs.v1";
+            if (EditorPrefs.GetBool(k, false)) return;
+            if (EditorApplication.isPlayingOrWillChangePlaymode || EditorApplication.isCompiling || EditorApplication.isUpdating) return;
+            EditorPrefs.SetBool(k, true);
+            var map = EditorSceneManager.GetSceneByPath(MapScenePath);
+            bool wasLoaded = map.IsValid() && map.isLoaded;
+            if (!wasLoaded) map = EditorSceneManager.OpenScene(MapScenePath, OpenSceneMode.Additive);
+            int n = 0;
+            try
+            {
+                foreach (var r in map.GetRootGameObjects())
+                    foreach (var t in r.GetComponentsInChildren<Transform>(true))
+                        if (t.name == "Kaburga") { MakeBreakable(t.gameObject); n++; }
+                if (n > 0) { EditorSceneManager.MarkSceneDirty(map); if (!wasLoaded) EditorSceneManager.SaveScene(map); }
+            }
+            finally { if (!wasLoaded) EditorSceneManager.CloseScene(map, true); }
+            Debug.Log("[Ot] " + n + " kaburga kilicla kirilabilir yapildi." + (wasLoaded && n > 0 ? " Ctrl+S ile kaydet." : ""));
+        };
+    }
+
     private static bool IsPlatformTile(Tilemap g, Vector3Int c)
     {
         var tile = g.GetTile(c);
@@ -267,6 +306,7 @@ public static class GrassSetup
                 var rsr = rg.AddComponent<SpriteRenderer>();
                 rsr.sprite = ribs[rnd.Next(ribs.Length)];
                 rsr.sortingOrder = RibOrder;
+                MakeBreakable(rg);
                 ribSpots.Add(new[] { rx, surfY });
             }
 

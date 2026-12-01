@@ -290,7 +290,7 @@ public class InventoryUI : MonoBehaviour
         foreach (var n in SkillTree.Nodes)
             if (SkillTree.IsUnlocked(n)) skills.Add("-  " + n.name + "  (" + SkillTree.BranchName(n.branch) + ")");
         charSkills.text = skills.Count == 0
-            ? "Henüz yetenek açılmadı.\nAğlayan Ruh'a altın götür."
+            ? "Henüz yetenek açılmadı.\nYetenek Ustası'na altın götür."
             : string.Join("\n", skills);
     }
 
@@ -536,7 +536,7 @@ public class InventoryUI : MonoBehaviour
         note.rectTransform.anchorMin = new Vector2(0f, 1f); note.rectTransform.anchorMax = new Vector2(1f, 1f);
         note.rectTransform.pivot = new Vector2(0f, 1f); note.rectTransform.sizeDelta = new Vector2(0f, 30f);
         note.rectTransform.anchoredPosition = new Vector2(10f, -44f - n * rowH);
-        note.text = "*  Ağlayan Ruh'un yetenek ağacından açılır.   Kenara zıplayınca karakter kendiliğinden tutunur.";
+        note.text = "*  Yetenek Ustası'nın yetenek ağacından açılır.   Kenara zıplayınca karakter kendiliğinden tutunur.";
     }
 
     // ---------------- Yardimcilar ----------------

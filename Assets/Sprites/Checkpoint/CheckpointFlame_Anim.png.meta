@@ -1,0 +1,492 @@
+fileFormatVersion: 2
+guid: 07ec84169d6e7f940b9b19b023e82d0a
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3090293485635277797
+    second: CheckpointFlame_Anim_0
+  - first:
+      213: 4904678856451857800
+    second: CheckpointFlame_Anim_1
+  - first:
+      213: 2812056853008048544
+    second: CheckpointFlame_Anim_2
+  - first:
+      213: 8244527361333952941
+    second: CheckpointFlame_Anim_3
+  - first:
+      213: 2456024693817004854
+    second: CheckpointFlame_Anim_4
+  - first:
+      213: 7168774635785981594
+    second: CheckpointFlame_Anim_5
+  - first:
+      213: -7125402337760943514
+    second: CheckpointFlame_Anim_6
+  - first:
+      213: 3571797176666485806
+    second: CheckpointFlame_Anim_7
+  - first:
+      213: -8644792987043136181
+    second: CheckpointFlame_Anim_8
+  - first:
+      213: -4967245135638508764
+    second: CheckpointFlame_Anim_9
+  - first:
+      213: -2521081134236176174
+    second: CheckpointFlame_Anim_10
+  - first:
+      213: -7713771814326430762
+    second: CheckpointFlame_Anim_11
+  - first:
+      213: 3237930826671744898
+    second: KampAtesi_0
+  - first:
+      213: 2319825110470369866
+    second: KampAtesi_1
+  - first:
+      213: -6134111759619815052
+    second: KampAtesi_2
+  - first:
+      213: -6112989176778723320
+    second: KampAtesi_3
+  - first:
+      213: -1770765680762073436
+    second: KampAtesi_4
+  - first:
+      213: 7363151143406086492
+    second: KampAtesi_5
+  - first:
+      213: -3772502420461704075
+    second: KampAtesi_6
+  - first:
+      213: 8355571219674437444
+    second: KampAtesi_7
+  - first:
+      213: 3718353549128645637
+    second: KampAtesi_8
+  - first:
+      213: -348199946647309221
+    second: KampAtesi_9
+  - first:
+      213: 1471328055581407731
+    second: KampAtesi_10
+  - first:
+      213: 9119699162745474200
+    second: KampAtesi_11
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 140
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: KampAtesi_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 240
+        height: 320
+      alignment: 9
+      pivot: {x: 0.5, y: 0.04}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2876e0b7ee07fec20800000000000000
+      internalID: 3237930826671744898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KampAtesi_1
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 0
+        width: 240
+        height: 320
+      alignment: 9
+      pivot: {x: 0.5, y: 0.04}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a422e92a5aca13020800000000000000
+      internalID: 2319825110470369866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KampAtesi_2
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 0
+        width: 240
+        height: 320
+      alignment: 9
+      pivot: {x: 0.5, y: 0.04}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4798053cad14fdaa0800000000000000
+      internalID: -6134111759619815052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KampAtesi_3
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 0
+        width: 240
+        height: 320
+      alignment: 9
+      pivot: {x: 0.5, y: 0.04}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 800fb425bbc4a2ba0800000000000000
+      internalID: -6112989176778723320
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KampAtesi_4
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 0
+        width: 240
+        height: 320
+      alignment: 9
+      pivot: {x: 0.5, y: 0.04}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ae49b9cef9fc67e0800000000000000
+      internalID: -1770765680762073436
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KampAtesi_5
+      rect:
+        serializedVersion: 2
+        x: 1200
+        y: 0
+        width: 240
+        height: 320
+      alignment: 9
+      pivot: {x: 0.5, y: 0.04}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c592b3a04fa2f2660800000000000000
+      internalID: 7363151143406086492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KampAtesi_6
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 0
+        width: 240
+        height: 320
+      alignment: 9
+      pivot: {x: 0.5, y: 0.04}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57c2412490165abc0800000000000000
+      internalID: -3772502420461704075
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KampAtesi_7
+      rect:
+        serializedVersion: 2
+        x: 1680
+        y: 0
+        width: 240
+        height: 320
+      alignment: 9
+      pivot: {x: 0.5, y: 0.04}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4471c2c21c3f4f370800000000000000
+      internalID: 8355571219674437444
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KampAtesi_8
+      rect:
+        serializedVersion: 2
+        x: 1920
+        y: 0
+        width: 240
+        height: 320
+      alignment: 9
+      pivot: {x: 0.5, y: 0.04}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50c302d2ade3a9330800000000000000
+      internalID: 3718353549128645637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KampAtesi_9
+      rect:
+        serializedVersion: 2
+        x: 2160
+        y: 0
+        width: 240
+        height: 320
+      alignment: 9
+      pivot: {x: 0.5, y: 0.04}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b54f64d4ef1fa2bf0800000000000000
+      internalID: -348199946647309221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KampAtesi_10
+      rect:
+        serializedVersion: 2
+        x: 2400
+        y: 0
+        width: 240
+        height: 320
+      alignment: 9
+      pivot: {x: 0.5, y: 0.04}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f9fef432153b6410800000000000000
+      internalID: 1471328055581407731
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KampAtesi_11
+      rect:
+        serializedVersion: 2
+        x: 2640
+        y: 0
+        width: 240
+        height: 320
+      alignment: 9
+      pivot: {x: 0.5, y: 0.04}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89c0fddf11eaf8e70800000000000000
+      internalID: 9119699162745474200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      CheckpointFlame_Anim_0: 3090293485635277797
+      CheckpointFlame_Anim_1: 4904678856451857800
+      CheckpointFlame_Anim_10: -2521081134236176174
+      CheckpointFlame_Anim_11: -7713771814326430762
+      CheckpointFlame_Anim_2: 2812056853008048544
+      CheckpointFlame_Anim_3: 8244527361333952941
+      CheckpointFlame_Anim_4: 2456024693817004854
+      CheckpointFlame_Anim_5: 7168774635785981594
+      CheckpointFlame_Anim_6: -7125402337760943514
+      CheckpointFlame_Anim_7: 3571797176666485806
+      CheckpointFlame_Anim_8: -8644792987043136181
+      CheckpointFlame_Anim_9: -4967245135638508764
+      KampAtesi_0: 3237930826671744898
+      KampAtesi_1: 2319825110470369866
+      KampAtesi_10: 1471328055581407731
+      KampAtesi_11: 9119699162745474200
+      KampAtesi_2: -6134111759619815052
+      KampAtesi_3: -6112989176778723320
+      KampAtesi_4: -1770765680762073436
+      KampAtesi_5: 7363151143406086492
+      KampAtesi_6: -3772502420461704075
+      KampAtesi_7: 8355571219674437444
+      KampAtesi_8: 3718353549128645637
+      KampAtesi_9: -348199946647309221
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

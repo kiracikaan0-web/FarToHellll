@@ -5,12 +5,12 @@ using UnityEngine;
 /// altin harcayarak hasar, can, stamina gibi kalici yukseltmeler alinir. Yetenekler: SkillTree (PlayerUpgrades.cs).
 /// Gorunum / ipucu / etkilesim: NpcBase (Appearance alanina tasarimci gorselini surukle).
 /// </summary>
-public class SkillMaster : NpcBase
+public class SkillMaster : NpcBase, ISkillTrainer
 {
     private void Reset()
     {
-        displayName = "Ağlayan Ruh";
-        greeting = "Gözyaşlarım sana güç verir... altınının karşılığında.";
+        displayName = "Yetenek Ustası";
+        greeting = "Bildiklerim sana güç verir... altınının karşılığında.";
         promptText = "E  ·  Yetenekler";
     }
 

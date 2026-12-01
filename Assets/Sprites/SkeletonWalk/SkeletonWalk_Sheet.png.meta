@@ -26,6 +26,30 @@ TextureImporter:
   - first:
       213: 1370215373766842982
     second: SkeletonWalk_7
+  - first:
+      213: 6604652287753635094
+    second: SkeletonWalk_8
+  - first:
+      213: -19633549583545893
+    second: SkeletonWalk_9
+  - first:
+      213: 6716356392599194492
+    second: SkeletonWalk_10
+  - first:
+      213: -7281714008363571200
+    second: SkeletonWalk_11
+  - first:
+      213: 2527455337648711905
+    second: SkeletonWalk_12
+  - first:
+      213: -7761643920923682982
+    second: SkeletonWalk_13
+  - first:
+      213: -7744472468718779768
+    second: SkeletonWalk_14
+  - first:
+      213: -3802380687149460981
+    second: SkeletonWalk_15
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -95,7 +119,7 @@ TextureImporter:
   platformSettings:
   - serializedVersion: 4
     buildTarget: DefaultTexturePlatform
-    maxTextureSize: 8192
+    maxTextureSize: 16384
     resizeAlgorithm: 0
     textureFormat: -1
     textureCompression: 0
@@ -311,6 +335,182 @@ TextureImporter:
       indices: 
       edges: []
       weights: []
+    - serializedVersion: 2
+      name: SkeletonWalk_8
+      rect:
+        serializedVersion: 2
+        x: 6720
+        y: 0
+        width: 840
+        height: 680
+      alignment: 9
+      pivot: {x: 0.7381, y: 0.03071}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 615c684434078ab50800000000000000
+      internalID: 6604652287753635094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SkeletonWalk_9
+      rect:
+        serializedVersion: 2
+        x: 7560
+        y: 0
+        width: 840
+        height: 680
+      alignment: 9
+      pivot: {x: 0.7381, y: 0.03071}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd98463046f3abff0800000000000000
+      internalID: -19633549583545893
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SkeletonWalk_10
+      rect:
+        serializedVersion: 2
+        x: 8400
+        y: 0
+        width: 840
+        height: 680
+      alignment: 9
+      pivot: {x: 0.7381, y: 0.03071}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7b8cc5ed8a453d50800000000000000
+      internalID: 6716356392599194492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SkeletonWalk_11
+      rect:
+        serializedVersion: 2
+        x: 9240
+        y: 0
+        width: 840
+        height: 680
+      alignment: 9
+      pivot: {x: 0.7381, y: 0.03071}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 008e08780b722fa90800000000000000
+      internalID: -7281714008363571200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SkeletonWalk_12
+      rect:
+        serializedVersion: 2
+        x: 10080
+        y: 0
+        width: 840
+        height: 680
+      alignment: 9
+      pivot: {x: 0.7381, y: 0.03071}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e867321d33531320800000000000000
+      internalID: 2527455337648711905
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SkeletonWalk_13
+      rect:
+        serializedVersion: 2
+        x: 10920
+        y: 0
+        width: 840
+        height: 680
+      alignment: 9
+      pivot: {x: 0.7381, y: 0.03071}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5716441af9194490800000000000000
+      internalID: -7761643920923682982
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SkeletonWalk_14
+      rect:
+        serializedVersion: 2
+        x: 11760
+        y: 0
+        width: 840
+        height: 680
+      alignment: 9
+      pivot: {x: 0.7381, y: 0.03071}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8828939525b168490800000000000000
+      internalID: -7744472468718779768
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SkeletonWalk_15
+      rect:
+        serializedVersion: 2
+        x: 12600
+        y: 0
+        width: 840
+        height: 680
+      alignment: 9
+      pivot: {x: 0.7381, y: 0.03071}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0296a139ea3b3bc0800000000000000
+      internalID: -3802380687149460981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     outline: []
     customData: 
     physicsShape: []
@@ -327,12 +527,20 @@ TextureImporter:
     nameFileIdTable:
       SkeletonWalk_0: 5983669468282321920
       SkeletonWalk_1: 5882165265427690496
+      SkeletonWalk_10: 6716356392599194492
+      SkeletonWalk_11: -7281714008363571200
+      SkeletonWalk_12: 2527455337648711905
+      SkeletonWalk_13: -7761643920923682982
+      SkeletonWalk_14: -7744472468718779768
+      SkeletonWalk_15: -3802380687149460981
       SkeletonWalk_2: 2498035311650456576
       SkeletonWalk_3: 7991591387638372352
       SkeletonWalk_4: 7182467529010460675
       SkeletonWalk_5: -7066118483512245484
       SkeletonWalk_6: 8558785918963804811
       SkeletonWalk_7: 1370215373766842982
+      SkeletonWalk_8: 6604652287753635094
+      SkeletonWalk_9: -19633549583545893
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

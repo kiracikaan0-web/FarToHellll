@@ -87,6 +87,24 @@ public static class SkillTree
         return true;
     }
 
+    public static Node Find(string id)
+    {
+        foreach (var n in Nodes) if (n.id == id) return n;
+        return null;
+    }
+
+    /// <summary>
+    /// Altin harcamadan ve sira sartina bakmadan acar (gelistirici konsolu: DevConsole).
+    /// Sadece o yetenek acilir, oncekiler kilitli kalir. Zaten aciksa ya da yoksa false.
+    /// </summary>
+    public static bool ForceUnlock(string id)
+    {
+        if (Find(id) == null || unlocked.Contains(id)) return false;
+        unlocked.Add(id);
+        Changed?.Invoke();
+        return true;
+    }
+
     public static void Clear()
     {
         unlocked.Clear();

@@ -220,7 +220,7 @@ MonoBehaviour:
     m_Bits: 64
   animGroundedGrace: 0.12
   dashSpeed: 36
-  dashDuration: 0.5
+  dashDuration: 0.32
   backstepSpeed: 12
   backstepDuration: 0.5
   dashCooldown: 0.35

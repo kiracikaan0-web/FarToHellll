@@ -73,6 +73,9 @@ public class PlayerSoul : MonoBehaviour
 
     public void NotifyFailed() => Failed?.Invoke();
 
+    /// <summary>Bari tamamen doldurur (gelistirici konsolu / test).</summary>
+    public void Fill() => Set(max);
+
     private void Set(float v)
     {
         float nv = Mathf.Clamp(v, 0f, max);

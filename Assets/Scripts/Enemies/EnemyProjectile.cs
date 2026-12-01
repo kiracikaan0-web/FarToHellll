@@ -4,6 +4,10 @@ using UnityEngine;
 /// Dusman mermisi (Skeleton2'nin kemigi): duz bir cizgide gider, donerek ucar.
 /// Oyuncuya carpinca hasar verir ve kaybolur; zemine/duvara carpinca kaybolur.
 /// Oyuncu dash atiyorsa (i-frame) icinden gecer.
+///
+/// Isabet kontrolu her karede kemigin gidecegi yol boyunca yapilir (CircleCast). Sadece trigger olayina guvenilmez:
+/// kemik pozisyonu dogrudan degistirilerek hareket ettigi icin fizik motoru onu "duruyor" sayar; oyuncu kipirdamadan
+/// dururken onun Rigidbody'si uyur ve trigger hic tetiklenmez (kemik oyuncunun icinden gecerdi).
 /// </summary>
 [RequireComponent(typeof(Collider2D))]
 public class EnemyProjectile : MonoBehaviour
@@ -22,6 +26,8 @@ public class EnemyProjectile : MonoBehaviour
     private GameObject owner;
     private float dieAt;
     private bool launched;
+    private float hitRadius;
+    private readonly RaycastHit2D[] hits = new RaycastHit2D[16];
 
     public void Launch(Vector2 direction, float speed, int dmg, GameObject source)
     {
@@ -31,6 +37,19 @@ public class EnemyProjectile : MonoBehaviour
         dieAt = Time.time + lifetime;
         launched = true;
         if (direction.x > 0f) spinSpeed = -Mathf.Abs(spinSpeed); // gittigi yone dogru donsun
+
+        // Oyuncuya isabet yaricapi: kemigin collider'i (olcekle birlikte)
+        // (bounds yerine kendi degeri x olcek: olusturulduğu karede bounds henuz yeni olcegi gostermeyebilir)
+        Vector3 s = transform.lossyScale;
+        float k = Mathf.Max(Mathf.Abs(s.x), Mathf.Abs(s.y));
+        var circle = GetComponent<CircleCollider2D>();
+        var box = GetComponent<BoxCollider2D>();
+        hitRadius = circle != null ? circle.radius * k
+                  : box != null ? Mathf.Max(box.size.x, box.size.y) * 0.5f * k
+                  : radius * k;
+        // Yedek trigger olayi icin de uyumasin
+        var rb = GetComponent<Rigidbody2D>();
+        if (rb != null) rb.sleepMode = RigidbodySleepMode2D.NeverSleep;
     }
 
     private void Update()
@@ -38,10 +57,17 @@ public class EnemyProjectile : MonoBehaviour
         if (!launched) return;
         Vector2 pos = transform.position;
         Vector2 step = velocity * Time.deltaTime;
+        float dist = step.magnitude;
+        Vector2 dir = dist > 0f ? step / dist : Vector2.right;
 
-        // Duvar/zemin kontrolu (hizli giderken icinden gecmesin)
-        var hit = Physics2D.CircleCast(pos, radius, velocity.normalized, step.magnitude, blockLayers);
-        if (hit.collider != null && (owner == null || !hit.collider.transform.IsChildOf(owner.transform)))
+        // 1) Oyuncuya isabet: bu karede gidecegi yol boyunca (hizliyken icinden gecmesin)
+        int n = Physics2D.CircleCastNonAlloc(pos, hitRadius, dir, hits, dist);
+        for (int i = 0; i < n; i++)
+            if (TryHit(hits[i].collider)) return;
+
+        // 2) Duvar/zemin kontrolu
+        var wall = Physics2D.CircleCast(pos, radius, dir, dist, blockLayers);
+        if (wall.collider != null && (owner == null || !wall.collider.transform.IsChildOf(owner.transform)))
         {
             Destroy(gameObject);
             return;
@@ -52,15 +78,23 @@ public class EnemyProjectile : MonoBehaviour
         if (Time.time >= dieAt) Destroy(gameObject);
     }
 
-    private void OnTriggerEnter2D(Collider2D other)
+    // Yedek: fizik motoru trigger bildirirse de ayni isabet
+    private void OnTriggerEnter2D(Collider2D other) => TryHit(other);
+
+    /// <summary>Carpilan sey oyuncuysa hasar verir ve kemik kaybolur. Dash ile kacildiysa (hasar engellendiyse) yoluna devam eder.</summary>
+    private bool TryHit(Collider2D other)
     {
-        if (!launched) return;
-        if (owner != null && other.transform.IsChildOf(owner.transform)) return;
+        if (!launched || other == null || other.isTrigger) return false;
+        if (owner != null && other.transform.IsChildOf(owner.transform)) return false;
         var player = other.GetComponentInParent<PlayerMovement>();
-        if (player == null) return;
+        if (player == null) return false;
         var h = player.GetComponent<Health>();
-        // Dash ile kacildiysa (hasar engellendiyse) kemik icinden gecip yoluna devam eder
         if (h != null && h.TakeDamage(new DamageInfo(damage, transform.position, knockback)))
+        {
+            launched = false;
             Destroy(gameObject);
+            return true;
+        }
+        return false;
     }
 }

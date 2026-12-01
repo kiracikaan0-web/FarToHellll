@@ -3,7 +3,10 @@ using System.Collections.Generic;
 using UnityEngine;
 
 /// <summary>
-/// Satici NPC. Yanina gelip E (gamepad: Y) ile alisveris penceresini (ShopUI) acar.
+/// Satici NPC. Yanina gelip E (gamepad: Y) ile ekranin altinda konusma kutusu (DialogueUI) acilir:
+///   "Naber?"            -> satici sohbet sozlerinden birini soyler (sirayla)
+///   "Elinde neler var?" -> alisveris penceresi (ShopUI) acilir
+/// ESC ile konusmadan ayrilinir.
 /// Gorunum / ipucu / etkilesim: NpcBase (Appearance alanina tasarimci gorselini surukle).
 /// Satilanlar: Stock listesi (esya id, fiyat, stok; stok -1 = sinirsiz). Bos birakirsan varsayilan liste gelir.
 /// Stok olunce sifirlanmaz; ana menuden "BASLA" denince dolar.
@@ -22,6 +25,20 @@ public class Vendor : NpcBase
 
     [Header("Satilanlar")]
     [SerializeField] private List<StockEntry> stockList = new List<StockEntry>();
+
+    [Header("Konusma")]
+    [SerializeField] private string smallTalkOption = "Naber?";
+    [SerializeField] private string shopOption = "Elinde neler var?";
+    [Tooltip("\"Naber?\" denince sirayla soylenir")]
+    [TextArea] [SerializeField] private List<string> smallTalkLines = new List<string>
+    {
+        "Naber mi? Cehennemde ticaret hiç durmaz, ölümlü.",
+        "Kemiklerin sağlam görünüyor... şimdilik.",
+        "Fena değil. Ruhlar ucuz, altın pahalı. Sende ikisinden de var mı?",
+        "Bu ateşlerin arasında yüz yıldır mal satıyorum. Sen kaçıncı müşterisin, bilmiyorum bile.",
+    };
+
+    private int smallTalkIndex;
 
     // ---- stoklar (sahne yeniden yuklense de korunur) ----
     private static readonly Dictionary<string, int> soldCounts = new Dictionary<string, int>();
@@ -64,8 +81,30 @@ public class Vendor : NpcBase
         base.Awake();
     }
 
-    protected override void OnInteract() => ShopUI.Open(this);
-    protected override bool IsWindowOpen => ShopUI.IsOpenFor(this);
+    protected override void OnInteract()
+    {
+        DialogueUI.Open(this, DisplayName, Greeting, Options, OnChoose);
+    }
+
+    private string[] Options => new[] { smallTalkOption, shopOption };
+
+    private void OnChoose(int choice)
+    {
+        if (choice == 0)
+        {
+            string line = smallTalkLines != null && smallTalkLines.Count > 0
+                ? smallTalkLines[smallTalkIndex++ % smallTalkLines.Count]
+                : Greeting;
+            DialogueUI.Say(line, Options);
+        }
+        else
+        {
+            DialogueUI.Close();
+            ShopUI.Open(this);
+        }
+    }
+
+    protected override bool IsWindowOpen => ShopUI.IsOpenFor(this) || DialogueUI.IsOpenFor(this);
     protected override Sprite PlaceholderSprite(float ppu) => PlaceholderIcons.Vendor(ppu);
 
     // ---------------- Stok ----------------

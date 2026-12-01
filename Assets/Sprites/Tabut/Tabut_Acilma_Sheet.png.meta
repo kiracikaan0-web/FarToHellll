@@ -1,0 +1,612 @@
+fileFormatVersion: 2
+guid: be6559f6d7c4cbe468383aff7dbb96dd
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7357188282672625954
+    second: Tabut_Acilma_Sheet_0
+  - first:
+      213: -1117193574437493362
+    second: Tabut_Acilma_Sheet_1
+  - first:
+      213: -3046930444984204997
+    second: Tabut_Acilma_Sheet_2
+  - first:
+      213: -4608038802310786916
+    second: Tabut_Acilma_Sheet_3
+  - first:
+      213: -8079275988159081052
+    second: Tabut_Acilma_Sheet_4
+  - first:
+      213: 5533772154684197417
+    second: Tabut_Acilma_Sheet_5
+  - first:
+      213: 6269419189601057088
+    second: Tabut_Acilma_Sheet_6
+  - first:
+      213: 5170737790134507490
+    second: Tabut_Acilma_Sheet_7
+  - first:
+      213: -8456718571022493032
+    second: Tabut_Acilma_Sheet_8
+  - first:
+      213: 5263542789242496347
+    second: Tabut_Acilma_Sheet_9
+  - first:
+      213: 2438207946707269790
+    second: Tabut_Acilma_Sheet_10
+  - first:
+      213: -3068185706430821626
+    second: Tabut_Acilma_Sheet_11
+  - first:
+      213: 5692351366197438
+    second: Tabut_Acilma_Sheet_12
+  - first:
+      213: -6309032782837389872
+    second: Tabut_Acilma_Sheet_13
+  - first:
+      213: -7602094079358458747
+    second: Tabut_Acilma_Sheet_14
+  - first:
+      213: 1637063552621355525
+    second: Tabut_Acilma_Sheet_15
+  - first:
+      213: -5077538716903605593
+    second: Tabut_0
+  - first:
+      213: 4455186158315484023
+    second: Tabut_1
+  - first:
+      213: -5647298338206361468
+    second: Tabut_2
+  - first:
+      213: 180599216662973601
+    second: Tabut_3
+  - first:
+      213: -991193139287226369
+    second: Tabut_4
+  - first:
+      213: 4204887233072574126
+    second: Tabut_5
+  - first:
+      213: -28201967354290740
+    second: Tabut_6
+  - first:
+      213: 8808195798121809253
+    second: Tabut_7
+  - first:
+      213: 155028772704366288
+    second: Tabut_8
+  - first:
+      213: 4329915141511835609
+    second: Tabut_9
+  - first:
+      213: -8486359429120082638
+    second: Tabut_10
+  - first:
+      213: -6071648275279827847
+    second: Tabut_11
+  - first:
+      213: -7477793292388654248
+    second: Tabut_12
+  - first:
+      213: 2007882951025041538
+    second: Tabut_13
+  - first:
+      213: -7216753911955024622
+    second: Tabut_14
+  - first:
+      213: -5031574199738588109
+    second: Tabut_15
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 200
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Tabut_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 560
+        width: 520
+        height: 560
+      alignment: 9
+      pivot: {x: 0.71153843, y: 0.033928573}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7aafaad5075f889b0800000000000000
+      internalID: -5077538716903605593
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tabut_1
+      rect:
+        serializedVersion: 2
+        x: 520
+        y: 560
+        width: 520
+        height: 560
+      alignment: 9
+      pivot: {x: 0.71153843, y: 0.033928573}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 773b1a6d43004dd30800000000000000
+      internalID: 4455186158315484023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tabut_2
+      rect:
+        serializedVersion: 2
+        x: 1040
+        y: 560
+        width: 520
+        height: 560
+      alignment: 9
+      pivot: {x: 0.71153843, y: 0.033928573}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4885e820514c0a1b0800000000000000
+      internalID: -5647298338206361468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tabut_3
+      rect:
+        serializedVersion: 2
+        x: 1560
+        y: 560
+        width: 520
+        height: 560
+      alignment: 9
+      pivot: {x: 0.71153843, y: 0.033928573}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ac09ebd70e918200800000000000000
+      internalID: 180599216662973601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tabut_4
+      rect:
+        serializedVersion: 2
+        x: 2080
+        y: 560
+        width: 520
+        height: 560
+      alignment: 9
+      pivot: {x: 0.71153843, y: 0.033928573}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff70bf467139e32f0800000000000000
+      internalID: -991193139287226369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tabut_5
+      rect:
+        serializedVersion: 2
+        x: 2600
+        y: 560
+        width: 520
+        height: 560
+      alignment: 9
+      pivot: {x: 0.71153843, y: 0.033928573}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eaeadd7f8a2ca5a30800000000000000
+      internalID: 4204887233072574126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tabut_6
+      rect:
+        serializedVersion: 2
+        x: 3120
+        y: 560
+        width: 520
+        height: 560
+      alignment: 9
+      pivot: {x: 0.71153843, y: 0.033928573}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ccd51e9c57ecb9ff0800000000000000
+      internalID: -28201967354290740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tabut_7
+      rect:
+        serializedVersion: 2
+        x: 3640
+        y: 560
+        width: 520
+        height: 560
+      alignment: 9
+      pivot: {x: 0.71153843, y: 0.033928573}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 565832b196ffc3a70800000000000000
+      internalID: 8808195798121809253
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tabut_8
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 520
+        height: 560
+      alignment: 9
+      pivot: {x: 0.71153843, y: 0.033928573}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0de220fe8d5c62200800000000000000
+      internalID: 155028772704366288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tabut_9
+      rect:
+        serializedVersion: 2
+        x: 520
+        y: 0
+        width: 520
+        height: 560
+      alignment: 9
+      pivot: {x: 0.71153843, y: 0.033928573}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9dfe56d51e2f61c30800000000000000
+      internalID: 4329915141511835609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tabut_10
+      rect:
+        serializedVersion: 2
+        x: 1040
+        y: 0
+        width: 520
+        height: 560
+      alignment: 9
+      pivot: {x: 0.71153843, y: 0.033928573}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23db207df056a3a80800000000000000
+      internalID: -8486359429120082638
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tabut_11
+      rect:
+        serializedVersion: 2
+        x: 1560
+        y: 0
+        width: 520
+        height: 560
+      alignment: 9
+      pivot: {x: 0.71153843, y: 0.033928573}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97c25d6001c2dbba0800000000000000
+      internalID: -6071648275279827847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tabut_12
+      rect:
+        serializedVersion: 2
+        x: 2080
+        y: 0
+        width: 520
+        height: 560
+      alignment: 9
+      pivot: {x: 0.71153843, y: 0.033928573}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 853206f9e9a893890800000000000000
+      internalID: -7477793292388654248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tabut_13
+      rect:
+        serializedVersion: 2
+        x: 2600
+        y: 0
+        width: 520
+        height: 560
+      alignment: 9
+      pivot: {x: 0.71153843, y: 0.033928573}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 280296ed7ee6ddb10800000000000000
+      internalID: 2007882951025041538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tabut_14
+      rect:
+        serializedVersion: 2
+        x: 3120
+        y: 0
+        width: 520
+        height: 560
+      alignment: 9
+      pivot: {x: 0.71153843, y: 0.033928573}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21592869d80f8db90800000000000000
+      internalID: -7216753911955024622
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tabut_15
+      rect:
+        serializedVersion: 2
+        x: 3640
+        y: 0
+        width: 520
+        height: 560
+      alignment: 9
+      pivot: {x: 0.71153843, y: 0.033928573}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 334af8b7ce14c2ab0800000000000000
+      internalID: -5031574199738588109
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Tabut_0: -5077538716903605593
+      Tabut_1: 4455186158315484023
+      Tabut_10: -8486359429120082638
+      Tabut_11: -6071648275279827847
+      Tabut_12: -7477793292388654248
+      Tabut_13: 2007882951025041538
+      Tabut_14: -7216753911955024622
+      Tabut_15: -5031574199738588109
+      Tabut_2: -5647298338206361468
+      Tabut_3: 180599216662973601
+      Tabut_4: -991193139287226369
+      Tabut_5: 4204887233072574126
+      Tabut_6: -28201967354290740
+      Tabut_7: 8808195798121809253
+      Tabut_8: 155028772704366288
+      Tabut_9: 4329915141511835609
+      Tabut_Acilma_Sheet_0: -7357188282672625954
+      Tabut_Acilma_Sheet_1: -1117193574437493362
+      Tabut_Acilma_Sheet_10: 2438207946707269790
+      Tabut_Acilma_Sheet_11: -3068185706430821626
+      Tabut_Acilma_Sheet_12: 5692351366197438
+      Tabut_Acilma_Sheet_13: -6309032782837389872
+      Tabut_Acilma_Sheet_14: -7602094079358458747
+      Tabut_Acilma_Sheet_15: 1637063552621355525
+      Tabut_Acilma_Sheet_2: -3046930444984204997
+      Tabut_Acilma_Sheet_3: -4608038802310786916
+      Tabut_Acilma_Sheet_4: -8079275988159081052
+      Tabut_Acilma_Sheet_5: 5533772154684197417
+      Tabut_Acilma_Sheet_6: 6269419189601057088
+      Tabut_Acilma_Sheet_7: 5170737790134507490
+      Tabut_Acilma_Sheet_8: -8456718571022493032
+      Tabut_Acilma_Sheet_9: 5263542789242496347
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

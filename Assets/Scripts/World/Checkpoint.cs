@@ -7,8 +7,14 @@ using UnityEngine.UI;
 /// <summary>
 /// Kontrol noktasi (sunak). Oyuncu yanina gelip etkilesim tusuna basinca:
 ///  - Ilk sefer: ates yakilir, "ATES YAKILDI" yazisi cikar, can ve stamina dolar, dogma noktasi burasi olur.
-///  - Sonraki seferler: dinlenir. Ekran kararir, bolum yeniden yuklenir (dusmanlar canlanir), oyuncu burada tam canla dogar.
+///  - Sonraki seferler: karakter atesin onune yurur, kilicini tek eliyle yere saplayip diz coker (RestSit -> RestLoop)
+///    ve sag ustte "KAMP ATESI" menusu acilir:
+///      Dinlen   : ekran kararir, bolum yeniden yuklenir (dusmanlar canlanir), karakter yine atesin basinda
+///                 diz cokmus halde, tam canla baslar ve menu tekrar acilir
+///      Envanter : canta (Items sekmesi)      Muskalar : muska paneli
+///      Kalk     : (ESC de) karakter ayaga kalkar (RestStand -> Idle)
 /// Olunce de son kontrol noktasinda dogulur (DeathScreen).
+/// Dinlenme animasyonu: Tools > FarToHell > Dinlenme Animasyonunu Kur (Player.controller'a RestSit/RestLoop/RestStand ekler).
 ///
 /// Tuslar: E, gamepad Y (ust tus)
 /// Kurulum: Tools > FarToHell > Kontrol Noktasi Ekle
@@ -32,6 +38,12 @@ public class Checkpoint : MonoBehaviour
     [SerializeField] private GameObject prompt;
     [SerializeField] private Text promptText;
 
+    [Header("Dinlenme")]
+    [Tooltip("Karakterin diz coktugu yer: atesin merkezinden uzaklik (birim, kontrol noktasinin olcegiyle carpilir). " +
+             "Kilic atesin onune saplansin diye karakterin kilic boyundan biraz uzun.")]
+    [SerializeField, Min(0.5f)] private float restDistance = 3.6f;
+    [SerializeField] private string restMenuTitle = "KAMP ATEŞİ";
+
     [Header("Alev titremesi")]
     [SerializeField, Min(0f)] private float flickerAmount = 0.06f;
     [SerializeField, Min(0f)] private float flickerSpeed = 9f;
@@ -40,6 +52,8 @@ public class Checkpoint : MonoBehaviour
     private static string respawnScene;
     private static string respawnId;
     private static readonly HashSet<string> litIds = new HashSet<string>();
+    /// <summary>"Dinlen" ile yeniden yuklenince bu kontrol noktasinda diz cokmus olarak basla.</summary>
+    private static string restAfterLoadId;
 
     [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.SubsystemRegistration)]
     private static void ResetStatics()
@@ -53,6 +67,7 @@ public class Checkpoint : MonoBehaviour
     {
         respawnScene = null;
         respawnId = null;
+        restAfterLoadId = null;
         litIds.Clear();
     }
 
@@ -94,6 +109,8 @@ public class Checkpoint : MonoBehaviour
     private Health playerHealth;
     private bool playerNear;
     private Vector3 flameBaseScale = Vector3.one;
+    private float igniteStart = -10f;   // ates yakildigi an (alev buyuyerek yukselir)
+    private const float IgniteTime = 0.7f;
     private float glowBaseAlpha = 1f;
     private bool busy;
 
@@ -136,6 +153,17 @@ public class Checkpoint : MonoBehaviour
     {
         interactAction.Disable();
         charmAction?.Disable();
+        if (resting) EndRestImmediately();
+    }
+
+    private void Start()
+    {
+        // "Dinlen" sonrasi yeniden yukleme: karakter bu atesin basinda diz cokmus baslar, menu acilir
+        if (restAfterLoadId != null && restAfterLoadId == id)
+        {
+            restAfterLoadId = null;
+            StartCoroutine(RestRoutine(true));
+        }
     }
 
     private void OnDestroy() => charmAction?.Dispose();
@@ -167,13 +195,17 @@ public class Checkpoint : MonoBehaviour
         if (interactAction.WasPressedThisFrame())
         {
             if (!isLit) LightFire();
-            else Rest();
+            else StartCoroutine(RestRoutine(false));
         }
     }
 
     private void LightFire()
     {
         isLit = true;
+        igniteStart = Time.time;
+        if (flame != null) flame.transform.localScale = new Vector3(flameBaseScale.x * 0.1f, flameBaseScale.y * 0.1f, 1f);
+        GameFeel.Burst((Vector2)transform.position + Vector2.up * 0.8f, 26, new Color(1f, 0.55f, 0.15f, 1f), 0f);   // tutusma kivilcimlari
+        GameFeel.Shake(0.25f, 0.15f);
         litIds.Add(id);
         SetAsRespawn();
         RefillPlayer();
@@ -181,16 +213,147 @@ public class Checkpoint : MonoBehaviour
         if (DeathScreen.Instance != null) DeathScreen.Instance.ShowBanner(litBanner);
     }
 
-    private void Rest()
-    {
-        SetAsRespawn();
-        busy = true;
-        if (prompt != null) prompt.SetActive(false);
-        var pm = player != null ? player.GetComponent<PlayerMovement>() : null;
-        if (pm != null) pm.MovementLocked = true;
+    // ---------------- Dinlenme ----------------
+    private const string RestSitState = "RestSit", RestLoopState = "RestLoop", RestStandState = "RestStand", IdleState = "Idle";
+    private bool resting;
+    private PlayerMovement restingPlayer;
 
-        if (DeathScreen.Instance != null) DeathScreen.Instance.FadeAndRespawn();
-        else SceneManager.LoadScene(gameObject.scene.buildIndex);
+    /// <summary>Ates basinda diz cokme. immediate: "Dinlen" sonrasi yuklemede animasyonsuz, dogrudan diz cokmus baslar.</summary>
+    private System.Collections.IEnumerator RestRoutine(bool immediate)
+    {
+        var pm = FindAnyObjectByType<PlayerMovement>();
+        if (pm == null) yield break;
+        player = pm.transform;
+        playerHealth = pm.GetComponent<Health>();
+        busy = true;
+        resting = true;
+        restingPlayer = pm;
+        playerNear = false;
+        if (prompt != null) prompt.SetActive(false);
+        SetAsRespawn();
+
+        pm.MovementLocked = true;
+        pm.ActionLock = true;
+        pm.ExternalInvulnerable = true;
+        var rb = pm.GetComponent<Rigidbody2D>();
+        if (rb != null) rb.linearVelocity = Vector2.zero;
+
+        // atesin onundeki yer: karakter hangi taraftaysa o tarafta
+        float k = Mathf.Abs(transform.lossyScale.y);
+        int side = pm.transform.position.x >= transform.position.x ? 1 : -1;
+        float targetX = transform.position.x + side * restDistance * k;
+
+        if (immediate)
+            MovePlayerTo(pm, rb, targetX);
+        else if (Mathf.Abs(pm.transform.position.x - targetX) > 0.05f)
+        {
+            // yurume animasyonuyla yerine gec
+            float startX = pm.transform.position.x;
+            pm.Face(targetX > startX ? 1 : -1);
+            pm.ScriptedWalk = 1f;
+            float duration = Mathf.Abs(targetX - startX) / (3f * Mathf.Max(0.1f, Mathf.Abs(pm.transform.lossyScale.y)));
+            for (float t = 0f; t < duration; t += Time.deltaTime)
+            {
+                MovePlayerTo(pm, rb, Mathf.Lerp(startX, targetX, t / duration));
+                yield return null;
+            }
+            MovePlayerTo(pm, rb, targetX);
+            pm.ScriptedWalk = 0f;
+        }
+        pm.Face(-side);   // atese don
+
+        var anim = pm.GetComponent<Animator>();
+        if (immediate)
+        {
+            RefillPlayer();
+            Play(anim, RestLoopState);
+        }
+        else
+        {
+            yield return PlayAndWait(anim, RestSitState);   // kilici saplayip diz coker
+            GameFeel.Shake(0.12f, 0.06f);
+            Play(anim, RestLoopState);
+        }
+
+        RestMenuUI.Open(restMenuTitle, new[] { "Dinlen", "Envanter", "Muskalar", "Kalk" }, OnRestMenu);
+    }
+
+    private void OnRestMenu(int choice)
+    {
+        switch (choice)
+        {
+            case 0:   // Dinlen: yeniden yukle, burada diz cokmus basla
+                RestMenuUI.Close();
+                RefillPlayer();
+                SetAsRespawn();
+                restAfterLoadId = id;
+                if (DeathScreen.Instance != null) DeathScreen.Instance.FadeAndRespawn();
+                else SceneManager.LoadScene(gameObject.scene.buildIndex);
+                break;
+            case 1: InventoryUI.Open(InventoryUI.Tab.Items); break;
+            case 2: CharmUI.Open(); break;
+            default:  // Kalk
+                RestMenuUI.Close();
+                StartCoroutine(StandUpRoutine());
+                break;
+        }
+    }
+
+    private System.Collections.IEnumerator StandUpRoutine()
+    {
+        var pm = restingPlayer;
+        if (pm != null)
+        {
+            var anim = pm.GetComponent<Animator>();
+            yield return PlayAndWait(anim, RestStandState);
+            Play(anim, IdleState);
+        }
+        EndRestImmediately();
+    }
+
+    /// <summary>Kilitleri acar ve dinlenmeyi bitirir (Kalk sonu ya da obje kapanirsa).</summary>
+    private void EndRestImmediately()
+    {
+        if (RestMenuUI.IsOpen) RestMenuUI.Close();
+        if (restingPlayer != null)
+        {
+            restingPlayer.ScriptedWalk = 0f;
+            restingPlayer.MovementLocked = false;
+            restingPlayer.ActionLock = false;
+            restingPlayer.ExternalInvulnerable = false;
+        }
+        restingPlayer = null;
+        resting = false;
+        busy = false;
+    }
+
+    private static void MovePlayerTo(PlayerMovement pm, Rigidbody2D rb, float x)
+    {
+        var p = new Vector3(x, pm.transform.position.y, pm.transform.position.z);
+        pm.transform.position = p;
+        if (rb != null) { rb.position = p; rb.linearVelocity = new Vector2(0f, rb.linearVelocity.y); }
+    }
+
+    private static bool HasState(Animator anim, string state) =>
+        anim != null && anim.runtimeAnimatorController != null && anim.HasState(0, Animator.StringToHash(state));
+
+    private static void Play(Animator anim, string state)
+    {
+        if (HasState(anim, state)) anim.Play(state, 0, 0f);
+    }
+
+    /// <summary>Durumu oynatir ve bitene kadar bekler (durum yoksa beklemez: animasyon kurulmamis).</summary>
+    private static System.Collections.IEnumerator PlayAndWait(Animator anim, string state)
+    {
+        if (!HasState(anim, state)) yield break;
+        anim.Play(state, 0, 0f);
+        yield return null;
+        for (float t = 0f; t < 3f; t += Time.deltaTime)
+        {
+            var info = anim.GetCurrentAnimatorStateInfo(0);
+            if (!info.IsName(state) || info.normalizedTime >= 1f) yield break;
+            yield return null;
+        }
     }
 
     private void SetAsRespawn()
@@ -223,9 +386,12 @@ public class Checkpoint : MonoBehaviour
         float t = Time.time * flickerSpeed;
         float n = Mathf.PerlinNoise(t, 0.37f) * 2f - 1f;
         float n2 = Mathf.PerlinNoise(0.71f, t * 1.3f) * 2f - 1f;
+        // yakilinca: alev kozlerden kucukten buyuyerek yukselir, bir an parlar (asar) ve yerine oturur
+        float ig = Mathf.Clamp01((Time.time - igniteStart) / IgniteTime);
+        float grow = ig >= 1f ? 1f : (ig < 0.7f ? Mathf.SmoothStep(0.1f, 1.25f, ig / 0.7f) : Mathf.Lerp(1.25f, 1f, (ig - 0.7f) / 0.3f));
         flame.transform.localScale = new Vector3(
-            flameBaseScale.x * (1f - n2 * flickerAmount * 0.6f),
-            flameBaseScale.y * (1f + n * flickerAmount), 1f);
+            flameBaseScale.x * (1f - n2 * flickerAmount * 0.6f) * grow,
+            flameBaseScale.y * (1f + n * flickerAmount) * grow, 1f);
         if (glow != null)
         {
             var c = glow.color;

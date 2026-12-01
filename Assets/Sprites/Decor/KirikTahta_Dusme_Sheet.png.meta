@@ -1,0 +1,762 @@
+fileFormatVersion: 2
+guid: e731ac4278f16414280747b29ef6d2d6
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8091272608866368368
+    second: KirikTahta_Dusme_Sheet_0
+  - first:
+      213: 5367300369549935569
+    second: KirikTahta_Dusme_Sheet_1
+  - first:
+      213: -2122781803097944982
+    second: KirikTahta_Dusme_Sheet_2
+  - first:
+      213: 4626321569866757541
+    second: KirikTahta_Dusme_Sheet_3
+  - first:
+      213: -5290152437536988898
+    second: KirikTahta_Dusme_Sheet_4
+  - first:
+      213: 3454645401490556395
+    second: KirikTahta_Dusme_Sheet_5
+  - first:
+      213: -2499331218994492320
+    second: KirikTahta_Dusme_Sheet_6
+  - first:
+      213: 1568847127634471163
+    second: KirikTahta_Dusme_Sheet_7
+  - first:
+      213: 2381909380341016565
+    second: KirikTahta_Dusme_Sheet_8
+  - first:
+      213: 6766433248918327899
+    second: KirikTahta_Dusme_Sheet_9
+  - first:
+      213: -6502056099236524571
+    second: KirikTahta_Dusme_Sheet_10
+  - first:
+      213: -4877777192908291251
+    second: KirikTahta_Dusme_Sheet_11
+  - first:
+      213: 7210580656411199966
+    second: KirikTahta_Dusme_Sheet_12
+  - first:
+      213: -6282476067120741274
+    second: KirikTahta_Dusme_Sheet_13
+  - first:
+      213: 4874051629539090569
+    second: KirikTahta_Dusme_Sheet_14
+  - first:
+      213: -4866713225912260414
+    second: KirikTahta_Dusme_Sheet_15
+  - first:
+      213: -8976142910062449922
+    second: KirikTahta_Dusme_Sheet_16
+  - first:
+      213: -8195728177753968040
+    second: KirikTahta_Dusme_Sheet_17
+  - first:
+      213: -3154885947776913749
+    second: KirikTahta_Dusme_Sheet_18
+  - first:
+      213: 1514166962288174855
+    second: KirikTahta_Dusme_Sheet_19
+  - first:
+      213: -6865657505853048375
+    second: KirikTahta_Dusme_Sheet_20
+  - first:
+      213: 2843375798214788255
+    second: KirikTahta_Dusme_Sheet_21
+  - first:
+      213: 4254311441932855920
+    second: KirikTahta_Dusme_Sheet_22
+  - first:
+      213: 6546599655070242735
+    second: KirikTahta_Dusme_Sheet_23
+  - first:
+      213: 3905190943986634751
+    second: KirikTahta_Dusme_Sheet_24
+  - first:
+      213: -8155467775832791381
+    second: KirikTahta_Dusme_Sheet_25
+  - first:
+      213: 231633109492995656
+    second: KirikTahta_Dusme_Sheet_26
+  - first:
+      213: 6939748134390657343
+    second: KirikTahta_Dusme_Sheet_27
+  - first:
+      213: 8458573854244482970
+    second: KirikTahta_Dusme_Sheet_28
+  - first:
+      213: 8685678520816247418
+    second: KirikTahta_Dusme_Sheet_29
+  - first:
+      213: -8674155420919918971
+    second: KirikTahta_Dusme_Sheet_30
+  - first:
+      213: 5956498758643038220
+    second: KirikTahta_Dusme_Sheet_31
+  - first:
+      213: 1188504046088987172
+    second: KirikTahta_Dusme_Sheet_32
+  - first:
+      213: -8000690359998504206
+    second: KirikTahta_Dusme_Sheet_33
+  - first:
+      213: -1668156375445254138
+    second: KirikTahta_Dusme_Sheet_34
+  - first:
+      213: -2056533012630708222
+    second: KirikTahta_Dusme_Sheet_35
+  - first:
+      213: 7112481053749317553
+    second: KirikTahta_Dusme_Sheet_36
+  - first:
+      213: -5556703221275522460
+    second: KirikTahta_Dusme_Sheet_37
+  - first:
+      213: 485543134637772359
+    second: KirikTahta_Dusme_Sheet_38
+  - first:
+      213: 8214536834109636777
+    second: KirikTahta_Dusme_Sheet_39
+  - first:
+      213: 1391079781915938659
+    second: KirikTahta_Dusme_Sheet_40
+  - first:
+      213: -5901180450214440928
+    second: KirikTahta_Dusme_Sheet_41
+  - first:
+      213: -8713660867845300509
+    second: KirikTahta_Dusme_Sheet_42
+  - first:
+      213: 1890624741404459271
+    second: KirikTahta_Dusme_Sheet_43
+  - first:
+      213: 811093360469540098
+    second: KirikTahta_Dusme_Sheet_44
+  - first:
+      213: 9168523535613734605
+    second: KirikTahta_Dusme_Sheet_45
+  - first:
+      213: 175268892486185526
+    second: KirikTahta_Dusme_Sheet_46
+  - first:
+      213: -2828159617508902835
+    second: KirikTahta_Dus_0
+  - first:
+      213: -8609737676939447682
+    second: KirikTahta_Dus_1
+  - first:
+      213: 3991597670979528556
+    second: KirikTahta_Dus_2
+  - first:
+      213: -5671656445184379103
+    second: KirikTahta_Dus_3
+  - first:
+      213: -9103998816851332155
+    second: KirikTahta_Dus_4
+  - first:
+      213: -8187581296919743231
+    second: KirikTahta_Dus_5
+  - first:
+      213: -5046881561330283939
+    second: KirikTahta_Dus_6
+  - first:
+      213: -8845329475708172483
+    second: KirikTahta_Dus_7
+  - first:
+      213: 3901734810886271727
+    second: KirikTahta_Dus_8
+  - first:
+      213: -541057620432773180
+    second: KirikTahta_Dus_9
+  - first:
+      213: -964758114866556876
+    second: KirikTahta_Dus_10
+  - first:
+      213: 3718460725112607845
+    second: KirikTahta_Dus_11
+  - first:
+      213: -159311009061613536
+    second: KirikTahta_Dus_12
+  - first:
+      213: 8769462971619494800
+    second: KirikTahta_Dus_13
+  - first:
+      213: 3204835810524853097
+    second: KirikTahta_Dus_14
+  - first:
+      213: -6179042812747479245
+    second: KirikTahta_Dus_15
+  - first:
+      213: 8860999793064114507
+    second: KirikTahta_Dus_16
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: KirikTahta_Dus_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1824
+        width: 912
+        height: 912
+      alignment: 9
+      pivot: {x: 0.86951756, y: 0.021929825}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d48f646efcb50c8d0800000000000000
+      internalID: -2828159617508902835
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KirikTahta_Dus_1
+      rect:
+        serializedVersion: 2
+        x: 912
+        y: 1824
+        width: 912
+        height: 912
+      alignment: 9
+      pivot: {x: 0.86951756, y: 0.021929825}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e723abcf231148880800000000000000
+      internalID: -8609737676939447682
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KirikTahta_Dus_2
+      rect:
+        serializedVersion: 2
+        x: 1824
+        y: 1824
+        width: 912
+        height: 912
+      alignment: 9
+      pivot: {x: 0.86951756, y: 0.021929825}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c67e201fee0056730800000000000000
+      internalID: 3991597670979528556
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KirikTahta_Dus_3
+      rect:
+        serializedVersion: 2
+        x: 2736
+        y: 1824
+        width: 912
+        height: 912
+      alignment: 9
+      pivot: {x: 0.86951756, y: 0.021929825}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 127fab8438a3a41b0800000000000000
+      internalID: -5671656445184379103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KirikTahta_Dus_4
+      rect:
+        serializedVersion: 2
+        x: 3648
+        y: 1824
+        width: 912
+        height: 912
+      alignment: 9
+      pivot: {x: 0.86951756, y: 0.021929825}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c3fff5af4918a180800000000000000
+      internalID: -9103998816851332155
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KirikTahta_Dus_5
+      rect:
+        serializedVersion: 2
+        x: 4560
+        y: 1824
+        width: 912
+        height: 912
+      alignment: 9
+      pivot: {x: 0.86951756, y: 0.021929825}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 105777ba03edf5e80800000000000000
+      internalID: -8187581296919743231
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KirikTahta_Dus_6
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 912
+        width: 912
+        height: 912
+      alignment: 9
+      pivot: {x: 0.86951756, y: 0.021929825}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5a8071a5ffd5f9b0800000000000000
+      internalID: -5046881561330283939
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KirikTahta_Dus_7
+      rect:
+        serializedVersion: 2
+        x: 912
+        y: 912
+        width: 912
+        height: 912
+      alignment: 9
+      pivot: {x: 0.86951756, y: 0.021929825}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d374f17d4b31f3580800000000000000
+      internalID: -8845329475708172483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KirikTahta_Dus_8
+      rect:
+        serializedVersion: 2
+        x: 1824
+        y: 912
+        width: 912
+        height: 912
+      alignment: 9
+      pivot: {x: 0.86951756, y: 0.021929825}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe2f6a2632fb52630800000000000000
+      internalID: 3901734810886271727
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KirikTahta_Dus_9
+      rect:
+        serializedVersion: 2
+        x: 2736
+        y: 912
+        width: 912
+        height: 912
+      alignment: 9
+      pivot: {x: 0.86951756, y: 0.021929825}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4cf161bf5f6cd78f0800000000000000
+      internalID: -541057620432773180
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KirikTahta_Dus_10
+      rect:
+        serializedVersion: 2
+        x: 3648
+        y: 912
+        width: 912
+        height: 912
+      alignment: 9
+      pivot: {x: 0.86951756, y: 0.021929825}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43014352b9d7c92f0800000000000000
+      internalID: -964758114866556876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KirikTahta_Dus_11
+      rect:
+        serializedVersion: 2
+        x: 4560
+        y: 912
+        width: 912
+        height: 912
+      alignment: 9
+      pivot: {x: 0.86951756, y: 0.021929825}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56414970450aa9330800000000000000
+      internalID: 3718460725112607845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KirikTahta_Dus_12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 912
+        height: 912
+      alignment: 9
+      pivot: {x: 0.86951756, y: 0.021929825}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 020d2183b730acdf0800000000000000
+      internalID: -159311009061613536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KirikTahta_Dus_13
+      rect:
+        serializedVersion: 2
+        x: 912
+        y: 0
+        width: 912
+        height: 912
+      alignment: 9
+      pivot: {x: 0.86951756, y: 0.021929825}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09b425e2c1463b970800000000000000
+      internalID: 8769462971619494800
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KirikTahta_Dus_14
+      rect:
+        serializedVersion: 2
+        x: 1824
+        y: 0
+        width: 912
+        height: 912
+      alignment: 9
+      pivot: {x: 0.86951756, y: 0.021929825}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 963f8c1903dd97c20800000000000000
+      internalID: 3204835810524853097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KirikTahta_Dus_15
+      rect:
+        serializedVersion: 2
+        x: 2736
+        y: 0
+        width: 912
+        height: 912
+      alignment: 9
+      pivot: {x: 0.86951756, y: 0.021929825}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 337814ebc41af3aa0800000000000000
+      internalID: -6179042812747479245
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KirikTahta_Dus_16
+      rect:
+        serializedVersion: 2
+        x: 3648
+        y: 0
+        width: 912
+        height: 912
+      alignment: 9
+      pivot: {x: 0.86951756, y: 0.021929825}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b49756c3d5898fa70800000000000000
+      internalID: 8860999793064114507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      KirikTahta_Dus_0: -2828159617508902835
+      KirikTahta_Dus_1: -8609737676939447682
+      KirikTahta_Dus_10: -964758114866556876
+      KirikTahta_Dus_11: 3718460725112607845
+      KirikTahta_Dus_12: -159311009061613536
+      KirikTahta_Dus_13: 8769462971619494800
+      KirikTahta_Dus_14: 3204835810524853097
+      KirikTahta_Dus_15: -6179042812747479245
+      KirikTahta_Dus_16: 8860999793064114507
+      KirikTahta_Dus_2: 3991597670979528556
+      KirikTahta_Dus_3: -5671656445184379103
+      KirikTahta_Dus_4: -9103998816851332155
+      KirikTahta_Dus_5: -8187581296919743231
+      KirikTahta_Dus_6: -5046881561330283939
+      KirikTahta_Dus_7: -8845329475708172483
+      KirikTahta_Dus_8: 3901734810886271727
+      KirikTahta_Dus_9: -541057620432773180
+      KirikTahta_Dusme_Sheet_0: 8091272608866368368
+      KirikTahta_Dusme_Sheet_1: 5367300369549935569
+      KirikTahta_Dusme_Sheet_10: -6502056099236524571
+      KirikTahta_Dusme_Sheet_11: -4877777192908291251
+      KirikTahta_Dusme_Sheet_12: 7210580656411199966
+      KirikTahta_Dusme_Sheet_13: -6282476067120741274
+      KirikTahta_Dusme_Sheet_14: 4874051629539090569
+      KirikTahta_Dusme_Sheet_15: -4866713225912260414
+      KirikTahta_Dusme_Sheet_16: -8976142910062449922
+      KirikTahta_Dusme_Sheet_17: -8195728177753968040
+      KirikTahta_Dusme_Sheet_18: -3154885947776913749
+      KirikTahta_Dusme_Sheet_19: 1514166962288174855
+      KirikTahta_Dusme_Sheet_2: -2122781803097944982
+      KirikTahta_Dusme_Sheet_20: -6865657505853048375
+      KirikTahta_Dusme_Sheet_21: 2843375798214788255
+      KirikTahta_Dusme_Sheet_22: 4254311441932855920
+      KirikTahta_Dusme_Sheet_23: 6546599655070242735
+      KirikTahta_Dusme_Sheet_24: 3905190943986634751
+      KirikTahta_Dusme_Sheet_25: -8155467775832791381
+      KirikTahta_Dusme_Sheet_26: 231633109492995656
+      KirikTahta_Dusme_Sheet_27: 6939748134390657343
+      KirikTahta_Dusme_Sheet_28: 8458573854244482970
+      KirikTahta_Dusme_Sheet_29: 8685678520816247418
+      KirikTahta_Dusme_Sheet_3: 4626321569866757541
+      KirikTahta_Dusme_Sheet_30: -8674155420919918971
+      KirikTahta_Dusme_Sheet_31: 5956498758643038220
+      KirikTahta_Dusme_Sheet_32: 1188504046088987172
+      KirikTahta_Dusme_Sheet_33: -8000690359998504206
+      KirikTahta_Dusme_Sheet_34: -1668156375445254138
+      KirikTahta_Dusme_Sheet_35: -2056533012630708222
+      KirikTahta_Dusme_Sheet_36: 7112481053749317553
+      KirikTahta_Dusme_Sheet_37: -5556703221275522460
+      KirikTahta_Dusme_Sheet_38: 485543134637772359
+      KirikTahta_Dusme_Sheet_39: 8214536834109636777
+      KirikTahta_Dusme_Sheet_4: -5290152437536988898
+      KirikTahta_Dusme_Sheet_40: 1391079781915938659
+      KirikTahta_Dusme_Sheet_41: -5901180450214440928
+      KirikTahta_Dusme_Sheet_42: -8713660867845300509
+      KirikTahta_Dusme_Sheet_43: 1890624741404459271
+      KirikTahta_Dusme_Sheet_44: 811093360469540098
+      KirikTahta_Dusme_Sheet_45: 9168523535613734605
+      KirikTahta_Dusme_Sheet_46: 175268892486185526
+      KirikTahta_Dusme_Sheet_5: 3454645401490556395
+      KirikTahta_Dusme_Sheet_6: -2499331218994492320
+      KirikTahta_Dusme_Sheet_7: 1568847127634471163
+      KirikTahta_Dusme_Sheet_8: 2381909380341016565
+      KirikTahta_Dusme_Sheet_9: 6766433248918327899
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

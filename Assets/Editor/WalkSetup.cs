@@ -3,8 +3,8 @@ using UnityEditor;
 using UnityEngine;
 
 /// <summary>
-/// Yeni 8 karelik yurume sheet'ini Unity'nin kendi araclariyla boler ve SkeletonWalk.anim klibini
-/// 8 kare / 16 fps olarak yeniden kurar (dongulu). Player.controller'daki Walk state'i ayni klibi kullandigi icin
+/// Yurume sheet'ini Unity'nin kendi araclariyla boler ve SkeletonWalk.anim klibini
+/// kare sayisi resim genisliginden, 20 fps olarak yeniden kurar (dongulu). Player.controller'daki Walk state'i ayni klibi kullandigi icin
 /// baska bir sey degistirmek gerekmez.
 /// Tools > FarToHell > Yeni Yurumeyi Kur
 /// </summary>
@@ -13,8 +13,22 @@ public static class WalkSetup
     private const string SheetPath = "Assets/Sprites/SkeletonWalk/SkeletonWalk_Sheet.png";
     private const string ClipPath = "Assets/Sprites/SkeletonWalk/SkeletonWalk.anim";
     private const int FrameW = 840, FrameH = 680;   // kilic 1.5x buyutuldu: kareler genisledi
-    private const float Fps = 16f;
+    private const float Fps = 20f;   // C yurumesi: 16 kare, 0.8 sn dongu
     private static readonly Vector2 Pivot = new Vector2(0.7381f, 0.03071f);   // ayak hizasi, idle ile ayni
+
+    private const string AutoKey = "FarToHell.WalkSetup.C16.v1";
+
+    // yeni (16 karelik, eklemli, kol sallanan) sheet konunca bir kez kendiliginden kur
+    [InitializeOnLoadMethod]
+    private static void Auto()
+    {
+        EditorApplication.delayCall += () =>
+        {
+            if (EditorPrefs.GetBool(AutoKey, false)) return;
+            if (EditorApplication.isPlayingOrWillChangePlaymode || EditorApplication.isCompiling || EditorApplication.isUpdating) return;
+            if (Build(false)) { EditorPrefs.SetBool(AutoKey, true); Debug.Log("[Yurume] Yeni yurume kuruldu: 16 kare, " + Fps + " fps."); }
+        };
+    }
 
     [MenuItem("Tools/FarToHell/Yeni Yurumeyi Kur")]
     public static void Run() { Build(true); }
@@ -35,7 +49,7 @@ public static class WalkSetup
 #pragma warning disable 0618 // spritesheet eski ama hala calisiyor; ek paket gerektirmiyor
         imp.textureType = TextureImporterType.Sprite;
         imp.spriteImportMode = SpriteImportMode.Multiple;
-        imp.maxTextureSize = 8192;   // 8 kare x 840 = 6720 px
+        imp.maxTextureSize = 16384;  // 16 kare x 840 = 13440 px
         var meta = new SpriteMetaData[frames];
         for (int i = 0; i < frames; i++)
             meta[i] = new SpriteMetaData

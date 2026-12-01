@@ -90,7 +90,7 @@ public static class TestSceneSetup
 
         // Satici ve yetenek ustasi
         var vendorGo = MakeNpc<Vendor>("Satici", 14f, vendorSprite, "Gezgin Satıcı", "Altının varsa malım var, ölümlü.", "E  ·  Alışveriş");
-        MakeNpc<SkillMaster>("YetenekUstasi", 30f, masterSprite, "Ağlayan Ruh", "Gözyaşlarım sana güç verir... altınının karşılığında.", "E  ·  Yetenekler");
+        MakeNpc<SkillMaster>("YetenekUstasi", 30f, masterSprite, "Yetenek Ustası", "Bildiklerim sana güç verir... altınının karşılığında.", "E  ·  Yetenekler");
 
         // Iskeletler (altin kasmak icin)
         var skPrefab = AssetDatabase.LoadAssetAtPath<GameObject>(SkeletonPrefab);
@@ -125,7 +125,7 @@ public static class TestSceneSetup
         EditorUtility.DisplayDialog("Test Sahnesi",
             "Hazir: " + ScenePath + "\n\n" +
             "Play'e bas: bu sahne dogrudan baslar (ana menuye gitmez).\n" +
-            "Saticinin yanina gel, E ile alisveris. Yetenek ustasinda (Aglayan Ruh) E ile yetenek agaci.\n" +
+            "Saticinin yanina gel, E ile alisveris. Yetenek ustasinda (Yetenek Ustasi) E ile yetenek agaci.\n" +
             "Altin 99 ile baslar; iskeletleri kesip ya da F1 ile daha fazla altin.\n" +
             "Alinan iksirleri 1-4 tuslariyla kullan.\n\n" +
             "NPC gorselleri gecici: Assets/Sprites/NPC\n" +

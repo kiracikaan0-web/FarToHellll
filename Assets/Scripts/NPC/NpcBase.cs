@@ -21,6 +21,8 @@ public abstract class NpcBase : MonoBehaviour
     [Tooltip("Gecici gorunumun boyu (dunya birimi, olcek 1 iken)")]
     [SerializeField, Min(0.5f)] protected float placeholderHeight = 4.2f;
     [SerializeField] protected bool faceThePlayer = true;
+    [Tooltip("Acik: NPC oyuncuya sadece oyuncu ona dogru bakarken doner; oyuncu arkasini donmusse bakmaya devam ettigi yone bakar.")]
+    [SerializeField] protected bool faceOnlyWhenLookedAt = true;
 
     [Header("Etkilesim")]
     [SerializeField, Min(0.5f)] protected float interactRadius = 3f;
@@ -132,7 +134,8 @@ public abstract class NpcBase : MonoBehaviour
         if (prompt != null) prompt.SetActive(near && !open);
 
         // gorseller sola bakacak sekilde cizildi: oyuncu sagdaysa cevir
-        if (near && faceThePlayer && visual != null) visual.flipX = player.position.x > transform.position.x;
+        if (near && faceThePlayer && visual != null && (!faceOnlyWhenLookedAt || PlayerLooksAtMe()))
+            visual.flipX = player.position.x > transform.position.x;
 
         bool pressed = InteractPressed();
         if (!near || open || PauseMenu.BlocksGameplayInput) return;
@@ -185,6 +188,17 @@ public abstract class NpcBase : MonoBehaviour
         float dy = p.y - transform.position.y;
         float height = (visual != null && visual.sprite != null ? visual.bounds.size.y : placeholderHeight * k);
         return dx <= interactRadius * k && dy >= -1.5f * k && dy <= height + 1.5f * k;
+    }
+
+    /// <summary>Oyuncu yuzunu bu NPC'ye donmus mu (NPC oyuncunun baktigi tarafta mi).</summary>
+    private bool PlayerLooksAtMe()
+    {
+        if (player == null) return false;
+        var pm = player.GetComponent<PlayerMovement>();
+        if (pm == null) return true;
+        float dx = transform.position.x - player.position.x;
+        if (Mathf.Abs(dx) < 0.05f) return true;
+        return Mathf.Sign(dx) == Mathf.Sign(pm.FacingDirection);
     }
 
     protected virtual void OnDrawGizmosSelected()

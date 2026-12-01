@@ -25,6 +25,8 @@ public class PlayerMovement : MonoBehaviour, IDamageBlocker
     [SerializeField] private float moveSpeed = 5f;
     [Tooltip("Kosarken yurume hizinin kac kati (ileri dash'ten sonra Shift basili tutulunca kosar)")]
     [SerializeField, Min(1f)] private float runSpeedMultiplier = 1.8f;
+    [Tooltip("Kosarken ziplayinca havadaki kosu hizi carpani (0.5 = kosu ziplamasi yarisi kadar uzaga gider). Yurume hizinin altina inmez.")]
+    [SerializeField, Range(0.1f, 1f)] private float runJumpDistanceScale = 0.5f;
     [SerializeField] private float jumpForce = 10f;
     [Tooltip("Ziplama tusu erken birakilirsa yukselis hizi bu oranla kesilir (kisa ziplama).")]
     [SerializeField, Range(0f, 1f)] private float jumpCutMultiplier = 0.5f;
@@ -153,6 +155,18 @@ public class PlayerMovement : MonoBehaviour, IDamageBlocker
     public float SpeedMultiplier { get; set; } = 1f;
     /// <summary>Yurunebilir ama ziplama/dash/saldiri yapilamaz (ornegin sise icerken).</summary>
     public bool ActionLock { get; set; }
+    /// <summary>
+    /// Kodla yurutme animasyonu (ornegin tabuta girerken): 0 = kapali, 1 = yurume.
+    /// Karakteri hareket ettirmez, sadece Animator'a yurume hizi verir; konumu cagiran kod tasir.
+    /// </summary>
+    public float ScriptedWalk { get; set; }
+    /// <summary>Karakteri bir yone dondurur (1 = saga, -1 = sola). Kontroller kilitliyken de calisir.</summary>
+    public void Face(int dir)
+    {
+        if (dir == 0) return;
+        FacingDirection = dir > 0 ? 1 : -1;
+        ApplyFacing();
+    }
 
     private Health health;
     private PlayerStamina stamina;
@@ -250,25 +264,24 @@ public class PlayerMovement : MonoBehaviour, IDamageBlocker
 
     private void SetupDefaultBindings()
     {
-        // Tus duzeni (demo): hareket SADECE yon tuslari, C ziplama, Z dash / kosu.
-        // Inspector'daki eski tuslar (WASD, Space, Shift) karismasin diye aksiyonlar her zaman sifirdan kurulur.
+        // Tus duzeni: hareket WASD, Space ziplama, Shift dash / kosu.
+        // Inspector'daki eski tuslar karismasin diye aksiyonlar her zaman sifirdan kurulur.
         moveAction = new InputAction("Move", InputActionType.Value);
         jumpAction = new InputAction("Jump", InputActionType.Button);
         dashAction = new InputAction("Dash", InputActionType.Button);
 
-        if (!HasBinding(moveAction, "<Keyboard>/leftArrow"))
-            moveAction.AddCompositeBinding("2DVector")
-                .With("Up", "<Keyboard>/upArrow")
-                .With("Down", "<Keyboard>/downArrow")
-                .With("Left", "<Keyboard>/leftArrow")
-                .With("Right", "<Keyboard>/rightArrow");
+        moveAction.AddCompositeBinding("2DVector")
+            .With("Up", "<Keyboard>/w")
+            .With("Down", "<Keyboard>/s")
+            .With("Left", "<Keyboard>/a")
+            .With("Right", "<Keyboard>/d");
         if (!HasBinding(moveAction, "<Gamepad>/leftStick"))
             moveAction.AddBinding("<Gamepad>/leftStick");
 
-        jumpAction.AddBinding("<Keyboard>/c");
+        jumpAction.AddBinding("<Keyboard>/space");
         if (!HasBinding(jumpAction, "<Gamepad>/buttonSouth")) jumpAction.AddBinding("<Gamepad>/buttonSouth");
 
-        dashAction.AddBinding("<Keyboard>/z");
+        dashAction.AddBinding("<Keyboard>/shift");
         if (!HasBinding(dashAction, "<Gamepad>/buttonEast")) dashAction.AddBinding("<Gamepad>/buttonEast");
     }
 
@@ -324,22 +337,38 @@ public class PlayerMovement : MonoBehaviour, IDamageBlocker
         isHurt = false;
         MovementLocked = false;
         horizontal = 0f;
-        if (animator != null) animator.speed = 0f; // olum animasyonu gelene kadar son karede donsun
+        // Olum animasyonu varsa (kemikler dokulur, en son kafatasi duser) onu oynat; yoksa son karede don
+        playedDeathAnim = animator != null && animator.runtimeAnimatorController != null && animator.HasState(0, DeathStateHash);
+        if (playedDeathAnim) { animator.speed = 1f; animator.Play(DeathStateHash, 0, 0f); }
+        else if (animator != null) animator.speed = 0f;
+        // Olum sesi: kullanicinin kendi kaydi (Resources/SFX/Feel/PlayerDeath.wav), animasyonla ayni anda, perdesi oynamadan
+        GameFeel.PlaySoundExact("PlayerDeath", 1f);
         StartCoroutine(DeathRoutine());
     }
 
+    private static readonly int DeathStateHash = Animator.StringToHash("Death");
+    private bool playedDeathAnim;
+
     private IEnumerator DeathRoutine()
     {
-        // Gecici olum efekti: karakter kararir ve solar
+        // Olum animasyonu varsa kemik yigini gorunur kalir (solma yok); yoksa gecici efekt: karakter kararir ve solar
         float t = 0f;
-        Color start = spriteRenderer != null ? spriteRenderer.color : Color.white;
-        Color end = new Color(0.25f, 0.05f, 0.05f, 0f);
         float fade = Mathf.Max(0.01f, deathRestartDelay * 0.6f);
-        while (t < fade)
+        if (playedDeathAnim)
         {
-            t += Time.deltaTime;
-            if (spriteRenderer != null) spriteRenderer.color = Color.Lerp(start, end, t / fade);
-            yield return null;
+            if (spriteRenderer != null) spriteRenderer.color = Color.white;   // vurulma kirmizisi kalmasin
+            yield return new WaitForSeconds(fade);
+        }
+        else
+        {
+            Color start = spriteRenderer != null ? spriteRenderer.color : Color.white;
+            Color end = new Color(0.25f, 0.05f, 0.05f, 0f);
+            while (t < fade)
+            {
+                t += Time.deltaTime;
+                if (spriteRenderer != null) spriteRenderer.color = Color.Lerp(start, end, t / fade);
+                yield return null;
+            }
         }
         // Olum ekrani varsa yeniden dogmayi o yonetir (OLDUN yazisi, kontrol noktasi)
         if (!restartSceneOnDeath || DeathScreen.Instance != null) yield break;
@@ -684,7 +713,15 @@ public class PlayerMovement : MonoBehaviour, IDamageBlocker
         else if (MovementLocked)
             rb.linearVelocity = new Vector2(0f, rb.linearVelocity.y);
         else
-            rb.linearVelocity = new Vector2(horizontal * moveSpeed * SpeedMultiplier * (isRunning ? runSpeedMultiplier : 1f), rb.linearVelocity.y);
+            rb.linearVelocity = new Vector2(horizontal * moveSpeed * SpeedMultiplier * MoveMultiplier(), rb.linearVelocity.y);
+    }
+
+    // Yerde: kosarken tam kosu hizi. Havada (kosarak ziplayinca): kosu bonusu runJumpDistanceScale ile azalir, yurume hizinin altina inmez.
+    private float MoveMultiplier()
+    {
+        if (!isRunning) return 1f;
+        if (isGrounded) return runSpeedMultiplier;
+        return Mathf.Max(1f, runSpeedMultiplier * runJumpDistanceScale);
     }
 
     /// <summary>
@@ -757,7 +794,9 @@ public class PlayerMovement : MonoBehaviour, IDamageBlocker
     private void UpdateAnimator()
     {
         if (!HasAnimator()) return;
-        animator.SetFloat(SpeedHash, ControlsLocked || isDashing ? 0f : Mathf.Abs(horizontal));
+        float speedParam = ScriptedWalk != 0f ? Mathf.Abs(ScriptedWalk)
+                         : (ControlsLocked || isDashing ? 0f : Mathf.Abs(horizontal));
+        animator.SetFloat(SpeedHash, speedParam);
         // Zemindeki kucuk tumsek/collider eklerinde karakter bir anligina havada sayilabilir.
         // Animator'a bunu yansitirsak yururken Walk ile JumpFall arasinda titrer (bulanik gorunur).
         // Bu yuzden cok kisa yer kesilmelerini animasyon icin yok sayiyoruz.

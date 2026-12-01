@@ -6,7 +6,7 @@ using UnityEngine.InputSystem.UI;
 using UnityEngine.UI;
 
 /// <summary>
-/// Yetenek agaci penceresi. SkillMaster (yetenek ustasi NPC) acar; prefab gerekmez, kodla kurulur.
+/// Yetenek agaci penceresi. ISkillTrainer olan her sey acar (Yetenek Ustasi NPC'si, Tabut); prefab gerekmez, kodla kurulur.
 /// 3 sutun (Guc, Dayaniklilik, Ceviklik), her sutunda yukaridan asagi sirayla acilan 4 yetenek.
 /// Acikken oyun durur. Oklar / WASD: sec, E / Enter: ac, ESC / Q: kapat. Fare ile de tiklanir.
 /// </summary>
@@ -17,11 +17,11 @@ public class SkillTreeUI : MonoBehaviour
     [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.SubsystemRegistration)]
     private static void ResetStatics() => instance = null;
 
-    public static bool IsOpenFor(SkillMaster m) => instance != null && instance.open && instance.master == m;
+    public static bool IsOpenFor(ISkillTrainer m) => instance != null && instance.open && ReferenceEquals(instance.master, m);
 
-    public static void Open(SkillMaster m)
+    public static void Open(ISkillTrainer m)
     {
-        if (m == null) return;
+        if (IsGone(m)) return;
         if (instance == null) instance = new GameObject("SkillTreeUI", typeof(RectTransform)).AddComponent<SkillTreeUI>();
         instance.Show(m);
     }
@@ -39,7 +39,10 @@ public class SkillTreeUI : MonoBehaviour
     private readonly NodeView[,] views = new NodeView[Columns, Rows];
 
     private UITheme theme;
-    private SkillMaster master;
+    private ISkillTrainer master;
+
+    /// <summary>Arayuz uzerinden gelen Unity objesi yok edildiyse de null say.</summary>
+    private static bool IsGone(ISkillTrainer m) => m == null || (m is Object o && o == null);
     private bool open;
     private int col, row, openFrame;
     private float prevTimeScale = 1f;
@@ -88,7 +91,7 @@ public class SkillTreeUI : MonoBehaviour
     }
 
     // ---------------- Ac / kapat ----------------
-    private void Show(SkillMaster m)
+    private void Show(ISkillTrainer m)
     {
         master = m;
         if (!open)
@@ -148,7 +151,7 @@ public class SkillTreeUI : MonoBehaviour
     private void Update()
     {
         if (!open) return;
-        if (master == null) { Hide(); return; }
+        if (IsGone(master)) { Hide(); return; }
         if (Time.frameCount == openFrame) return;   // acan E tusu ayni karede yetenek almasin
 
         if (close.WasPressedThisFrame()) { Hide(); return; }
