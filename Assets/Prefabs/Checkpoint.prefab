@@ -501,6 +501,8 @@ MonoBehaviour:
   glow: {fileID: 530130804637824243}
   prompt: {fileID: 4898314908712737737}
   promptText: {fileID: 1326093828329952170}
+  restDistance: 3.6
+  restMenuTitle: "KAMP ATE\u015E\u0130"
   flickerAmount: 0.06
   flickerSpeed: 9
 --- !u!1 &4140578970327270226

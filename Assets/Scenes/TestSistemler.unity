@@ -751,6 +751,7 @@ MonoBehaviour:
   appearance: {fileID: 21300000, guid: cf3b373e8b521554e85f907b8c92e92c, type: 3}
   placeholderHeight: 4.2
   faceThePlayer: 1
+  faceOnlyWhenLookedAt: 1
   interactRadius: 3
   interactAction:
     m_Name: Interact
@@ -1469,6 +1470,7 @@ MonoBehaviour:
   appearance: {fileID: -5635617534806799260, guid: 15836c4a766a9a84a8892fd93f0ec71b, type: 3}
   placeholderHeight: 4.2
   faceThePlayer: 1
+  faceOnlyWhenLookedAt: 1
   interactRadius: 3
   interactAction:
     m_Name: Interact
@@ -1491,6 +1493,13 @@ MonoBehaviour:
   - itemId: flask_shard
     price: 10
     stock: 2
+  smallTalkOption: Naber?
+  shopOption: Elinde neler var?
+  smallTalkLines:
+  - "Naber mi? Cehennemde ticaret hi\xE7 durmaz, \xF6l\xFCml\xFC."
+  - "Kemiklerin sa\u011Flam g\xF6r\xFCn\xFCyor... \u015Fimdilik."
+  - "Fena de\u011Fil. Ruhlar ucuz, alt\u0131n pahal\u0131. Sende ikisinden de var m\u0131?"
+  - "Bu ate\u015Flerin aras\u0131nda y\xFCz y\u0131ld\u0131r mal sat\u0131yorum. Sen ka\xE7\u0131nc\u0131 m\xFC\u015Fterisin, bilmiyorum bile."
 --- !u!4 &1996837244
 Transform:
   m_ObjectHideFlags: 0
