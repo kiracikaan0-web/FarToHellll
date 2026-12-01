@@ -87,8 +87,8 @@ public class InventoryUI : MonoBehaviour
         closeKey = Act("Close", "<Keyboard>/escape", "<Gamepad>/buttonEast", "<Gamepad>/start");
         prevTab = Act("PrevTab", "<Keyboard>/q", "<Gamepad>/leftShoulder");
         nextTab = Act("NextTab", "<Keyboard>/e", "<Gamepad>/rightShoulder");
-        left = Act("Left", "<Keyboard>/a", "<Keyboard>/leftArrow", "<Gamepad>/dpad/left", "<Gamepad>/leftStick/left");
-        right = Act("Right", "<Keyboard>/d", "<Keyboard>/rightArrow", "<Gamepad>/dpad/right", "<Gamepad>/leftStick/right");
+        left = Act("Left", "<Keyboard>/leftArrow", "<Gamepad>/dpad/left", "<Gamepad>/leftStick/left");
+        right = Act("Right", "<Keyboard>/rightArrow", "<Gamepad>/dpad/right", "<Gamepad>/leftStick/right");
         Build();
         SetVisible(false);
     }
@@ -191,7 +191,7 @@ public class InventoryUI : MonoBehaviour
         infoBox.gameObject.SetActive(t == Tab.Charms || t == Tab.Items);
         hintText.text = t == Tab.Controls || t == Tab.Character
             ? "Q / E  ·  sekme        Tab / ESC  ·  kapat"
-            : "Q / E  ·  sekme        A / D  ·  seç        Tab / ESC  ·  kapat";
+            : "Q / E  ·  sekme        Oklar  ·  seç        Tab / ESC  ·  kapat";
         Refresh();
     }
 
@@ -242,7 +242,7 @@ public class InventoryUI : MonoBehaviour
         bool o = Charms.Owns(d.id);
         infoName.text = o ? d.name : "Bilinmeyen muska";
         infoDesc.text = o ? d.description : "Haritada bir yerde ya da bir satıcıda bulunur.";
-        infoStatus.text = !o ? "" : Charms.IsEquipped(d.id) ? "Takılı" : "Takmak için yanan bir ateşin başında C'ye bas";
+        infoStatus.text = !o ? "" : Charms.IsEquipped(d.id) ? "Takılı" : "Takmak için yanan bir ateşin başında V'ye bas";
         infoStatus.color = Charms.IsEquipped(d.id) ? Highlight : HintCol;
     }
 
@@ -487,17 +487,17 @@ public class InventoryUI : MonoBehaviour
     {
         string[,] rows =
         {
-            { "Hareket", "A / D  ya da  sol / sağ ok", "Sol çubuk" },
-            { "Zıplama", "Space  ya da  yukarı ok", "A" },
-            { "Dash (yönle ileri, yönsüz geri adım)", "Shift", "B" },
-            { "Koşu", "Shift basılı tut", "B basılı tut" },
-            { "Saldırı (tekrar bas: 2'li kombo)", "Sol tık  ya da  J", "X" },
-            { "Ruh Vuruşu *  (50 ruh)", "Sol tık basılı tut, bırak", "X basılı tut, bırak" },
-            { "Yere Çakılma *", "Havada Shift, sonra S", "Havada B, sonra çubuk aşağı" },
+            { "Hareket", "Yön tuşları", "Sol çubuk" },
+            { "Zıplama", "C", "A" },
+            { "Dash (yönle ileri, yönsüz geri adım)", "Z", "B" },
+            { "Koşu", "Z basılı tut", "B basılı tut" },
+            { "Saldırı (tekrar bas: 2'li kombo)", "X", "X" },
+            { "Ağır saldırı: Ruh Vuruşu *  (50 ruh)", "X basılı tut, bırak", "X basılı tut, bırak" },
+            { "Yere Çakılma *", "Havada Z, sonra aşağı ok", "Havada B, sonra çubuk aşağı" },
             { "Kemik kır (iyileş)", "R", "LB" },
             { "Eşya kullan", "1  2  3  4", "Yön tuşları" },
             { "Etkileşim (ateş, NPC)", "E", "Y" },
-            { "Muskalar (yanan ateşin başında)", "C", "RB" },
+            { "Muskalar (yanan ateşin başında)", "V", "RB" },
             { "Envanter", "Tab  ya da  I", "Select" },
             { "Duraklat", "ESC", "Start" },
         };

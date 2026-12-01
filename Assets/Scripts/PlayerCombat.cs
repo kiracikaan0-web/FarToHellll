@@ -120,11 +120,9 @@ public class PlayerCombat : MonoBehaviour
         movement = GetComponent<PlayerMovement>();
         animator = GetComponent<Animator>();
 
-        if (attackAction == null)
-            attackAction = new InputAction("Attack", InputActionType.Button);
-        // Inspector'da girilmis tuslar korunur; eksik olanlar eklenir (sol fare tusu her zaman saldiri)
-        AddBindingIfMissing(attackAction, "<Mouse>/leftButton");
-        AddBindingIfMissing(attackAction, "<Keyboard>/j");
+        // Tus duzeni (demo): X saldiri, X basili tut + birak = Ruh Vurusu. Eski tuslar (fare, J) temizlenir.
+        attackAction = new InputAction("Attack", InputActionType.Button);
+        AddBindingIfMissing(attackAction, "<Keyboard>/x");
         AddBindingIfMissing(attackAction, "<Gamepad>/buttonWest");
 
         // Kilic sesini artik bu script tetikliyor

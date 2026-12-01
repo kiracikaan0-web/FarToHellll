@@ -57,7 +57,6 @@ public class GroundSlam : MonoBehaviour
         sr = GetComponent<SpriteRenderer>();
         soul = GetComponent<PlayerSoul>();
         downAction = new InputAction("Slam", InputActionType.Button);
-        downAction.AddBinding("<Keyboard>/s");
         downAction.AddBinding("<Keyboard>/downArrow");
         downAction.AddBinding("<Gamepad>/leftStick/down");
     }
